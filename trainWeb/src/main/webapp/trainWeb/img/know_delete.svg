@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="16.219" viewBox="0 0 17 16.219">
+  <g id="删除" transform="translate(-1577.099 -383)">
+    <g id="路径_25" data-name="路径 25" transform="translate(1580.099 386)" fill="none" stroke-linejoin="round">
+      <path d="M-1.32,0H12.509L10.647,13.219H.375Z" stroke="none"/>
+      <path d="M 0.9525394439697266 2.000000953674316 L 2.134834289550781 11.21948051452637 L 8.908736228942871 11.21948051452637 L 10.2073392868042 2.000000953674316 L 0.9525394439697266 2.000000953674316 M -1.320311546325684 9.5367431640625e-07 L 12.5087890625 9.5367431640625e-07 L 10.64676856994629 13.21948051452637 L 0.37493896484375 13.21948051452637 L -1.320311546325684 9.5367431640625e-07 Z" stroke="none" fill="#ef7171"/>
+    </g>
+    <g id="矩形_167" data-name="矩形 167" transform="translate(1577.099 386)" fill="none" stroke="#ef7171" stroke-width="1">
+      <rect width="17" height="2" rx="1" stroke="none"/>
+      <rect x="0.5" y="0.5" width="16" height="1" rx="0.5" fill="none"/>
+    </g>
+    <g id="矩形_168" data-name="矩形 168" transform="translate(1585.099 387) rotate(90)" fill="#fff" stroke="#ef7171" stroke-width="1">
+      <rect width="12" height="2" rx="1" stroke="none"/>
+      <rect x="0.5" y="0.5" width="11" height="1" rx="0.5" fill="none"/>
+    </g>
+    <g id="矩形_169" data-name="矩形 169" transform="translate(1588.099 387) rotate(90)" fill="#fff" stroke="#ef7171" stroke-width="1">
+      <rect width="12" height="2" rx="1" stroke="none"/>
+      <rect x="0.5" y="0.5" width="11" height="1" rx="0.5" fill="none"/>
+    </g>
+    <g id="矩形_171" data-name="矩形 171" transform="translate(1581.599 383)" fill="none" stroke="#ef7171" stroke-linejoin="round" stroke-width="2">
+      <rect width="8" height="5" stroke="none"/>
+      <rect x="1" y="1" width="6" height="3" fill="none"/>
+    </g>
+  </g>
+</svg>

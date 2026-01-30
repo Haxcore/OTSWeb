@@ -1,0 +1,35 @@
+// Copyright (c) 2017 PlanGrid, Inc.
+
+.pg-viewer-wrapper {
+  .video-container {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    justify-content: center;
+    width: 100%;
+
+
+    video{
+      transform: translateY(-50%);
+      visibility: visible;
+      position: relative;
+      top: 45%;
+      height: auto;
+      max-height: 100%;
+      max-width: 100%;
+      overflow: auto;
+    }
+   
+ 
+    video::-internal-media-controls-download-button{
+      display:none;
+    }
+    video::-webkit-media-controls-enclosure{
+      overflow: hidden;
+    }
+    video::-webkit-media-controls-panel{
+      width: calc(100%+30px);
+    }
+  }
+}

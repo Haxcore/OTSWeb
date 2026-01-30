@@ -1,0 +1,60 @@
+.logMessage{
+	background: #ecf0f5;
+}
+.filter-cont{
+	background: #fff;
+	margin-bottom: 10px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	
+}
+.filter-cont .row-fluid{
+	display: flex;
+}
+.filter-cont .container-fluid{
+	display: flex;
+}
+.filter-cont .filter-item{
+	flex: 1;
+}
+.filter-cont .filter-btn{
+    justify-content: flex-end;
+    margin-top: 12px;
+    margin-bottom: 16px;
+}
+.filter-item .input-wrap{
+	width: 100%;
+	display:box;
+	display:-webkit-box;
+	display:-webkit-flex;
+	display:-moz-box;
+	display:-ms-flexbox;
+	display:flex;
+	align-items: center;
+}
+.logMessage .input-wrap {
+	height: 38px;
+}
+.input-wrap .input-label{
+    width: 100px;
+    text-align: right;
+    padding-right: 10px;
+    line-height: 33px;
+    box-sizing: border-box;
+}
+.input-wrap .input-info {
+	 -prefix-box-flex: 1; 
+	 -webkit-box-flex: 1; 
+	 -webkit-flex: 1; 
+	 -moz-box-flex: 1; 
+	 -ms-flex: 1; 
+	 flex: 1;
+}
+.input-wrap .input-label{
+	margin: 0px;
+}
+.logMessage .content{
+    background: #fff;
+    padding: 10px 10px 0px;
+    box-sizing: border-box;
+}

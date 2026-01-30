@@ -1,0 +1,266 @@
+.Examination{
+    height: 100%;
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    overflow: auto;
+    .exam-container{
+      height: 100%;
+      width: 100%;
+      overflow: auto;
+      display:flex;
+      flex-direction:column
+    }
+    .header{
+          height: fit-content;
+    }
+    .bgImage{
+      height:29%;
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      .backIcon{
+        position: fixed;
+        left: 30px;
+        top: 30px;
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-right: 10px;
+      }
+  }
+  .content{
+        flex:1;
+        // margin: 0 30px;
+        height: 65%;
+        .am-tabs-default-bar-underline{
+          width: 10% !important;
+          margin: 0 80px;
+          border: 1px solid #2F5496;
+        }
+        .am-tabs-default-bar-tab-active{
+          color:#2F5496 !important ;
+
+        }
+  }
+  .footer{
+        height: fit-content;
+        //border-top:1px solid #ccc;
+        flex-direction: row;
+        display: flex;
+        position: absolute;
+        bottom: 10px;
+        left: 0;
+        right: 0;
+        .btn-box{
+          margin: 0 auto;
+          width: 90%;
+          background:rgba(47,84,150,1);
+          border-radius:10px;     
+        }
+        .can-exam{
+          pointer-events: auto;
+          background: #2f5496;
+          color: #fff;
+        }
+        .pre-can-exam{
+          margin-bottom: 10px;
+          background: #2f85dc;
+        }
+        .no-exam{
+          pointer-events: none;
+          background: #c9cbcf;
+          color: #646464;
+        }
+        .am-button-primary::before {
+          border:0pt;
+        }
+  }
+
+  .my-list{
+    // padding-left: 10px;
+    font-size:14px;
+    font-family:MicrosoftYaHei;
+    color:rgba(50,50,50,1);
+    .passStatus{
+      width:88px;
+      height:38px;
+      margin-left: 20px;
+      background:rgba(47,150,49,1);
+      border-radius:4px;
+      .inner{
+            width:88px;
+            height:30px;
+            font-size:24px;
+            font-family:SourceHanSansCN-Regular,SourceHanSansCN;
+            font-weight:400;
+            color:rgba(255,255,255,1);
+            text-align: center;
+            //line-height:30px;
+      }
+    }
+    .title{
+      margin: 20px 35px;
+      font-size:38px;
+      font-weight: 500;
+      font-family:MicrosoftYaHei;
+      color:rgba(50,50,50,1);
+      line-height:42px;
+    }
+    .profile{
+      margin: 0 35px ;
+      height:auto;
+      font-size:32px;
+      padding-bottom: 20px;
+      font-family:MicrosoftYaHei;
+      color:rgba(100,100,100,1);
+      line-height:42px;
+    }
+    .detail{
+      margin: 30px 35px;
+      font-size:15PX;
+      font-family:MicrosoftYaHei;
+      color:rgba(100,100,100,1);
+      line-height:17PX;
+      .title-item{
+        margin: 18px 0;
+        font-weight: 600;
+        .title-content{
+          font-weight: 500;
+        }
+      }
+    }
+    .checkReport_Btn{
+      background:rgba(0, 0, 0, 0);
+      border-radius:6px;
+      span{
+            width:120px;
+            height:32px;
+            font-size:26px;
+            font-family:MicrosoftYaHei;
+            color:rgba(47,84,150,1);
+            line-height:32px;
+      }
+    }
+    // 考试记录
+    .record-list{
+      display: flex;
+      margin: 50px 30px;
+      .progress{
+        width: 10%;
+        position: relative;
+        // background: rosybrown;
+        .cirle{
+          position: absolute;
+          width: 20px;
+          height: 20px;
+          left: 10px;
+          top: 15px;
+          background: #2f5496;
+          border-radius: 50%;
+        }
+        .line{
+          position: absolute;
+          width: 5px;
+          height: 145px;
+          top: 15px;
+          left: 17px;
+          background: #2f5496;
+        }
+        .unline{
+          position: absolute;
+          left: 17px;
+        }
+      }
+      .record-detail{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        .record-content{
+          .top{
+            .score{
+              font-size: 19PX;
+              font-weight: 500;
+              padding-right: 20px;
+            }
+            .passed{
+              background: #2F9631;
+              color: #ffffff;
+              padding: 5px 10px;
+              font-size: 12px;
+              border-radius: 5px;
+            }
+            .unpassed{
+              background: #B00020;
+              color: #ffffff;
+              padding: 5px 10px;
+              font-size: 12px;
+              border-radius: 5px;
+            }
+          }
+          .time{
+            color: #969696;
+            margin-top: 15px;
+            font-size: 13PX;
+          }
+
+        }
+        .record-btn{
+          .am-button{
+            height: 60px;
+            line-height: 60px;
+            padding: 0 15px;
+            border: 2px solid #2f5496;
+            color: #2f5496;
+            font-size: 26px;
+          }
+
+        }
+      }
+    }
+    // 考试排名
+    .rank-rows{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 30px;
+      .users{
+        display: flex;
+        align-items: center;
+        .picture{
+          display: inline-block;
+          width: 70px;
+          height: 70px;
+          background: url('./../../images/default.jpg');
+          border-radius: 50%;
+          margin: 0 18px;
+        }
+        .top3{
+          color: #FDAD1B;
+          font-weight: 500;
+          font-size: 18PX;
+        }
+        .count{
+          font-weight: 500;
+          color: #969696;
+          font-size: 18PX;
+        }
+        .username{
+          font-size: 34px;
+          font-weight: 500;
+          color: #323232;
+
+        }
+
+      }
+      .score{
+        font-size: 34px;
+        color: #323232;
+      }
+    }
+ }
+}
+ 

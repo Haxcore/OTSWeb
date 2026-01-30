@@ -1,0 +1,219 @@
+<?xml version="1.0"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.supcon</groupId>
+    <artifactId>pomProject</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+  <artifactId>util</artifactId>
+  <name>util</name>
+  <url>http://maven.apache.org</url>
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <javacv.version>1.5.6</javacv.version>
+    <system.windowsx64>windows-x86_64</system.windowsx64>
+  </properties>
+  <dependencies>
+   <dependency>
+      <groupId>com.supcon</groupId> 
+     	<artifactId>mediator</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    </dependency>
+	     <!-- https://mvnrepository.com/artifact/org.openoffice/ridl -->
+<!-- 	 <dependency>
+            <groupId>org.openoffice</groupId>
+            <artifactId>ridl</artifactId>
+            <version>3.2.1</version>
+        </dependency>
+        <dependency>
+            <groupId>org.openoffice</groupId>
+            <artifactId>unoil</artifactId>
+            <version>3.2.1</version>
+      </dependency> -->
+	<dependency>
+            <groupId>cn.supcon</groupId>
+            <artifactId>jodconverter-core</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <exclusions>
+                <exclusion>
+                    <artifactId>commons-io</artifactId>
+                    <groupId>commons-io</groupId>
+                </exclusion>
+            </exclusions> 
+           <!--  <scope>system</scope>  
+			<systemPath>${basedir}/lib/jodconverter-core-1.0-SNAPSHOT.jar</systemPath> -->
+     </dependency>
+     
+      <!-- 引入发送邮件依赖包 -->
+         <dependency>
+	           <groupId>org.springframework</groupId>
+	         <artifactId>spring-context-support</artifactId>
+
+         </dependency>
+         
+             <dependency>
+	           <groupId>io.minio</groupId>
+	         <artifactId>minio</artifactId>
+             <version>7.1.4</version>
+         </dependency>
+
+
+      <dependency>
+          <groupId>com.aliyun</groupId>
+          <artifactId>dysmsapi20170525</artifactId>
+          <version>2.0.24</version>
+          <exclusions>
+		    <exclusion>
+				<groupId>com.sun.xml.bind</groupId>
+				<artifactId>jaxb-api</artifactId>
+			</exclusion>
+		
+		    <exclusion>
+				<groupId>com.sun.xml.bind</groupId>
+				<artifactId>jaxb-core</artifactId>
+			</exclusion>
+		 
+	        <exclusion>
+				<groupId>com.sun.xml.bind</groupId>
+				<artifactId>jaxb-impl</artifactId>
+			</exclusion>
+		 
+		    <exclusion>
+				<groupId>javax.activation</groupId>
+                  <artifactId>activation</artifactId>
+			</exclusion>
+			
+			 <exclusion>
+				 <groupId>com.sun.xml.ws</groupId>
+                 <artifactId>jaxws-rt</artifactId>
+			</exclusion>
+			
+		  </exclusions>
+      </dependency>
+         
+         
+    	<dependency>
+		     <groupId>javax.mail</groupId>
+		     <artifactId>mail</artifactId>
+		     <version>1.4.1</version>
+	     </dependency>
+	  	     	     
+	     <!-- 引入jsoup用于HTML解析 -->
+	      <dependency>
+	           <groupId>org.jsoup</groupId>
+	          <artifactId>jsoup</artifactId>
+	          <version>1.12.1</version>
+         </dependency>
+         
+            <!-- 引入FreeMarker用于导出word文档 -->
+	      <dependency>
+	           <groupId>org.freemarker</groupId>
+	          <artifactId>freemarker</artifactId>
+	          <version>2.3.23</version>
+         </dependency>
+               <dependency>
+            <groupId>com.google.zxing</groupId>
+            <artifactId>core</artifactId>
+            <version>3.3.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.zxing</groupId>
+            <artifactId>javase</artifactId>
+            <version>3.3.0</version>
+        </dependency> 
+        
+        
+         <!-- spark -->
+      
+     <dependency>
+      <groupId>org.igniterealtime.smack</groupId>
+      <artifactId>smack-core</artifactId>
+      <version>4.3.4</version>
+    </dependency>
+    <dependency>
+      <groupId>org.igniterealtime.smack</groupId>
+      <artifactId>smack-extensions</artifactId>
+      <version>4.3.4</version>
+    </dependency>
+    <dependency>
+      <groupId>org.igniterealtime.smack</groupId>
+      <artifactId>smack-tcp</artifactId>
+      <version>4.3.4</version>
+    </dependency>
+    <dependency>
+      <groupId>org.igniterealtime.smack</groupId>
+      <artifactId>smack-java7</artifactId>
+      <version>4.3.4</version>
+    </dependency>
+ 
+
+    <!--  for openfire client rest-->
+    <dependency>
+           <groupId>javax.ws.rs</groupId>
+           <artifactId>javax.ws.rs-api</artifactId>
+           <version>2.1</version>
+    </dependency> 
+      
+     <dependency>
+            <groupId>org.glassfish.jersey.ext</groupId>
+            <artifactId>jersey-spring4</artifactId>
+            <version>2.26</version>
+      </dependency>
+       
+     <dependency>
+            <groupId>org.igniterealtime</groupId>
+           <artifactId>rest-api-client</artifactId>
+            <version>1.1.5</version>
+     </dependency>
+		<!-- javacv核心库 -->
+		<dependency>
+			<groupId>org.bytedeco</groupId>
+			<artifactId>javacv</artifactId>
+			<version>${javacv.version}</version>
+		</dependency>
+		<!-- javacpp跨平台本地接口映射库 -->
+		<dependency>
+			<groupId>org.bytedeco</groupId>
+			<artifactId>javacpp-platform</artifactId>
+			<version>${javacv.version}</version>
+		</dependency>
+		<!-- ffmpeg最小依赖 -->
+		<dependency>
+			<groupId>org.bytedeco</groupId>
+			<artifactId>ffmpeg</artifactId>
+			<version>4.4-${javacv.version}</version>
+			<classifier>${system.windowsx64}</classifier>
+		</dependency>
+		<!-- opencv最小依赖 -->
+		<dependency>
+			<groupId>org.bytedeco</groupId> 
+			<artifactId>opencv</artifactId>
+			<version>4.5.3-${javacv.version}</version>
+			<classifier>${system.windowsx64}</classifier>
+		</dependency>
+		<dependency>
+			<groupId>org.bytedeco</groupId>
+			<artifactId>openblas</artifactId>
+			<version>0.3.17-${javacv.version}</version>
+			<classifier>${system.windowsx64}</classifier>
+		</dependency>
+		<dependency>
+			<groupId>org.bytedeco</groupId>
+			<artifactId>flycapture</artifactId>
+			<version>2.13.3.31-${javacv.version}</version>
+			<classifier>${system.windowsx64}</classifier>
+		</dependency>   
+		
+		 <dependency>
+          <groupId>cn.hutool</groupId>
+          <artifactId>hutool-crypto</artifactId>
+          <version>5.7.15</version>
+          <scope>compile</scope>
+         </dependency>
+             
+  </dependencies>
+ 
+  
+</project>

@@ -1,0 +1,164 @@
+#courseSimplePageDom{
+    display: flex !important;
+    padding: 20px;
+    height: 97vh;
+    overflow: auto;
+}
+.vertical-steps {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 87px 0 87px;
+}
+.vertical-steps [class^=el-icon-]{
+    font-size: 17px !important;
+    line-height: 2 !important;
+}
+.step {
+    display: flex;
+    height: 100%;
+    position: relative;
+}
+.active{
+    color: #04cb94;
+}
+.active:before {
+    background-color: #04cb94 !important;
+}
+.active [class^=el-icon-]{
+    color: #04cb94 !important;
+}
+
+.step:before {
+    content: '';
+    position: absolute;
+    left: 18px;
+    top: 37px;
+    height: calc(100% - 37px);
+    width: 2px;
+    background-color: #dfdfdf;
+}
+
+.step:last-child:before {
+    display: none;
+}
+.step:last-child {
+    height: 20%;
+}
+.active .step-circle {
+    border: 2px solid #04cb94 !important;
+}
+.step-circle {
+    width: 37px;
+    height: 37px;
+    color: #9fa8b9;
+    background-color: rgb(108 108 108 / 4%);
+    border: 2px solid;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.step-title {
+    margin: 8px 0 0 10px;
+    cursor: pointer;
+    color: #9199a6;
+}
+.course_gap{
+    width: 20px;
+    height: 100%;
+    background: #f3f3f3;
+}
+.main_container{
+    flex: 1;
+}
+.step_context{
+    margin:0 50px;
+}
+.el-range-editor.el-input__inner{
+    padding: 0 15px !important;
+}
+.el-input-number{
+    line-height: 28px !important;
+}
+.course_avatar_uploader .el-upload {
+    border: 1px dashed #d9d9d9;
+    border-radius: 6px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+.course_avatar_uploader input[type="file"]{
+    display: none !important;
+}
+.course_avatar_uploader .el-upload:hover {
+    border-color: #409EFF;
+}
+.course_avatar_uploader-icon {
+    font-size: 28px;
+    color: #8c939d;
+    width: 300px;
+    height: 160px;
+    line-height: 160px;
+    position: relative;
+}
+.avatar {
+    width: 290px;
+    height: 160px;
+    display: block;
+}
+.el-icon-plus:before{
+    position: absolute;
+    top: 0;
+    left: 44%;
+}
+.el-textarea .el-input__count{
+    background: none !important;
+}
+#courseSimplePageDom .el-form-item__content,.el-form-item__label{
+    line-height: 32px !important;
+}
+.el-input__prefix{
+    top: -3px !important;
+}
+.input_number .el-icon-plus:before {
+    position: absolute;
+    top: 6px;
+    left: 38%;
+}
+.divided{
+    line-height: 34px;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #eee;
+}
+.odd-row{
+    background: rgba(42, 84, 209, 0.06) !important ;
+}
+.el-table td{
+    padding: 5px 0 !important;
+}
+.el-table th{
+    padding: 6px 0 !important;
+}
+table {
+    border-collapse: collapse !important;
+}
+.context-menu-list{
+    box-shadow: 0 3px 6px 1px rgb(0 0 0 / 16%) !important;
+}
+.context-menu-list,.context-menu-item{
+    line-height: 22px !important;
+    background: #fafafabf !important;
+}
+.context-menu-item:hover{
+    color: #fff !important;
+    background: #3399ff !important;
+}
+.el-select{
+    min-width: 0 !important;
+    max-width: none !important;
+}

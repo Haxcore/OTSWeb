@@ -1,0 +1,98 @@
+
+.CreditRank{
+   height: 100%;
+   &-top{
+      margin-bottom: 0.2rem;
+      font-size: 0.3rem;
+      display: flex;
+      align-items: center;
+      color: #FAB427;
+      .warning-img {
+         background: url("../../../images/credit/warning.png") no-repeat;
+         background-size: 100% 100%;
+         width: 0.35rem;
+         height: 0.35rem;
+         margin-right: 0.1rem;
+      }
+   }
+   .missionItem {
+      border-bottom: 1px solid rgba(112,112,112,0.2);
+      .missionItem-name {
+         margin-bottom: 0.2rem;
+      }
+      .missionItem-desc {
+         margin-bottom: 0.2rem;
+      }
+      .missionItem-process {
+         display: flex;
+         justify-content: space-between;
+         margin-bottom: 0.3rem;
+         font-size: 0.4rem;
+      }
+
+      .missionItem-points {
+         // width: 30%;
+         overflow: hidden;
+         white-space: nowrap;
+         text-overflow: ellipsis;
+         
+      }
+      .getpoints {
+         color: #3FA9F5 ;    
+      }
+   }
+
+
+   .table-head {
+      display: flex;
+      width: 100%;
+      margin-bottom: 0.3rem;
+      margin-top: 0.1rem;
+      // justify-content: space-between;
+   }
+
+   .table-body {
+      height: 100%;
+      overflow: auto;
+   }
+
+   .head-rank {
+      width: 15%;
+      white-space: nowrap;
+      padding-right: 0.1rem;
+   }
+   .head-empName {
+      width: 15%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      padding-right: 0.1rem;
+   }
+   .head-empCode {
+      width: 25%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      padding-right: 0.1rem;
+   }
+   .head-quartName {
+      width: 20%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      padding-right: 0.1rem;
+   }
+   .head-totalCredit {
+      width: 20%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+   }
+
+   .table-row{
+      display:flex;
+      margin-bottom: 0.2rem;
+      align-items: center;
+   }
+   
+}

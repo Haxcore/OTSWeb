@@ -1,0 +1,210 @@
+.App {
+  text-align: center;
+  height: 100%;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.learnPage {
+  height: 100%;
+  overflow: scroll;
+  text-align: left;
+  background: #fff;
+  
+  .wrap-content{
+    .am-pull-to-refresh{
+      .am-pull-to-refresh-content-wrapper{
+        .am-pull-to-refresh-transition:last-child{
+          height: 100%;
+          overflow: hidden;
+        }
+      }
+      
+    }
+    
+  }
+  
+  .cont{
+    background: #fff;
+    padding: 10px 20px;
+    height: 100%;
+  }
+  
+  .pageTitle{
+    font-size:36px;
+    font-family:MicrosoftYaHei-Bold,MicrosoftYaHei;
+    font-weight:bold;
+    color:rgba(50,50,50,1);
+    line-height:44px;
+    padding: 20px 30px 0px;
+  }
+  
+  .todoList{
+    padding: 0px 20px;
+    margin: 30px 0px;
+    .todoItem{
+      margin: 10px;
+      flex: 1;
+      background-color: white;
+      box-shadow:0px 1px 5px 0px rgba(0,0,0,0.2),0px 3px 1px -2px rgba(0,0,0,0.12),0px 2px 2px 0px rgba(0,0,0,0.14);
+      border-radius:10px;
+      padding: 20px;
+      .nums{
+        margin-top: 46px;
+        font-size:34px;
+        font-family:MicrosoftYaHei-Bold,MicrosoftYaHei;
+        font-weight:bold;
+        color:rgba(50,50,50,1);
+        line-height:42px;
+      }
+      .name{
+        font-size:24px;
+        font-family:MicrosoftYaHei;
+        color:rgba(100,100,100,1);
+        line-height:30px;
+        padding: 10px 0;
+
+      }
+    }
+  }
+  .todoIcon{
+    height: 48px;
+    width: 48px;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    &.course{
+      background-image: url("./../../images/course.png");
+    }
+    &.exam{
+      background-image: url("./../../images/exam.png");
+    }
+    &.questionnaire{
+      background-image: url("./../../images/questionnaire.png");
+    }
+    &.class{
+      background-image: url("./../../images/class.png");
+    }
+    &.questionBase{
+      background-image: url("./../../images/Notes2.png");
+      background-size: 110%;
+
+    }
+    &.myTrain{
+      background-image: url("./../../images/class.png");
+    }
+
+    &.skillTrain{
+      background-image: url("./../../images/class.png");
+    }
+    &.project{
+      background-image: url("./../../images/class.png");
+    }
+    &.competition{
+      background-image: url("./../../images/class.png");
+    }
+  }
+  .detailItem{
+    border-bottom: 3px solid #f8f8f8 ;
+    &:last-child{
+      border: none;
+    }
+    .title{
+      align-items: center;
+      font-size: 34px;
+      font-weight: 500;
+      font-family:MicrosoftYaHei;
+      color: #646464;
+      padding: 15px 10px;
+      .name{
+        padding-left: 10px;
+        flex: 1;
+      }
+    }
+    .more{
+      position: relative;
+      padding-right: 41px;
+      color: #969696;
+      font-size: 16PX;
+      line-height: 20PX;
+      .am-icon{
+        right: -10px;
+        position: absolute;
+      }
+    }
+    .contt{
+      min-height: 161px;
+      padding: 10px 0;
+
+      .itemUl {
+        white-space: nowrap;
+        display: flex;
+        li{
+          flex-shrink: 0;
+          width: 205px;
+          margin-right: 10px;
+          margin-left: 10px;
+          white-space: normal;
+          padding-bottom: 10px;
+          .bgImage{
+              height:130px;
+              border-radius: 7px;
+              background-size: cover;
+              background-repeat: no-repeat;
+              background-position: center;
+          }
+          
+          .name{
+            margin-top: 10px;
+            font-size:12PX;
+            font-family:MicrosoftYaHei;
+            color:rgba(50,50,50,1);
+            line-height:15PX;
+          }
+        }
+        .historyIcon{
+          position: relative;
+          left: -10px;
+          min-width: 20px;
+          width: 20px;
+          height: 20px;
+          background: url('../../images/pano/history.png') no-repeat no-repeat;
+          background-size: 20px 20px;
+        }
+      }
+    }
+  }
+}

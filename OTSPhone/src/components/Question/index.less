@@ -1,0 +1,168 @@
+.Question{
+    padding: 1pt 0;
+    display: flex;
+    flex-direction: column;
+    .no{
+        width:246px;
+        height:44px;
+        font-size:36px;
+        font-family:MicrosoftYaHei-Bold,MicrosoftYaHei;
+        font-weight:bold;
+        color:rgba(50,50,50,1);
+        line-height:44px;
+    }
+    .title{
+        width:auto;
+        //height:80px;
+        font-size:32px;
+        font-family:MicrosoftYaHei;
+        color:rgba(100,100,100,1);
+        line-height:40px;
+        text-align: left;
+        margin: 20px 0;
+        display: block !important;
+        font-weight: 800;
+        img{
+            max-width: 90%;
+            max-height: 20vh;
+        }
+        video{
+            max-width: 90%;
+            max-height: 20vh;
+        }
+        table{
+            max-width: 90vw;
+            max-height: 20vh;
+        }
+    }
+    .item{
+        border-radius:10px;
+        margin:20px 0;
+        border: 2px solid #dddddd3a;
+        box-shadow: 1px -1px 3px rgba(0,0,0,0.08);
+        .checked{
+            width:100%;
+            height:100%;
+            background:rgba(47,84,150,0.16);
+            border-radius:10px;
+            border:2px solid rgba(47,84,150,1);
+        }
+        .title{
+            width:565px;
+            height:34px;
+            font-size:28px;
+            font-family:MicrosoftYaHei;
+            color:#737373;
+            line-height:34px;
+        }
+    }
+    .checked-item{
+        border-radius:10px;
+        margin:20px 0;
+        border: 2px solid #dddddd3a;
+        box-shadow: 1px -1px 3px rgba(0,0,0,0.08);
+    }
+    .rightChecked{
+        background:rgba(47,150,49,0.16);
+        border:2px solid rgba(47,150,49,1);
+    }
+    .wrongChecked{
+        background:rgba(176,0,32,0.16);
+        border:2px solid rgba(176,0,32,1);
+    }
+    .answerCheckBoxplugin{
+        display: block;
+    }
+    .answerlistplugin{
+        display: block;
+        margin: 20px;
+        font-size: 16px;
+    }
+    .am-list-item{
+        padding: 0 20px;
+    }
+    .answerplugin{
+        display: block;
+        textarea{
+            font-size: 30px;
+            padding: 5px 10px ;
+            min-height: 100px;
+        }
+    }
+    .textarea{
+        border: 3px solid rgb(65, 70, 79);
+        margin:50px 0 0 70px;
+    }
+    .warning{
+        display: flex;
+        justify-content: center;
+        color: #2f5496;
+    }
+
+    .am-list{
+        .am-list-line{
+            .am-list-content{
+                font-size: 32px;
+                font-weight: 500;
+                color: #646464;
+                word-break: break-all;
+                white-space: pre-line;
+            }
+        }
+    }
+}
+.groupTitle{
+    width:100%;
+    height:100%;
+    font-size:36px;
+    font-family:MicrosoftYaHei;
+    color:rgba(100,100,100,1);
+    line-height:40px;
+}
+.contAnswer{
+    min-height: 184px;
+    width: 100%;
+    .itemUI {
+      white-space: nowrap;
+      li{
+        display: flex;
+        flex-shrink: 0;
+        width:100%;
+        margin-right: 10px;
+        margin-left: 10px;
+        white-space: normal;
+        padding-bottom: 27px;
+        // &:first-child{
+        //   margin-left: 30px;
+        // }
+        // &:last-child{
+        //   margin-right: 30px;
+        // }
+        div{
+           // margin-left:50px;
+            flex: 1;
+            word-break: keep-all;
+            text-align: center;
+        }
+      }
+      text-align: left;
+    }
+  }
+
+  .answerStatus,.ans-analyse{
+    text-align: left;
+    font-size: 12pt;
+    span{
+        color: black;
+        font-weight:900;
+    }
+  }
+.ansyquestion_content{
+    white-space: normal;
+    word-break: break-all;
+}
+
+.answer_div{
+    text-align: left;
+    display: flex;
+}

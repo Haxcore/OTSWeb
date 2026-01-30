@@ -1,0 +1,828 @@
+.courseDetailPage{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background: #fafafa;
+    flex-direction: column;
+    overflow-y: hidden;
+    .mycourseHeader{
+        height: fit-content;
+    }
+    .mycourseCont{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+        overflow: scroll;
+        .course-msg{
+         height: fit-content;
+         padding: 20px 50px;
+         font-size: medium;
+         background: #fff;
+         .msgPlug{
+             margin: 5pt 0;
+         }
+         .course-title{
+            text-align: center;
+            font-size: 16pt;
+            font-weight: bolder;
+            font-family: serif;
+         }
+        .course-remark{
+            margin-top: 10pt;
+            font-size: 12pt;
+            line-height: 15pt;
+            word-break: break-all;
+            color: #969696;
+            font-weight: 500;
+        }
+         .course-credit{
+            padding-right: 20px;
+         }
+         .course-time{
+             padding-left: 20px;
+         }
+         .course-note{
+             color: darkgrey;
+             height: fit-content;
+             display: flex;
+             width: 100%;
+             font-size: 10pt;
+             justify-content: center;
+             align-items: center;
+             margin: 30px auto;
+         }
+         .course-enterbtn{
+             font-size: 13pt;
+         }
+         .course-been-enter-btn{
+            font-size: 13pt;
+        }
+
+         
+        }
+        .course-content{
+            margin-top: 20px;
+            background: #fff;
+            flex: 1;
+            padding: 0 15px;
+            overflow-y: scroll;
+            min-height: 60%;
+            .am-tabs-default-bar-tab{
+                font-size: 12pt;
+            }
+            .am-tabs-default-bar-underline{
+                width: 10% !important;
+                margin: 0 20% !important;
+            }
+            
+            .tabsWrap{
+                height: 100%;
+            }
+
+            .chapterList{
+                padding-bottom: 7vmax;
+            }
+
+            .chapteritem{
+              white-space:pre-line;
+              .chapter-name {
+                font-size: 18pt;
+                font-weight: bold;
+                color: #323232;
+                padding: 20px 23px;
+             }
+            }
+
+            .am-card{
+                margin: 35px 15px;
+                padding: 0;
+                box-shadow: 0 4px 14px 0 rgba(0,0,0,0.2);
+                padding-bottom: 20px;
+            }
+            .am-card-body{
+                padding: 15px 0 6px;
+            }
+
+            .list-item{
+                
+                .am-list-body {
+                    position: unset;
+                }
+                .li-tema{
+                //   padding: 15px 0;/
+                }
+                
+                .task-title {
+                    font-size: 14pt;
+                    color: #323232;  
+                    display: flex;
+                    padding: 15px 25px 25px 25px;
+                    align-items: flex-end;
+                    font-weight: 500;
+                    font-family: MicrosoftYaHei;
+                    flex-direction: row;
+                    border-bottom: 1px solid #DDDDDD;
+                    .bgImage_offlinetask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/Offline.png');
+                    }
+                    .bgImage_videotask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/Video.png');
+                    }
+                    .bgImage_simtraintask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/Simulation.png');
+                    }
+                    .bgImage_scormtask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/Scorm.png');
+                    }
+                    .bgImage_Questionnairetask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/DutyQuestionnaire.png');
+                    }
+                    .bgImage_execisetask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/DutyPractice.png');
+                    }
+                    .bgImage_wordtask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/DutyFile.png');
+                    }
+                    .bgImage_examinationtask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/DutyExamination.png');
+                    }
+                    .bgImage_virtualtask{
+                        height: 16pt;
+                        width: 16pt;
+                        margin-right: 15px;
+                        background: url('./../../images/Offline.png');
+                    }
+                    .cont{
+                        flex: 1;
+                    }
+                }
+                .task-content{
+                  padding: 25px ;
+                  line-height: normal;
+                  font-size: 12pt;    
+                  font-family: MicrosoftYaHei;
+                  line-height: 16pt;
+                  font-weight: 400;
+                  color: #646464;
+                }
+                .task-notes{
+                  padding: 0 25px ;
+                  font-size: 11pt; 
+                  color: #888888;
+                  display: flex;
+                  .task-notes-time{
+                    flex: 1;
+                  } 
+                  .task-notes-date{
+                    text-align: right;
+                  } 
+                 
+                } 
+                .task-state{
+                  padding: 30px 25px 10px 25px;
+                  font-size: 11pt; 
+                  color: #888888;  
+                  width: 100%;
+                   .task-state-left{
+                      float: left;
+                      padding: 5px 11px;
+                      border-radius: 0.133333rem;
+                      border: 2px solid #2F5496;
+                      color: #2F5496;
+                      font-size: 11pt;
+                  } 
+                  .task-state-opr{
+                      float: right;
+                      .task-state-div{
+                          
+                          .task-title-questions{
+                              float: left;
+                              display: flex;
+                              flex-direction: row;
+                              .bgImage{
+                                  height: 17pt;
+                                  width: 17pt;
+                                  margin-right: 5px;
+                                  background: url('./../../images/QA.png');
+                                  background-size: contain;
+                              }
+                              .cont{
+                                  padding: 8px 0;
+                                  flex: 1;
+                              }
+                          }
+
+                          .task-title-notes{
+                              float: left;
+                              padding-left:30px;
+                              display: flex;
+                              flex-direction: row;
+                              .bgImage{
+                                height: 17pt;
+                                width: 17pt;
+                                margin-right: 5px;
+                                background: url('./../../images/Notes.png');
+                                background-size: contain;
+                              }
+                              .cont{
+                                  padding: 8px 3px;
+                                  flex: 1;
+                              }
+                          }
+                          .task-title-sign{
+                            float: left;
+                            padding-left:30px;
+                            display: flex;
+                            flex-direction: row;
+                            .bgImage{
+                              height: 19pt;
+                              width: 19pt;
+                              margin-right: 5px;
+                              background: url('./../../images/Workbench-Check.png');
+                              background-size: contain;
+                            }
+                            .cont{
+                                padding: 8px 3px;
+                                flex: 1;
+                            }
+                        }
+                      }
+                  } 
+                }
+                
+            }
+            .courseEvaluteList{
+                height: 100%;
+                padding: 10px 0;
+                display: flex;
+                flex-direction: column;
+                .overRate{
+                    height: fit-content;
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-end;
+                    flex-direction: row;
+                    padding: 10px 20px;
+                    font-size: 12pt;
+                    font-weight: 500;
+                    line-height: 24pt;
+                    height: 30pt;
+
+                    .rateBtn{
+                        height: 22pt;
+                        font-size: 9pt;
+                        line-height: 22pt;
+                        width: 40pt;
+                        background-color: #FDAD1B;
+                        color: #FFF;
+                        border-radius: 15pt;
+                    }
+
+
+                }
+                .rateDetail{
+                    flex: 1;
+                    display: flex;
+                    flex-direction: column;
+                    .list-title{
+                        font-size: 14pt;
+                        font-weight: bold;
+                        padding: 10px 0;
+                        height: fit-content;
+                    }
+                    .rateDetailList{
+                        flex:1;
+                        padding-bottom: 7vmax;
+                        .rateListItem{
+                            display: flex;
+                            flex-direction: column;
+                            padding: 10px 0;
+                            .studoDetail{
+                                padding: 10px 0;
+                                display: flex;
+                                flex-direction: row;
+                                .empHeader{
+                                    width: 75px;
+                                    height: 75px;
+                                    border-radius:50%;
+                                    background: url("./../../images/default.jpg");
+                                    margin-right: 20px;
+                                }
+                                .empContentList{
+                                    font-size: 34px;
+                                    .rateValue{
+                                      margin-top: 8px;
+                                      .photo span{
+                                          margin-right: 0;
+                                      }
+                                      .nohigh {
+                                        width: 0.3rem;
+                                        height: 0.3rem;
+                                        background-size: 0.3rem 0.3rem;
+                                      }
+                                      .high {
+                                        width: 0.3rem;
+                                        height: 0.3rem;
+                                        background-size: 0.3rem 0.3rem;
+                                      }
+                                    }
+                                }
+                                .sendRataDate{
+                                    font-size: 28px;
+                                    color: #888888;
+                                    flex: 1;
+                                    text-align: right;
+                                }
+                               
+                            }
+                            .stuRataValue{
+                                font-size: 30px;
+                                line-height: 38px;
+                                padding: 10px 0;
+                            }
+                            .useOpr{
+                                .coption{
+                                    float: right;
+                                    width:21pt;
+                                    color: initial;
+                                    height: 16pt;
+                                    background: url('./../../images/More.png');
+                                    background-repeat: no-repeat;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .course-entercourse{
+            width: 20vmax;
+            margin: 0 auto;
+          .am-button{
+            position: unset;
+          }
+            
+          .course-enterbtn{
+            background:#2F5496;
+            color: #fff;
+          }
+          .course-been-enter-btn
+          {
+            background:#969696;
+            color: #fff;
+          }
+        }
+    }
+    
+    .am-pull-to-refresh-content-wrapper{
+        height: 100%;
+    }
+    .contStatus{
+        padding-top: 50%;
+    }
+    
+}
+
+.mycourseHeader{
+    .am-navbar-right{
+    font-size: 14pt;
+    color:black;
+    }
+}
+
+.mycourseCommentHeader{
+    background: #fff;
+    z-index: 999;
+    .am-navbar-right{
+        font-size: 32px;
+    }
+    .am-navbar-title{
+        font-size: 34px;
+    }
+}
+.mycourseCommontCont{
+    margin-top: 35px;
+}
+.mycourseCommontBtn{
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    .submitComment-btn{
+        padding: 0 20px;
+        height: 30PX;
+        line-height: 30PX;
+        font-size: 16PX;
+    }
+}
+
+.mycourseNoteHeader{
+    box-shadow: 0px 4px 5px 0px rgba(0,0,0,0.14); 
+    .am-navbar-title{
+        font-size: 18PX;
+        font-family: MicrosoftYaHei;
+    }
+    .am-navbar-right{
+        font-size: 16PX;
+        font-family: MicrosoftYaHei;
+    }
+    .has-submit{
+        color: #323232;
+    }
+    .no-submit{
+        color: #2F5496;
+    }
+
+}
+
+.courseComment{
+    height: 100%;
+    width: 100%;
+    background: #fafafa;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 15pt;
+    color: #323232;
+    .am-list-body {
+        position: unset;
+    }
+    .mycourseCatalogCont{
+        flex:1;
+        padding: 20px 30px;
+        overflow-y: scroll;
+
+        .chapterCatalog{
+            height: 100%;
+            width: 100%;
+            .chapterCataloagitem{
+                padding: 20px 0;
+                .chapterCataloagname{
+                font-weight: bold;
+                }
+                .Cataloaglist-item{
+                    margin: 50px 0;
+                    .Cataloagtask-notes-date{
+                    padding: 10px 0;
+                    font-size: 14PX;
+                    color: #888888;
+                    }
+                }
+            }
+            .Cataloagtask-title{
+                display: flex;
+                .Cataloagcont{
+                    font-size: 15PX;
+                    line-height: 18PX;
+                    font-family: MicrosoftYaHei;
+                    color: #969696;
+                }
+                .CataloagbgImage_examinationtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #F96363;
+                    color: #F96363;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_scormtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #5EDC99;
+                    color: #5EDC99;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_wordtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #A7C1D4;
+                    color: #A7C1D4;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_videotask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #7C8EEE;
+                    color: #7C8EEE;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_Questionnairetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #76DEFC;
+                    color: #76DEFC;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_offlinetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #5AADFF;
+                    color: #5AADFF;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_virtualtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #2F5496;
+                    color: #2F5496;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_simtraintask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #DCC05E;
+                    color: #DCC05E;
+                    font-size: 12PX;
+                }
+                .CataloagbgImage_execisetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #FEB563;
+                    color: #FEB563;
+                    font-size: 12PX;
+                }
+            }
+        }
+
+
+    }
+}
+.go-rate{
+    display: flex;
+    justify-content: flex-end;
+}
+.close-comment{
+    position: relative;
+    background: #fff;
+    margin-bottom: 60px;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 6px 18px 0 rgba(0,0,0,0.18);
+}
+.open-comment{
+    position: relative;
+    height: 360px;
+    overflow: hidden;
+    background: #fff;
+    margin-bottom: 60px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px 0 rgba(0,0,0,0.18);
+}
+.state-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: #969696;
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    right: 0;
+}
+.showAllContain{
+    text-indent: 1em;
+    color: #969696;
+    font-size: 28px;
+    line-height: 38px;
+}
+.rataContentDetail{
+    // height: 100%;
+    padding: 10px 20px;
+    font-size: 32px;
+    .adm-rate{
+        --star-size: 31px !important;
+    }
+    .adm-rate-star{
+        padding: calc(var(--star-size) / 100);
+    }
+    .c-container{
+        .add-btn{
+            display: inline;
+            padding: 8px 20px;
+            border: 1px solid #dfe2e8;
+            font-size: 27px !important;
+        }
+        .user{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 24px;
+            margin-bottom: 0;
+            padding: 10px;
+            .userinfo{
+                display: flex;
+                align-items: center;
+                img{
+                    height: 60px;
+                    width: 60px;
+                    border-radius: 50%;
+                    margin-right: 10px;
+                }
+            }
+            .delete-btn{
+                background: #f56c6c;
+                padding: 10px;
+                border-radius: 50%;
+            }
+        }
+        
+        .c-card{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 5px;
+            margin: 25px auto;
+            box-shadow: 0 0 2px 3px rgba(0,0,0,0.02);
+            .c-title{
+                width: 68%;
+                .select{
+                    font-size: 29px;
+                    margin-bottom: 16px ;
+                    .c-select{
+                        font-size: 28px;
+                    }
+                    .t-select{
+                        font-size: 28px;
+                    }
+                }
+                .c-rate{
+                    display: flex;
+                    // justify-content: space-between;
+                    align-items: center;
+                    font-size: 29px;
+                    margin: 10px auto;
+                    .rate-title{
+                        width: 44%;
+                    }
+                }
+            }
+        }
+    }
+    .orange-rate{
+        color: #f7ba2a;
+        font-weight: 500;
+    }
+
+    .subtitle{
+        font-family: MicrosoftYaHei;
+        line-height: 24PX;
+        font-weight: 500;
+        font-size: 30px;
+        margin: 30px auto;
+    }
+    
+    .rcontent,.reasy,.rlogic{
+        display: flex;
+        flex-direction: row;
+        font-size: 29px;
+        // justify-content: space-between;
+        padding: 6px 10px !important;
+        color: #646464;
+        background: #fff;
+    }
+    .rcontent_title{
+        width: 65%;
+    }
+     
+    .am-textarea-item{
+        margin-top: 20px;
+        padding: 0px 20px !important ;
+        .am-textarea-label{
+            color: #646464;
+            font-size: 10px !important;
+        } 
+        .am-textarea-label-5{
+            width: 140px;
+        }
+    }
+
+    .am-textarea-control{
+        display: flex;
+        flex-direction: row;
+        :first-child{
+            font-size: 29px !important;
+            flex:1;
+            color: #646464;
+            border: none !important;
+        }
+        
+    }   
+}
+
+
+.coursNoteDetail{
+    height: 100%;
+    padding: 0 !important;
+    background: #fafafa;
+     .am-input-label{
+        font-size: 16PX !important;
+        line-height: 20PX;
+        color: #646464;
+        font-family: MicrosoftYaHei; 
+        margin-right: 20px;
+     }
+
+     .am-input-control{
+         input{
+            font-size: 16PX !important;
+            line-height: 20PX;
+            color: #646464;
+            font-family: MicrosoftYaHei;
+         }
+        :first-child{
+           font-size: 16PX !important;
+        }
+       
+     }
+
+    .am-textarea-item{
+        .am-textarea-label{
+            font-size: 16PX !important;
+            margin-right: 20px;
+            color: #646464;
+            font-family: MicrosoftYaHei; 
+        } 
+    }
+
+    .am-textarea-control{
+        display: flex;
+        flex-direction: row;
+        :first-child{
+            border: none !important;
+            font-size: 16PX !important;
+            flex:1;
+        }
+        
+    } 
+
+}
+.courseNote{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    .mycourseNoteCont{
+        margin-top: 20px;
+        flex: 1;
+        overflow: auto;
+        .note-title{
+        }
+        .note-content{
+            margin-top: 15px;
+        }
+    }
+}

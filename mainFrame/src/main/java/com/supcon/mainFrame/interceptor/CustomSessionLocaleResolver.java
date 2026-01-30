@@ -1,0 +1,38 @@
+package com.supcon.mainFrame.interceptor;
+
+import java.util.Locale;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+import javax.servlet.http.HttpSession;
+
+import org.apache.tomcat.jni.Local;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.ApplicationContext;
+import org.springframework.web.context.request.RequestContextHolder;
+import org.springframework.web.context.request.ServletRequestAttributes;
+import org.springframework.web.servlet.LocaleResolver;
+import org.springframework.web.servlet.handler.HandlerInterceptorAdapter;
+import org.springframework.web.servlet.i18n.LocaleChangeInterceptor;
+import org.springframework.web.servlet.i18n.SessionLocaleResolver;
+import org.springframework.web.servlet.support.RequestContextUtils;
+
+import com.supcon.commonResource.CustomRequest;
+
+
+
+/**
+ * 语言拦截器
+
+ *
+ */
+
+public class CustomSessionLocaleResolver  extends SessionLocaleResolver{ 
+	
+//	@Override
+//	public Locale resolveLocale(HttpServletRequest request) {
+//		Locale locale = resolveLocaleContext(request).getLocale();
+//		return (locale != null ? locale : request.getLocale());
+//	}
+}

@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "./static/css/main.69c39bdb.chunk.css",
+    "main.js": "./static/js/main.chunk.js",
+    "runtime-main.js": "./static/js/runtime-main.js",
+    "static/css/2.9bd27ad6.chunk.css": "./static/css/2.9bd27ad6.chunk.css",
+    "static/js/2.chunk.js": "./static/js/2.chunk.js",
+    "static/js/3.chunk.js": "./static/js/3.chunk.js",
+    "ddecc7f836da38734bef0d3d2235b938.js": "./ddecc7f836da38734bef0d3d2235b938.js",
+    "ddecc7f836da38734bef0d3d2235b938.js.LICENSE.txt": "./ddecc7f836da38734bef0d3d2235b938.js.LICENSE.txt",
+    "index.html": "./index.html",
+    "static/js/2.chunk.js.LICENSE.txt": "./static/js/2.chunk.js.LICENSE.txt",
+    "static/js/main.chunk.js.LICENSE.txt": "./static/js/main.chunk.js.LICENSE.txt",
+    "static/media/busy.svg": "./static/media/busy.c4668539.svg",
+    "static/media/classDefaultBg.439999f1.png": "./static/media/classDefaultBg.439999f1.png",
+    "static/media/courseDefaultBg.eb6e44bc.png": "./static/media/courseDefaultBg.eb6e44bc.png",
+    "static/media/default.svg": "./static/media/default.1f281972.svg",
+    "static/media/index.less": "./static/media/null.40ca95ec.png",
+    "static/media/disconnected.svg": "./static/media/disconnected.9c7ea75e.svg",
+    "static/media/empty-icon.svg": "./static/media/empty-icon.0e5fd287.svg",
+    "static/media/empty.svg": "./static/media/empty.f2b844b2.svg",
+    "static/media/examDefaultBg.9ec8b35b.png": "./static/media/examDefaultBg.9ec8b35b.png",
+    "static/media/login.less": "./static/media/login-bg.31ea05e6.jpg",
+    "static/media/spin.svg": "./static/media/spin.a71ffb17.svg",
+    "static/media/tuichuquanping.5cda137e.svg": "./static/media/tuichuquanping.5cda137e.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.js",
+    "static/css/2.9bd27ad6.chunk.css",
+    "static/js/2.chunk.js",
+    "static/css/main.69c39bdb.chunk.css",
+    "static/js/main.chunk.js"
+  ]
+}

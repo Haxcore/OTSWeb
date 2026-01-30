@@ -1,0 +1,82 @@
+.selectDepartmentPage{
+    padding: 20px 20px 120px 20px;
+}
+.select-container{
+    text-align: left;
+    .level_row{
+        display: flex;
+        align-items: center;
+    }
+    .am-accordion::before{
+        display: none !important;
+    }
+    .am-accordion-header::after{
+        display: none !important;
+    }
+    .am-accordion-content-box::after{
+        display: none !important;
+    }
+    .am-accordion .am-accordion-item .am-accordion-header i{
+        display: none !important;
+    }
+    .adm-radio{
+        --icon-size: 10px;
+        --gap: 0px;
+        --font-size: var(--adm-font-size-7);
+    }
+    .adm-radio .adm-radio-icon{
+        visibility: hidden;
+    }
+    .adm-radio-checked{
+        background: rgba(47, 84, 150, 0.1);
+        border-radius: 8px;
+        padding-right: 15px;
+    }
+    .am-accordion .am-accordion-item .am-accordion-header {
+        height: 64px ;
+        line-height: 64px;
+    }
+    .am-accordion .am-accordion-item .am-accordion-header[aria-expanded~="true"] .level_row .openstate{
+        width: 28px;
+        height: 28px;
+        background: url('../../../images/close.svg') no-repeat;
+        background-size: 130% 130%;
+    }
+    .am-accordion .am-accordion-item .am-accordion-header .level_row .openstate{
+        width: 26px;
+        height: 26px;
+        background: url('../../../images/open.svg') no-repeat;
+        background-size: 120% 120%;
+    }
+    
+}
+.footer-bar{
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    background-color: #fff;
+    padding: 10px 20px;
+    .btn-ok{
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        background-color:#2f5496 ;
+        color: #fff;
+    }
+    .btn-cancle{
+        display: flex;
+        justify-content: center;
+        flex: 1;
+        border: 1px solid #2f5496 !important;
+    }
+    a{
+        margin: 15px;
+    }
+    .am-button{
+        height: 70px !important;
+        line-height: 70px !important;
+    }
+}

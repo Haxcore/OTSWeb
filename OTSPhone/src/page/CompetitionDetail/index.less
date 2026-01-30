@@ -1,0 +1,256 @@
+.ProjectDetailPage{
+    height: 100%;
+    width: 100%;
+    overflow: auto;
+    .projectCont{
+        height: calc(100% - 29vh);
+        // height: 100%;
+        width: 100%;
+        padding: 0.1rem 1em;
+        background-color: #f6f6f6;
+    }
+    .CompetitionDetail-topInfo {
+        display: flex;
+        padding: 7pt 0em;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 16PX;
+    }
+
+    .CompetitionDetail-title{
+        height: fit-content;
+        // line-height: 22PX;
+        font-size: 0.4rem;
+        font-family: MicrosoftYaHei, MicrosoftYaHei-Bold;
+        font-weight: 700;
+        text-align: left;
+        color: #323232;
+    }
+
+    .CompetitionDetail-info {
+        color: #FAB427;
+        font-size: 0.35rem;
+    }
+
+    .project-tag {
+        border-radius: 20px;
+        border: 1px solid;
+        width: fit-content;
+        padding: 4px 10px;
+        font-size: 0.35rem;
+    }
+    .tag-compeleted{
+        border-color: red;
+        color: red;
+    }
+
+    .tag-incompele{
+        border-color: #73bef5;
+        color: #73bef5;
+    }
+    
+    .am-pull-to-refresh-content-wrapper{
+        height: 100%;
+    }
+    .contStatus{
+        padding-top: 50%;
+    }
+    .project-card {
+        // margin-top: 0.3rem;
+    }
+    .card {
+        width: 100%;
+        margin-top: 0.3rem;
+        background-color: #fff;
+        border-radius: 8px;
+        margin-bottom: 1em;
+        // padding: 15px 20px;
+        padding: 7pt 0.8em;
+        box-shadow: 1px 6px 6px #d9d9d9;
+    }
+}
+
+.projectHeader{
+    // height: fit-content;
+    .bgImage{
+        height:29vh;
+        width: 100%;
+        background: url('./../../images/projectBG.png') no-repeat;
+        background-size: 100% 100%;
+        .backIcon{
+        position: fixed;
+        left: 30px;
+        top: 30px;
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-right: 10px;
+        }
+    }
+    .am-navbar-right{
+    font-size: 16pt;
+    color:black;
+    }
+    .rightSet{
+        font-size: 12pt;
+    }
+}
+
+
+.StudyProjectItem {
+    div{
+        margin-right: 10px;
+    }
+
+    .StudyProjectItem-title {
+        margin-bottom: 0.2rem;
+        font-weight: 600;
+    }
+    
+    &-titleline{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &-titleline-left{
+        display: flex;
+        align-items: center;
+    }
+
+    .titleline-status {
+        // background-image: url("./../../images/train/projectIncompelete.svg");
+        background-repeat: no-repeat;
+        width:fit-content;
+        height: 34px;
+        color: #fff;
+        font-size: 0.35rem;
+        // font-weight: 600;
+        display: flex;
+        align-items: center;
+        // padding-left: 44px;
+        background-color: #3fa9f5;
+        border-radius: 20px;
+        padding: 0.2rem 0.2rem;
+    }
+
+    .titleline-name {
+        // margin-right: 30px;
+        font-size: 0.35rem;
+        // font-weight: 600;
+    }
+
+    .titleline-process {
+        width: 3rem;
+        display: flex;
+    }
+    .titleline-percent {
+        color: #3fa9f5;
+        font-weight: 600;
+    }
+
+
+    .StudyProjectItem-content{
+        // display: grid;
+        // grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        // grid-gap: 10px;
+        // align-content: flex-start;
+        height: 100%;
+        margin-top: 20px;
+    }
+
+
+    .round-row {
+        display: flex;
+        justify-content: space-around;
+    }
+    .task-box{
+        width: 100%;
+        height: 2.6rem;
+        padding: 0.4rem 0.5rem 0.25rem 0.4rem;
+        color: #fff;
+        border-radius: 6px;
+        margin-bottom: 0.2rem;
+        background-size:100% ;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        // font-size: 12px;
+    }
+
+    .task-box-left {
+        flex:1;
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+    }
+
+    .task-box-info {
+        font-size: 0.3rem;
+        div{
+            margin-bottom: 0.05rem;
+        }
+    }
+    
+    .task_name{
+        width: 80%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        // font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+    .task_time {
+        width: 85%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .round_rate{
+        display: flex;
+        align-items: center;
+        // margin-top: 28px;
+        div{
+            margin-right: 4px;
+        }
+    }
+    .type0{
+        background: url('../../images/train/personal_course.png') no-repeat;
+        background-size: cover;
+    }
+    .type1{
+        background: url('../../images/train/personal_exam.png') no-repeat;
+        background-size: cover;
+    }
+    .type2{
+        background: url('../../images/train/personal_quenair.png') no-repeat;
+        background-size: cover;
+    }
+
+    .project-type{
+        writing-mode: vertical-rl;
+        padding: 0.1rem;
+        transform: translate(0,-0.25rem);
+    }
+    .project-type0 {
+        background: url('../../images/train/type_course.png') no-repeat;
+        background-size: contain;
+        
+    }
+    .project-type1 {
+        background: url('../../images/train/type_quenair.png') no-repeat;
+        background-size: contain;
+        
+    }
+    .project-type2 {
+        background: url('../../images/train/type_exam.png') no-repeat;
+        background-size: contain;
+        
+    }
+}
+

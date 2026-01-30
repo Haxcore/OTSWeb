@@ -1,0 +1,84 @@
+// Copyright (c) 2017 PlanGrid, Inc.
+
+.scorm-container{
+  height: 100%;
+  padding: 25px ;
+}
+.pg-viewer-wrapper {
+  .pg-viewer {
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+
+     .pdf-view-div {
+      width: 100%;
+      height: 100%;
+
+      .pdf-viewer-container{
+        // width: 100%;
+        // height: 100%;
+      }
+
+      .pdf-controlls-container {
+        z-index: 10;
+        display: flex;
+        flex-direction: row;
+        font-size: 13pt;
+        height: 22pt;
+        position: fixed;
+        bottom: 2pt;
+        left: 4pt;
+        right: 0;
+
+        .view-control {
+          flex: 1;
+          height: 22pt;
+          line-height: 22pt;
+          border: 1pt solid;
+          border-radius: 15pt;
+          margin: 0 20pt;
+          text-align: center;
+          background: #ddddddb8;
+          opacity: 0.8;
+        }
+      }
+
+      .pdf-controlls-bottom {
+        z-index: 10;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        font-size: 18pt;
+        height: 22pt;
+        line-height: 0;
+        position: fixed;
+        bottom: 5pt;
+        left: 0;
+        right: 0;
+        margin: auto;
+        width: 56%;
+        color: #fff;
+        background-color: rgba(0, 0, 0, 0.62);
+        border-radius: 20px;
+
+        .page-numbers {
+          line-height: 30px;
+          font-size: 24px;
+
+          input {
+            text-align: center;
+            width: 40px;
+            border: none;
+            border-radius: 5px;
+          }
+        }
+      }
+
+      .pdf-loading {
+        position: absolute;
+        top: 40%;
+        left: 40%;
+      }
+    }
+  }
+}

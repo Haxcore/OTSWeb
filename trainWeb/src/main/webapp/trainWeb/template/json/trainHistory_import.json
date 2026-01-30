@@ -1,0 +1,76 @@
+[
+    {
+        "code": "E560",
+        "trainResult": {
+            "online": {
+                "total": 0,
+                "year": 0,
+                "month": 0
+            },
+            "offline": {
+                "total": 0,
+                "year": 0,
+                "month": 0
+            },
+            "examResult": {
+                "total": 0,
+                "year": 0,
+                "month": 0
+            }
+        },
+        "trainResultDetail": [
+            {
+                "name": "",
+                "time": 0,
+                "result": 100,
+                "lecturer": "",
+                "system": ""
+            },
+            {
+                "name": "",
+                "time": 0,
+                "result": 100,
+                "lecturer": "",
+                "system": ""
+            }
+        ]
+    },
+    {
+        "code": "E561",
+        "trainResult": {
+            "online": {
+                "total": 0,
+                "year": 0,
+                "month": 0
+            },
+            "offline": {
+                "total": 0,
+                "year": 0,
+                "month": 0
+            },
+            "examResult": {
+                "total": 0,
+                "year": 0,
+                "month": 0
+            }
+        },
+        "trainResultDetail": [
+            {
+                "name": "",
+                "type": 0,
+                "time": "",
+                "result": 100,
+                "lecturer": "",
+                "system": ""
+            },
+            {
+                "name": "",
+                "type": 0,
+                "time": "",
+                "result": 100,
+                "lecturer": "",
+                "system": ""
+            }
+        ]
+    }
+]

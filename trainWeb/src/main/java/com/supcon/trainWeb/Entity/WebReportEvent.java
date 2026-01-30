@@ -1,0 +1,30 @@
+package com.supcon.trainWeb.Entity;
+
+public enum WebReportEvent {
+
+	INIT, //重建报表
+	UPDATREPORT,//更新考试课程班级等报表
+	UPDATEDEP,// 部门成员更新
+	UPDATEQUARTERS,// 职位成员更新
+	UPDATEEMPLOYESTATE,//人员职位状态更新,
+	UPDATE_EMPLOYEE_INFO,//更新人员信息
+	UPDATE_EMPLOYEE_QUARTERS,//更新人员职位
+	UPDATE_EMPLOYEE_CREATE,//添加人员
+	UPDATE_EMPLOYEE_CONPLETEINFO, //任务完成
+	TRAINSYSTEM_PUBLIC, //培训体系发布
+	TRAININDUCTIONSYSTEM_PUBLIC,  //培训体系发布
+	TRAININDUCTIONSYSTEM_Validate, //过期
+	STUDYGROUP_PUBLIC,//发布学习项目
+	STUDYGROUP_UPDATE_USERS,//学习项目人员变化
+	TALENTTRAIN_UPDATE_USERS,//人才培训计划人员变化
+	TALENTTRAIN_PUBLIC,//发布人才培训计划
+	UPDATE_STUDYGRUOP_CONPLETEINFO,//学习项目完成
+	STUDYGROUP_ENTER,//参与学习项目
+	STUDYGROUP_EMPLOYEE_CONPLETEINFO, //学习项目环节任务完成（可能包含课程学习完成为获取学分、考试已提交但不及格的情况）
+	STUDYGROUP_DELETE_MEMBER,//学习项目删除人员
+	TALENTTRAIN_DELETE_MEMBER,//人才规划删除人员
+	COMPETITION_PUBLIC,    // 竞赛发布
+	COMPETITION_ENTER,    // 参与竞赛
+	LOGIN, //登录
+	;
+}

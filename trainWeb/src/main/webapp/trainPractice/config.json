@@ -1,0 +1,12 @@
+{
+    "url":"http://10.30.70.125:8802/#/",
+    "SUPCON OTSWeb":{
+        "title":"SUPCON OTSWeb",
+        "favicon":"./public/favicon.ico"
+    },
+    "TPT":{
+        "title":"TPT",
+        "favicon":"./public/favicon_tpt.ico"
+    },
+    "ruleIP": "127.0.0.1:8028"
+}

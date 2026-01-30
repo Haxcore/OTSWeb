@@ -1,0 +1,507 @@
+data:
+    - 
+      id: createExamnation
+      label: z_1040
+      children: 
+      -
+        id: completeExamnation 
+        label: z_1041
+      -
+        id: simpleExamnation 
+        label: z_1042 
+    - 
+      id: createCourse
+      label: z_1043
+      children: 
+      -
+        id: completeCourse  
+        label: z_1044
+      -
+        id: simpleCourse 
+        label: z_1045
+    - 
+      id: createUsers
+      label: z_1046
+    # - 
+    #   id: permissionAssignment
+    #   label: z_1047
+    - 
+      id: TrainCloudStudy
+      label: z_1048
+    -
+      id: TrainCloudManager 
+      label: z_1049
+      children: 
+      -
+        id: TranManagerInit 
+        label: auto_622 
+      -
+        id: TranManagerUpdate  
+        label: z_1054
+      -
+        id: TranManagerDelete  
+        label: z_1055
+
+# 创建考试
+createExamnation:
+  completeExamnation:
+    -
+      id: step1-1
+      title: z_1051
+      text: z_1052
+      detailText: z_1053
+      element:  "#trainWeb"
+      event:
+        eventType: mouseenter
+      pageFrame: main
+
+    -
+      id: step1-2 
+      title:  z_1056
+      text: z_1057
+      detailText: z_1058 
+      element:  '#menu_examinationManagement'
+      event:
+        eventType: click
+        beforeEvent: mouseenter
+        beforeElement: "#trainWeb"
+      pageFrame: main
+      nextFrame:
+        pageId: '#examinationHomePage'
+        contentId: .examinationHomePageBadyDom
+    -
+      id: step1-3
+      title:  z_1059
+      text: z_1060
+      detailText: z_1061
+      element:  '#addFullExamBtn'
+      event:
+        eventType: click
+      pageFrame: '#examinationHomePage'
+    -
+      id: step1-4
+      title:  z_1062
+      text: z_1063
+      detailText: z_1064
+      element:  '#addModal'
+      event:
+        eventType: click
+      pageFrame: '#examinationHomePage'
+
+  simpleExamnation:
+    -
+      id: step2-1
+      title:  z_1051
+      text: z_1052
+      detailText: z_1053
+      element:  "#trainWeb"
+      event:
+            eventType: mouseenter
+      pageFrame: main
+
+    -
+      id: step2-2 
+      title:  z_1056
+      text: z_1057
+      detailText: z_1058 
+      element:  '#menu_examinationManagement'
+      event:
+        eventType: click
+        beforeEvent: mouseenter
+        beforeElement: "#trainWeb"
+      pageFrame: main
+      nextFrame:
+        pageId: '#examinationHomePage'
+        contentId: .examinationHomePageBadyDom
+    -
+      id: step2-3
+      title:  z_1065
+      text: z_1066
+      detailText: z_1067 
+      element:  '#addSimpleExamBtn'
+      event:
+        eventType: click
+        beforeEvent: click
+        beforeElement: "#menu_examinationManagement"
+      pageFrame: '#examinationHomePage'
+      btnPosition: current
+      nextFrame:
+        pageId: '#examinationSimple'
+        contentId: .examinationSimpleBodyDom
+    -
+      id: step2-4
+      title:  z_1062
+      text: z_1068
+      detailText:  z_1069
+      element:  '.step_context'
+      event:
+        eventType: click
+      pageFrame: '#examinationSimple'
+
+# 创建课程 
+createCourse:
+
+  completeCourse:
+    -
+      id: step1-1
+      title:  z_1051
+      text: z_1052
+      detailText: z_1053
+      element:  "#trainWeb"
+      event:
+            eventType: mouseenter
+      pageFrame: main
+
+    -
+      id: step1-2 
+      title:  z_1070
+      text: z_1071
+      detailText: z_1072 
+      element:  '#menu_courseManagement'
+      event:
+        eventType: click
+        beforeEvent: mouseenter
+        beforeElement: "#trainWeb"
+      pageFrame: main
+      nextFrame:
+        pageId: '#courseMgr'
+        contentId: .courseMgrBodyDom
+    -
+      id: step1-3
+      title:  z_1073
+      text: z_1074
+      detailText: z_1075 
+      element:  '#createCompleteCourseBtn'
+      event:
+        eventType: click
+      pageFrame: '#courseMgr'
+    -
+      id: step1-4
+      title:  z_1062
+      text: z_1063
+      detailText: z_1076
+      element:  '#addCompleteCourseDlg'
+      event:
+        eventType: click
+      pageFrame: '#courseMgr'
+
+  simpleCourse:
+    -
+      id: step2-1
+      title:  z_1051
+      text: z_1052
+      detailText: z_1053
+      element:  "#trainWeb"
+      event:
+        eventType: mouseenter
+      pageFrame: main
+
+    -
+      id: step2-2 
+      title:  z_1070
+      text: z_1071
+      detailText: z_1072 
+      element:  '#menu_courseManagement'
+      event:
+        eventType: click
+        beforeEvent: mouseenter
+        beforeElement: "#trainWeb"
+      pageFrame: main
+      nextFrame:
+        pageId: '#courseMgr'
+        contentId: .courseMgrBodyDom
+    -
+      id: step2-3
+      title: z_1077
+      text: z_1078
+      detailText:  z_1079
+      element:  '#createSimpleCourseBtn'
+      event:
+        eventType: click
+        beforeEvent: click
+        beforeElement: "#menu_courseManagement"
+      pageFrame: '#courseMgr'
+      btnPosition: current
+      nextFrame:
+        pageId: '#courseSimple'
+        contentId: .courseSimplePageBodyDom
+    -
+      id: step2-4
+      title:  z_1062
+      text: z_1124
+      detailText: z_1125
+      element:  '.main_container'
+      event:
+        eventType: click
+      pageFrame: '#courseSimple'
+  
+# 创建人员
+createUsers:
+  -
+    id: step1-1
+    title:  z_1080
+    text: z_1081
+    detailText: z_1082
+    element:  "#oEmployeeNode"
+    event:
+          eventType: mouseenter
+    pageFrame: main
+
+  -
+    id: step1-2 
+    title:  z_1083
+    text: z_1084
+    detailText: z_1085
+    element:  '#menu_oPeolpleNode'
+    event:
+      eventType: click
+      beforeEvent: mouseenter
+      beforeElement: "#oEmployeeNode"
+    pageFrame: main
+    nextFrame:
+      pageId: '#EmployeeMgr'
+      contentId: .EmployeeMgrBodyDom
+  -
+    id: step1-3
+    title:  z_1086
+    text: z_1087
+    detailText: z_1088
+    element:  '#add_grid-table'
+    event:
+      eventType: click
+    pageFrame: '#EmployeeMgr'
+  -
+    id: step1-4
+    title:  z_1062
+    text: z_1063
+    detailText: z_1063
+    element:  '#panel-1'
+    event:
+      eventType: click
+    pageFrame: '#EmployeeMgr'
+
+# 云培训学习
+TrainCloudStudy:
+  -
+    id: step1-1
+    title:  z_1089
+    text: z_1090
+    detailText: z_1091
+    element:  "#Train"
+    event:
+          eventType: mouseenter
+    pageFrame: main
+
+  -
+    id: step1-2 
+    title:  z_1092
+    text: z_1093
+    detailText: z_1093 
+    element:  '#menu_oTrainList'
+    event:
+      eventType: click
+      beforeEvent: mouseenter
+      beforeElement: "#Train"
+    pageFrame: main
+    nextFrame:
+      pageId: '#TranList'
+      contentId: .TranListBodyDom
+  -
+    id: step1-3
+    title:  z_1094
+    text: z_1095
+    detailText: z_1095
+    element:  '.searchItem'
+    event:
+      eventType: click
+    pageFrame: '#TranList'
+  -
+    id: step1-4
+    title:  z_1096
+    text: z_1097
+    detailText: z_1098
+    element:  '.remoteListsDom'
+    event:
+      eventType: click
+    pageFrame: '#TranList'
+
+
+# 云培训管理
+TrainCloudManager:
+
+    TranManagerInit:
+      -
+        id: step1 # 唯一id
+        title:  z_1089  #详细步骤引导的标题
+        text: z_1090   # 详细步骤引导的介绍
+        detailText: z_1091  # 详细步骤右侧细节介绍（可考虑与上一项一致）
+        element:  "#Train" # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+              eventType: mouseenter  # 触发下一步的事件这样放暂时是防止以后如果需要事件相关的其他内容，暂时也可以扁平化处理
+        pageFrame: main  #当前iframe的id，若是外层主页可以为 main 等统一值
+
+      -
+        id: step2 
+        title:  z_1099
+        text: z_1100
+        detailText:  z_1101
+        element:  '#menu_oTrainListMgr'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click # 触发下一步的事件
+          beforeEvent: mouseenter # 该元素由mouseenter事件触发显示
+          beforeElement: "#Train" # 该元素由该dom触发显示的事件
+        pageFrame: main  # 所属iframe
+        nextFrame:
+          pageId: '#TranManger'  # 触发下一步需要跳转的iframe的id
+          contentId: .TranMangerPage  # 触发下一步需要跳转的iframe主页的content（用于辨识内容加载情况以及创建子页面遮罩）
+      
+      -   
+        id: step3 
+        title: z_1102
+        text: z_1103
+        detailText: z_1104
+        warningMsg: z_1105  # 无可选数据、高亮区域、页面不一致等情况时的提示语
+        element:  '#add_grid-table'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click  # 触发下一步的事件
+        pageFrame: "#TranManger"  # 所属iframe
+
+      -   
+        id: step4 
+        title:  z_1062 
+        text: z_1063
+        detailText:  z_1106
+        element:  "#editRemoteDlg"  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click
+        pageFrame: "#TranManger"  # 所属iframe
+
+  # 云培训管理————修改
+  
+    TranManagerUpdate:
+      -
+        id: step5 # 唯一id
+        title:  z_1089  #详细步骤引导的标题
+        text: z_1090   # 详细步骤引导的介绍
+        detailText: z_1091  # 详细步骤右侧细节介绍（可考虑与上一项一致）
+        element:  "#Train" # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+              eventType: mouseenter  # 触发下一步的事件这样放暂时是防止以后如果需要事件相关的其他内容，暂时也可以扁平化处理
+        pageFrame: main  #当前iframe的id，若是外层主页可以为 main 等统一值
+      - 
+        id: step6 
+        title:  z_1099  
+        text: z_1100
+        detailText: z_1101 
+        element:  '#menu_oTrainListMgr'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click # 触发下一步的事件
+          beforeEvent: mouseenter # 该元素由mouseenter事件触发显示
+          beforeElement: "#Train" # 该元素由该dom触发显示的事件
+        pageFrame: main  # 所属iframe
+        nextFrame:
+          pageId: '#TranManger'  # 触发下一步需要跳转的iframe的id
+          contentId: .TranMangerPage  # 触发下一步需要跳转的iframe主页的content（用于辨识内容加载情况以及创建子页面遮罩）
+
+      -   
+        id: step7 
+        title:  z_1107
+        text:   z_1108
+        detailText:  z_1109
+        element:  '#grid-table'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        warningMsg:  z_1110 # 无可选数据即高亮区域时的提示语
+        event:
+          eventType: click # 触发下一步的事件
+        pageFrame: "#TranManger"  # 所属iframe
+
+      -   
+        id: step8 
+        title: z_1111
+        text:   z_1112
+        detailText:  z_1113
+        element:  '#edit_grid-table'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click  # 触发下一步的事件
+        pageFrame: "#TranManger"  # 所属iframe
+      -   
+        id: step9 
+        title:  y_0207  
+        text:  z_1063 
+        detailText:  z_1114
+        element:  '#editRemoteDlg'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click
+        pageFrame: "#TranManger"  # 所属iframe
+
+  # 云培训管理————删除
+  
+    TranManagerDelete:
+      -
+        id: step10 # 唯一id
+        title:  z_1089   #详细步骤引导的标题
+        text: z_1090   # 详细步骤引导的介绍
+        detailText: z_1091  # 详细步骤右侧细节介绍（可考虑与上一项一致）
+        element:  "#Train" # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+              eventType: mouseenter  # 触发下一步的事件这样放暂时是防止以后如果需要事件相关的其他内容，暂时也可以扁平化处理
+        pageFrame: main  #当前iframe的id，若是外层主页可以为 main 等统一值
+      -   
+        id: step11 
+        title:  z_1099
+        text: z_1100
+        detailText: z_1101 
+        element:  '#menu_oTrainListMgr'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click # 触发下一步的事件
+          beforeEvent: mouseenter # 该元素由mouseenter事件触发显示
+          beforeElement: "#Train" # 该元素由该dom触发显示的事件
+        pageFrame: "main"  # 所属iframe
+        nextFrame:
+          pageId: '#TranManger'  # 触发下一步需要跳转的iframe的id
+          contentId: .TranMangerPage  # 触发下一步需要跳转的iframe主页的content（用于辨识内容加载情况以及创建子页面遮罩）
+
+      -  
+        id: step12 
+        title:  z_1115
+        text:  z_1116
+        detailText: z_1117
+        element:  '#grid-table'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        warningMsg: z_1110  # 无可选数据即高亮区域时的提示语
+        event:
+          eventType: click  # 触发下一步的事件
+        pageFrame: "#TranManger"  # 所属iframe
+
+      -   
+        id: step13 
+        title:  z_1118 
+        text: z_1119
+        detailText:  z_1120
+        element:  '#del_grid-table'  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click  # 触发下一步的事件
+        pageFrame: "#TranManger"  # 所属iframe
+      -
+        id: step14 
+        title: z_1121
+        text:   z_1122
+        detailText: z_1123
+        element:  "#confirmDlg"  # 当前步骤的高亮区域（需要区分id和class，最好使用id）
+        event:
+          eventType: click
+        pageFrame: "#TranManger"  # 所属iframe
+
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   

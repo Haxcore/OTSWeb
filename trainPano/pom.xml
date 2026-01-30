@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <artifactId>pomProject</artifactId>
+    <groupId>com.supcon</groupId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+
+  <artifactId>trainPano</artifactId>
+  <packaging>war</packaging>
+
+  <name>trainPano Maven Webapp</name>
+  <!-- FIXME change it to the project's website -->
+  <url>http://maven.apache.org</url>
+    <properties>
+        <grpc.version>1.55.1</grpc.version>
+		<!-- CURRENT_GRPC_VERSION -->
+		<protobuf.version>3.20.0</protobuf.version>
+    </properties>
+  <dependencies>
+  	<dependency>
+		<groupId>com.supcon</groupId> 
+	    <artifactId>TableObj</artifactId>
+	    <version>0.0.1-SNAPSHOT</version>
+    </dependency>
+	<dependency>
+		<groupId>com.supcon</groupId>
+		<artifactId>mediator</artifactId>
+		<version>0.0.1-SNAPSHOT</version>
+	</dependency>
+	<dependency>
+		<groupId>com.supcon</groupId>
+		<artifactId>organizeEntity</artifactId>
+		<version>0.0.1-SNAPSHOT</version>
+	</dependency>
+	<!-- 引用commonResource工程 -->
+	<dependency>
+		<groupId>com.supcon</groupId>
+		<artifactId>commonResource</artifactId>
+		<version>0.0.1-SNAPSHOT</version>
+		<type>war</type>
+	</dependency>
+
+	<dependency>
+		<groupId>com.supcon</groupId>
+		<artifactId>commonResource</artifactId>
+		<version>0.0.1-SNAPSHOT</version>
+		<type>jar</type>
+		<classifier>classes</classifier>
+		<scope>provided</scope>
+	</dependency>
+		
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>trainWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>trainWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>io.grpc</groupId>
+			<artifactId>grpc-bom</artifactId>
+			<version>${grpc.version}</version>
+			<type>pom</type>
+			<scope>import</scope>
+		</dependency>
+		<dependency>
+			<groupId>io.grpc</groupId>
+			<artifactId>grpc-netty-shaded</artifactId>
+			<scope>runtime</scope>
+			<version>${grpc.version}</version>
+		</dependency>
+		<dependency>
+			<groupId>io.grpc</groupId>
+			<artifactId>grpc-protobuf</artifactId>
+			<version>${grpc.version}</version>
+		</dependency>
+		<dependency>
+			<groupId>io.grpc</groupId>
+			<artifactId>grpc-stub</artifactId>
+			<version>${grpc.version}</version>
+		</dependency>
+		<dependency>
+		  <groupId>com.google.protobuf</groupId>
+		  <artifactId>protobuf-java</artifactId>
+		  <version>${protobuf.version}</version>
+		</dependency>
+  </dependencies>
+
+  <build>
+    <finalName>trainPano</finalName>
+    <pluginManagement><!-- lock down plugins versions to avoid using Maven defaults (may be moved to parent pom) -->
+      <plugins>
+      	<!-- 支持被其它War项目引用 -->
+		<plugin>
+			<artifactId>maven-war-plugin</artifactId>
+			<configuration>
+				<attachClasses>true</attachClasses>
+				<webResources>
+                	<resource>
+                    	<directory>${project.basedir}/lib</directory>
+                        <targetPath>WEB-INF/lib</targetPath>
+                        <filtering>false</filtering>
+                        <includes>
+                            <include>**/*.jar</include>
+                        </includes>
+                    </resource>
+                </webResources>
+			</configuration>
+		</plugin>
+		<!-- 支持被其它War项目引用 End -->
+      </plugins>
+    </pluginManagement>
+  </build>
+</project>

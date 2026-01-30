@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "./static/css/main.0298d065.chunk.css",
+    "main.js": "./static/js/main.chunk.js",
+    "runtime-main.js": "./static/js/runtime-main.js",
+    "static/css/2.9b7ef2dc.chunk.css": "./static/css/2.9b7ef2dc.chunk.css",
+    "static/js/2.chunk.js": "./static/js/2.chunk.js",
+    "static/js/3.chunk.js": "./static/js/3.chunk.js",
+    "fba171de7bad31878d85d80a4083a09d.js": "./fba171de7bad31878d85d80a4083a09d.js",
+    "fba171de7bad31878d85d80a4083a09d.js.LICENSE.txt": "./fba171de7bad31878d85d80a4083a09d.js.LICENSE.txt",
+    "index.html": "./index.html",
+    "static/js/2.chunk.js.LICENSE.txt": "./static/js/2.chunk.js.LICENSE.txt",
+    "static/js/main.chunk.js.LICENSE.txt": "./static/js/main.chunk.js.LICENSE.txt",
+    "static/media/arrow_up.4e3a969e.svg": "./static/media/arrow_up.4e3a969e.svg",
+    "static/media/arrowdown.04ef3ad7.svg": "./static/media/arrowdown.04ef3ad7.svg",
+    "static/media/index.less": "./static/media/trainSkillBG.adafd753.png",
+    "static/media/bronze_medal.798101a2.svg": "./static/media/bronze_medal.798101a2.svg",
+    "static/media/classDefaultBg.439999f1.png": "./static/media/classDefaultBg.439999f1.png",
+    "static/media/computer.1ee6f9f5.svg": "./static/media/computer.1ee6f9f5.svg",
+    "static/media/courseDefaultBg.eb6e44bc.png": "./static/media/courseDefaultBg.eb6e44bc.png",
+    "static/media/defaultMock.b453691f.jpg": "./static/media/defaultMock.b453691f.jpg",
+    "static/media/me.less": "./static/media/myCredit.e550a2bd.svg",
+    "static/media/examDefaultBg.9ec8b35b.png": "./static/media/examDefaultBg.9ec8b35b.png",
+    "static/media/gold_medal.07e7a035.svg": "./static/media/gold_medal.07e7a035.svg",
+    "static/media/houtui-shi.990e32a1.svg": "./static/media/houtui-shi.990e32a1.svg",
+    "static/media/qianjin-shi.110d337d.svg": "./static/media/qianjin-shi.110d337d.svg",
+    "static/media/result_success.abfdaf16.svg": "./static/media/result_success.abfdaf16.svg",
+    "static/media/shangyibu.893d77c2.svg": "./static/media/shangyibu.893d77c2.svg",
+    "static/media/silver_medal.e221fde8.svg": "./static/media/silver_medal.e221fde8.svg",
+    "static/media/tuichuquanping.5cda137e.svg": "./static/media/tuichuquanping.5cda137e.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.js",
+    "static/css/2.9b7ef2dc.chunk.css",
+    "static/js/2.chunk.js",
+    "static/css/main.0298d065.chunk.css",
+    "static/js/main.chunk.js"
+  ]
+}

@@ -1,0 +1,302 @@
+/* 登录页样式 */
+.login-bg{
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    background: url('../images/login-bg.png') no-repeat;
+    background-size: 100% 100%;
+    
+}
+.theme{
+    position: absolute;
+    top: 53px;
+    right: 53px;
+    color: #fff;
+    display: none;
+}
+.theme span{
+    padding: 0 3px;
+    font-size: 12px;
+    line-height: 18px;
+    font-family: 'SourceHanSansCN-Regular' 'SourceHanSansCN';
+}
+.main-container{
+    position: absolute;
+    top: 28%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.title-container{
+    margin-right: 520px;
+    margin-top: 105px;
+}
+.main-title{
+    font-size: 50px;
+    font-weight: 600;
+}
+.sub-title{
+    margin-top: 28px;
+    height: 18px;
+}
+.letter-version{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #e6e6e6;
+    line-height: 18px;
+    font-family: 'SourceHanSansCN-Regular' 'SourceHanSansCN';
+}
+.logging_txt{
+    margin-top: 30%;
+    font-size: 26px;
+    font-weight: bold;
+}
+.logging_img{
+    width: 40px;
+    margin-right: 20px;
+}
+.right-container{
+    width: 420px;
+}
+.jjsh_container{
+    width: max-content;
+}
+.logging_txt{
+    margin-top: 20%;
+    display: flex;
+    align-items: center;
+}
+.logging_nocode{
+    margin-top: 20%;
+    background: #fff;
+    color: red;
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 22px;
+    border-radius: 8px;
+}
+.input-container{
+    background: #fff;
+    border-radius: 8px;
+    height: auto;
+    padding: 45px;
+    box-shadow: 0 8px 20px 0 rgba(0,0,0,0.19);
+}
+.input-title-tip{
+    font-size: 24px;
+    line-height: 38px;
+    color: #595959;
+    font-weight: bold;
+    font-family: 'SourceHanSansCN-Regular' 'SourceHanSansCN';
+}
+.input-main{
+    margin: 16px 0 13px 0;
+}
+.el-input{
+    margin: 11px auto;
+}
+.el-input__suffix{
+    right: 0 !important;
+}
+.remember{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    line-height: 21px;
+    color: #595959;
+    font-family: 'SourceHanSansCN-Regular' 'SourceHanSansCN';
+}
+.psw_tip{
+    font-size: 12px;
+    line-height: 22px;
+    color: red;
+    font-weight: 600;
+}
+.change_remember{
+    justify-content: end;
+}
+.remember span{
+    color: #595959;
+}
+.submit-btn{
+    margin: 20px auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.el-button--primary{
+    width: 100%;
+    background-color: #2a54d1 !important;
+    border-color: #2a54d1 !important ;
+}
+input[type="text"], input[type="password"]{
+    border-radius: 4px !important;
+}
+.el-input__prefix{
+    color: #838383 !important;
+}
+.el-input__inner{
+    height: 42px !important;
+    line-height: 50px !important;
+}
+.el-input-group__append{
+    background-color: #2a54d1 !important;
+    color: #fff !important;
+}
+.el-input-group__append:hover{
+    cursor: pointer;
+}
+input[type="text"]::-webkit-input-placeholder,input[type="password"]::-webkit-input-placeholder{
+    color: #838383;
+}
+input[type="text"]::-webkit-input-placeholder,input[type="password"]::-moz-placeholder{
+    color: #838383;
+}   
+input[type="text"]::-webkit-input-placeholder,input[type="password"]::-ms-input-placeholder{
+    color: #838383;
+}  
+input[readonly]{
+    color: #000 !important;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner{
+    background-color: #2a54d1 !important;
+    border-color: #2a54d1 !important ;
+}
+.el-checkbox__input.is-checked+.el-checkbox__label{
+    color: #595959 !important;
+}
+.el-checkbox__label:hover{
+    color: #2a54d1 !important;
+}
+.changePSWD:hover{
+    cursor: pointer;
+    color: #2a54d1;
+    text-decoration: underline
+}
+.back-login{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 14px;
+    line-height: 21px;
+    color: #a3a2a2;
+    font-family: 'SourceHanSansCN-Regular' 'SourceHanSansCN';
+}
+.back-login:hover{
+    cursor: pointer;
+    color: #2a54d1;
+    text-decoration: underline
+
+}
+.right-container{
+    position: relative;
+}
+.mobileScan{
+    position: absolute;
+    right: 0;
+    top: 0;
+    cursor: pointer;
+}
+.qrcode_text{
+    width: 76px;
+    height: 22px;
+    position: absolute;
+    top: 30px;
+    right: 60px;
+    cursor: pointer;
+}
+.qrcode_img{
+    width: 73px;
+    height: 73px;
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    cursor: pointer;
+}
+.qrcodeurl{
+    width: 80%;
+}
+.mobliescan_nav{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.scn_text{
+    font-size: 18px;
+    font-family: Microsoft YaHei;
+    font-weight: bold;
+    color: #666;
+    line-height: 40px;
+    cursor: pointer;
+    display: inline-block;
+    margin: 0 20px;
+}
+.qrcodeurl{
+    width: 200px;
+    height: 200px;
+}
+.scn_text_bottom{
+    margin: 30px 0;
+    color: #666;
+    font-family: Microsoft YaHei;
+}
+.activeTab{
+    text-decoration: underline;
+}
+.tabchange{
+    cursor: pointer;
+    display: flex;
+    margin-top:40px
+}
+.verifyCodeInput{
+    display: flex;
+    align-items: center;
+}
+.sendVerifyCodeBtn{
+    padding:13px 10px !important;
+    max-width: 100px;
+    border-radius: 0 !important;
+}
+.sendVerifyCodeTxt{
+    color:#000;
+    min-width: 100px;
+    text-align: center;
+}
+.qr_picture_container{
+    position: relative;
+    margin-top: 25px;
+}
+.invalid_pictiure{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+.qrTxtInvalid{
+    margin-top: 30%;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+}
+.qrImgInvalid{
+    margin-top: 8%;
+    width: 50px;
+}

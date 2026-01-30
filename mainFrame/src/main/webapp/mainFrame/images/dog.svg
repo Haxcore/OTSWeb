@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层_2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e1a518;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        font-family: FranklinGothic-Medium, 'Franklin Gothic Medium';
+        font-size: 15.88px;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层_1">
+    <g>
+      <circle class="cls-1" cx="10" cy="10" r="10"/>
+      <text class="cls-2" transform="translate(5.27 15.12)"><tspan x="0" y="0">D</tspan></text>
+    </g>
+  </g>
+</svg>

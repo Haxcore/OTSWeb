@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.supcon</groupId>
+    <artifactId>pomProject</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+ 
+  <artifactId>organizeWeb</artifactId>
+  
+  <packaging>war</packaging>
+  <name>organizeWeb Maven Webapp</name>
+  <url>http://maven.apache.org</url>
+  <dependencies>
+     <dependency>
+      <groupId>com.supcon</groupId> 
+     	<artifactId>mediator</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    </dependency>
+      <!-- 引用commonResource工程 -->
+    <dependency>
+      <groupId>com.supcon</groupId> 
+     	<artifactId>commonResource</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    		<type>war</type>
+    </dependency>
+
+    
+    <dependency>
+      <groupId>com.supcon</groupId> 
+     	<artifactId>commonResource</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    		<type>jar</type>
+    		<classifier>classes</classifier>
+    	<scope>provided</scope>
+    
+    </dependency>
+    
+      <!-- 引用remoteLoginWeb工程 End -->
+      
+              <dependency>
+       <groupId>com.supcon</groupId> 
+     	<artifactId>organizeEntity</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    		<type>jar</type>
+    </dependency>
+  </dependencies>
+  <build>
+    <finalName>organizeWeb</finalName>
+     <plugins>
+     <!-- 支持被其它War项目引用 -->
+    <plugin>
+      <artifactId>maven-war-plugin</artifactId>
+      <configuration>
+        <attachClasses>true</attachClasses>
+      </configuration>
+    </plugin>
+    <!-- 支持被其它War项目引用  End-->
+  </plugins>
+  </build>
+</project>

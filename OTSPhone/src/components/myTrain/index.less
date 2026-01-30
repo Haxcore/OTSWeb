@@ -1,0 +1,530 @@
+.practice-modal{
+  height: 100%;
+  .tableHead{
+    display: flex;
+    color: #000;
+    width: 100%;
+    font-weight: 800;
+    position: relative;
+    justify-content: center;
+    .close{
+      position: absolute;
+      top: -10px;
+      right: 20px;
+      font-size: 0.5rem;
+      font-weight: 600;
+    }
+  }
+  .adm-center-popup-wrap{
+    max-width: 100vw;
+  }
+}
+.scene-check-board {
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  pointer-events: none;
+  z-index: 1; /* TODO Solve this in HTML */
+}
+#canvas {
+  display: none;
+}
+.tooltip {
+  position: absolute;
+  width: 100%;
+  top: 10px;
+  left: 0;
+  height: 32px;
+  .pan_head_nums{
+      text-align: center;
+      line-height: 32px;
+      span{
+          color: #000;
+      }
+  }
+  .pan_head_index{
+      text-align: right;
+      button{
+          color: #000;
+          border: #000;
+          cursor: auto;
+          display: inline-block;
+      }
+      button:hover{
+          color: #000;
+      }
+      span{
+          display: inline-block;
+      }
+  }
+  .ant-steps-label-vertical .ant-steps-item-content{
+      margin: 0;
+  }
+}
+
+.contextMenu-wrap{
+  z-index: 100;
+  position: fixed;
+  background: linear-gradient(to right, #c6c7cf, #f0f0f0);
+  box-shadow: 0px 2px 5px #999999;
+  border-radius: 4px;
+  padding-top: 5px;
+  .contextMenu-option{
+      padding: 0px 50px 2px 15px;
+      min-width: 160px;
+      cursor: default;
+      font-size: 14px;
+      &:hover {
+          background: #388bfe;
+          color: white;
+      }
+      &:active {
+          color: #b5b7be;
+          background: linear-gradient(to top, #555, #444);
+      }
+  }
+  .contextMenu-separator{
+      width: 100%;
+      height: 1px;
+      background: #b5b7be;
+      margin: 2px 0;
+  }
+}
+
+// }
+
+.practice_modal{
+  height: 100vh;
+  width: 100vw;
+  padding-top: 10px !important;
+  // max-height: 100vh;
+  // border-radius: 0;
+  .adm-auto-center-content{
+    width: 100%;
+  }
+  .adm-modal-content{
+    max-height: calc(100% - 40pt);
+  }
+  .headNameTip{
+    display: flex;
+    div{
+      width: 50%;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+  .modal-tab {
+    width: 100%;
+    height: calc(100% - 49pt);
+    min-height: 250px;
+    position: relative;
+    .deleteVideo{
+      position: absolute;
+      right: 0;
+      top: -15px;
+      color: red;
+      cursor: pointer;
+    }
+    .countdown{
+      position: absolute;
+      top: -10px;
+      left: 0;
+      font-size: 15px;
+      font-weight: 600;
+      width: 165px;
+      text-align: center;
+      height: 60px;
+      line-height: 30px;
+      background-color: hsla(0,0%,100%,.7);
+      color: #000;
+      padding: 15px;
+      font-size: 30px;
+    }
+    .modal-tab-video {
+        width: 100%;
+        height: 100%;
+    }
+    .pdf-current {
+        height: 500px;
+        text-align: center;
+    }
+    .pdf-list {
+        display: flex;
+        height: 100px;
+    }
+    .yulanPdf{
+      width: 100%;
+      height: calc(100% - 100px);
+      .yulanPdfContent{
+        position: relative;
+        width: 100%;
+        height: 100%;
+        .ownPdfName{
+          position: absolute;
+          background-color: rgb(50, 54, 57);
+          color: #ddd;
+          top: 3px;
+          left: 60px;
+          line-height: 50px;
+          height: 50px;
+          width: 38%;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+        .countdown{
+          position: absolute;
+          top: 35px;
+          left: 0;
+          font-size: 15px;
+          font-weight: 600;
+          width: 165px;
+          text-align: center;
+          height: 60px;
+          line-height: 30px;
+          background-color: hsla(0,0%,100%,.7);
+          color: #000;
+          padding: 15px;
+          font-size: 30px;
+        }
+      }
+      .yulanText{
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #ddd;
+      }
+    }
+    .pdfItems{
+      width: 100%;
+      display: flex;
+      overflow-x: auto;
+      height: 50px;
+      div{
+        width: auto;
+        min-width: 40px;
+        display: inline-block;
+        margin: 5px;
+        height: 40px;
+        line-height: 40px;
+        border-radius: 10px;
+        text-align: center;
+      }
+      .pdfItem{
+        border: 1px solid #ddd;
+      }
+      .pdfItemClick{
+        border: 1px solid rgb(75, 75, 227);
+      }
+    }
+    .evaminationForm{
+      width: 100%;
+      .ant-form-item{
+        width: 200px;
+      }
+    }
+  }
+  .step_detal_title{
+    margin-bottom: 10px;
+  }
+  .addExamination{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+  .modal_subject_btn{
+    height: 30pt;
+    text-align: right;
+    position: absolute;
+    right: 0;
+    bottom: -22pt;
+    button{
+      margin-left: 10px;
+    }
+    // .submit{
+    //   background-color: #fc5531;
+    //   color: #fff;
+    // }
+    .reset{
+      background-color: #1677ff;
+      color: #fff;
+    }
+    .cancel{
+      color: #999aaa;
+
+    }
+  }
+}
+.practice_modal_H{
+  height: 100vh;
+  width: 100vw;
+  padding-top: 10px !important;
+  max-height: 100vh;
+  border-radius: 0;
+  .adm-auto-center-content{
+    width: 100%;
+  }
+  .adm-modal-content{
+    max-height: calc(100% - 20pt);
+  }
+  .headNameTip{
+    display: flex;
+    div{
+      width: 50%;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+  .modal-tab {
+    width: 100%;
+    height: calc(100% - 49pt);
+    min-height: 250px;
+    position: relative;
+    .deleteVideo{
+      position: absolute;
+      right: 0;
+      top: -15px;
+      color: red;
+      cursor: pointer;
+    }
+    .countdown{
+      position: absolute;
+      top: -10px;
+      left: 0;
+      font-size: 15px;
+      font-weight: 600;
+      width: 165px;
+      text-align: center;
+      height: 60px;
+      line-height: 30px;
+      background-color: hsla(0,0%,100%,.7);
+      color: #000;
+      padding: 15px;
+      font-size: 30px;
+    }
+    .modal-tab-video {
+        width: 100%;
+        height: 100%;
+    }
+    .pdf-current {
+        height: 500px;
+        text-align: center;
+    }
+    .pdf-list {
+        display: flex;
+        height: 100px;
+    }
+    .yulanPdf{
+      width: 100%;
+      height: calc(100% - 100px);
+      .yulanPdfContent{
+        position: relative;
+        width: 100%;
+        height: 100%;
+        .ownPdfName{
+          position: absolute;
+          background-color: rgb(50, 54, 57);
+          color: #ddd;
+          top: 3px;
+          left: 60px;
+          line-height: 50px;
+          height: 50px;
+          width: 38%;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+        .countdown{
+          position: absolute;
+          top: 35px;
+          left: 0;
+          font-size: 15px;
+          font-weight: 600;
+          width: 165px;
+          text-align: center;
+          height: 60px;
+          line-height: 30px;
+          background-color: hsla(0,0%,100%,.7);
+          color: #000;
+          padding: 15px;
+          font-size: 30px;
+        }
+      }
+      .yulanText{
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #ddd;
+      }
+    }
+    .pdfItems{
+      width: 100%;
+      display: flex;
+      overflow-x: auto;
+      height: 50px;
+      div{
+        width: auto;
+        min-width: 40px;
+        display: inline-block;
+        margin: 5px;
+        height: 40px;
+        line-height: 40px;
+        border-radius: 10px;
+        text-align: center;
+      }
+      .pdfItem{
+        border: 1px solid #ddd;
+      }
+      .pdfItemClick{
+        border: 1px solid rgb(75, 75, 227);
+      }
+    }
+    .evaminationForm{
+      width: 100%;
+      .ant-form-item{
+        width: 200px;
+      }
+    }
+  }
+  .step_detal_title{
+    margin-bottom: 10px;
+  }
+  .addExamination{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+  .modal_subject_btn{
+    height: 30pt;
+    text-align: right;
+    position: absolute;
+    right: 0;
+    bottom: -22pt;
+    button{
+      margin-left: 10px;
+    }
+    // .submit{
+    //   background-color: #fc5531;
+    //   color: #fff;
+    // }
+    .reset{
+      background-color: #1677ff;
+      color: #fff;
+    }
+    .cancel{
+      color: #999aaa;
+
+    }
+  }
+}
+
+.nodeinfo-modal{
+.setStep_text{
+  text-align: right;
+  button{
+    margin-left: 10px;
+  }
+}
+}
+
+.add_modal{
+  text-align: center;
+  background-color: #ddd;
+  .addTip_btn{
+      text-align: right;
+      margin-top: 40px;
+      position: absolute;
+      right: 20px;
+      bottom: 10px;
+      .okBtn{
+          margin-right: 10px;
+      }
+  }
+  .question-left {
+      float: left;
+      width: 20%;
+      overflow-x: auto;
+      background-color: white;
+      padding: 10px;
+      height: 100%;
+
+      h2{
+        border-bottom: 1px solid #ddd;
+      }
+      .ant-tree-title{
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+      }
+  }
+  .question-right {
+      float: left;
+      width: calc(60% - 70px);
+      height: 100%;
+      background-color: white;
+      padding: 10px;
+      overflow-y: auto;
+      border-left: 5px solid #ddd;
+      .ant-form-item{
+        margin-bottom: 10px;
+      }
+      .addQuestionBtnSearch{
+        text-align: right;
+        margin-bottom: 10px;
+        button{
+          margin-left: 10px;
+        }
+      }
+  }
+  .question-right-selected{
+    width: 20%;
+    padding: 10px;
+    background-color: white;
+    float: right;
+    height: 100%;
+    .selectedItem{
+      height: calc(100% - 30px);
+      overflow-y: auto;
+      border-top: 1px solid #ddd;
+      .selectedItemText{
+        width: calc(100% - 20px);
+        height: 22px;
+        line-height: 22px;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+      }
+      .closeBtn{
+        position: absolute;
+        height: 22px;
+        line-height: 22px;
+        right: 0px;
+        top: 0;
+        color: red;
+        cursor: pointer;
+      }
+    }
+  }
+  .topicDetail{
+    position: absolute;
+    background-color: #fff;
+    left: 0;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+  }
+}

@@ -1,0 +1,440 @@
+.scene-check-board {
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    pointer-events: none;
+    z-index: 1; /* TODO Solve this in HTML */
+}
+#canvas {
+    display: none;
+}
+#container{
+  position: relative;
+  .headContent{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    height: 0.5rem;
+    @media (max-width: 600px){
+        .pan_head_index{
+            width: 50%
+        }
+        .progressStep{
+            width: 50%;
+        }
+    }
+    @media (min-width: 600px){
+        .pan_head_index{
+            width: 30%;
+            max-width: 330px;
+        }
+        .progressStep{
+            width: 30%;
+            max-width: 330px;
+            margin-left: auto;
+        }
+    }
+
+  }
+    .pan_head_index{
+        height: 100%;
+        display: flex;
+        align-items: center;
+        background-color: rgba(0, 24, 26, 0.4);
+        cursor: pointer;
+        .panName{
+            text-align: left;
+            padding-left: 20px;
+            height: 32px;
+            line-height: 32px;
+            width: 100%;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            .panNameRight{
+                color: #fff;
+                margin-left: 10px;
+                width: calc(100% - 20px);
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+                font-size: 0.2rem;
+            }
+            .popoverTipContent{
+                display: flex;
+                align-items: center;
+                margin-right: 5px;
+            }
+        }
+    }
+    .rightThreeBtn{
+        display: flex;
+        height: 60px;
+        position: fixed;
+        bottom: 10px;
+        right: 100px;
+        button{
+            background-color: rgba(0, 24, 26, 1);
+            color: #fff;
+            border: none;
+            display: flex;
+            align-items: center;
+            margin-right: 20px;
+            font-size: 0.2rem;
+            height: 50px;
+            line-height: 50px;
+            white-space: nowrap;
+        }
+        button[disabled]{
+            background-color: rgba(0, 24, 26, 0.6);
+            span{
+                color: #fff;
+            }
+        }
+        .buttonIconLeft{
+            width: 20px;
+            height: 20px;
+            margin-right: 5px;
+            transform: rotate(180deg);
+        }
+        .buttonIcon{
+            width: 20px;
+            height: 20px;
+            margin-right: 5px;
+        }
+    }
+    
+    
+    .progressStep{
+        display: flex;
+        align-items: center;
+        color: white;
+        background-color: rgba(0, 24, 26, 0.75);
+        height: 100%;
+        padding-left: 5px;
+        line-height: 100%;
+        position: relative;
+        .ant-progress{
+            display: inline-block;
+            color: white;
+            width: 270px;
+        }
+        .progreeNum{
+            margin-left: 5px;
+            display: inline-block;
+            text-align: center;
+            max-width: 100px;
+            white-space: nowrap;
+            height: 0.5rem;
+            line-height: 0.5rem;
+        }
+    }
+    .headStepStyle{
+        .ant-steps-item-title{
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            width: 100%;
+        }
+    }
+    .ant-steps-label-vertical .ant-steps-item-content{
+        margin: 0;
+    }
+    .rightAllCarousel{
+        position: fixed;
+        right: 0;
+        top: 100px;
+        height: calc(100vh - 200px);
+        width: 100px;
+        display: flex;
+        flex-wrap: wrap;
+        overflow-y: auto;
+        .carouselItem{
+            width: 100px;
+            height: 20px;
+            padding: 5px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            text-align: center;
+            line-height: 20px;
+            color: #fff;
+            cursor: pointer;
+        }
+    }
+}
+
+.allStepModal{
+    .entryPano{
+        background-color: #48a4e1;
+        color: #fff;
+        height: 24px;
+        line-height: 18px;
+        padding: 2px 6px;
+        border-radius: 12px;
+        font-size: 12px;
+        min-width: 100px;
+    }
+    .adm-center-popup-wrap{
+        width: 100vw;
+        min-width: 100vw;
+        .adm-modal-body{
+            padding: 0;
+        }
+        .tableHead{
+            display: flex;
+            width: 100vw;
+            position: relative;
+            height: 0.5rem;
+            padding: 0 10px;
+            .close{
+                position: absolute;
+                right: 20px;
+                top: -10px;
+                font-size: 0.5rem;
+                height: 0.5rem;
+                line-height: 0.5rem;
+                font-weight: 600;
+            }
+        }
+        .adm-modal-content{
+            .tableDiv{
+                // overflow-y: auto;
+                // height: 50vh;
+                .stepTableItemClick{
+                    background-color: #f7eeee !important;
+                }
+                .stepTableItem{
+                    display: flex;
+                    flex-wrap: wrap;
+                    padding: 10px;
+                    background-color: rgb(181 172 172 / 50%);
+                    margin-bottom: 10px;
+                    cursor: pointer;
+                    .th0, .th1, .th2{
+                        width: 100%;
+                        display: flex;
+                        align-items: center;
+                        font-size: 0.2rem;
+                    }
+                    .stepTableItemTitle{
+                        width: 2rem;
+                        font-size: 0.2rem;
+                        white-space: nowrap;
+                        text-align: right;
+                    }
+                }
+                
+            }
+            // .tableDiv::-webkit-scrollbar{
+            //     width: 5px;
+            // }
+        }
+    }
+}
+.contextMenu-wrap{
+    z-index: 100;
+    position: fixed;
+    background: linear-gradient(to right, #c6c7cf, #f0f0f0);
+    box-shadow: 0px 2px 5px #999999;
+    border-radius: 4px;
+    padding-top: 5px;
+    .contextMenu-option{
+        padding: 0px 50px 2px 15px;
+        min-width: 160px;
+        cursor: default;
+        font-size: 14px;
+        &:hover {
+            background: #388bfe;
+            color: white;
+        }
+        &:active {
+            color: #b5b7be;
+            background: linear-gradient(to top, #555, #444);
+        }
+    }
+    .contextMenu-separator{
+        width: 100%;
+        height: 1px;
+        background: #b5b7be;
+        margin: 2px 0;
+    }
+}
+// }
+
+
+.nodeinfo-modal{
+  .setStep_text{
+    text-align: right;
+    button{
+      margin-left: 10px;
+    }
+  }
+}
+.leftBottomOpen{
+    position: fixed;
+    left: 30px;
+    bottom: 20px;
+    color: #fff;
+    line-height: 50px;
+    width: 140px;
+    cursor: pointer;
+    color: #fff;
+    z-index: 99;
+    .leftnameIcon{
+        height: 50px;
+        display: flex;
+        align-items: center;
+        min-width: 140px;
+        max-width: 140px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+    .leftCarousel{
+        width: 140px;
+        height: calc(100vh - 120px);
+        overflow-y: auto;
+        overflow-x: hidden;
+        animation: xunhuan 1s infinite;
+        animation-timing-function:linear;
+        animation-iteration-count: 1;
+        @keyframes xunhuan{
+            0%{
+                height: 0;
+            }
+            50%{
+                height: 50vh;
+            }
+            100%{
+                height: calc(100vh - 100px);
+            }
+        }
+        .carouselAllitem{
+            width: 100%;
+            height: max-content;
+            min-height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            .carouselItem{
+                cursor: pointer;
+                margin: 0;
+                height: 90px;
+                color: #fff;
+                text-align: center;
+                min-height: 90px;
+                margin-top: 10px;
+                border: 1px solid #f2ebeb;
+                border-radius: 12px;
+                overflow: hidden;
+            }
+        }
+    }
+    .leftCarousel::-webkit-scrollbar{
+        width: 5px;
+        background-color: #ddd;
+    }
+}
+
+.rightBottomIcon{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    .panoprofile{
+        text-align: center;
+        height: 50px;
+        margin-top: 10px;
+        .content{
+            height: 50px;
+            width: 50px;
+            border-radius: 25px;
+            background-color: #ddd;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+    .historyLearn{
+        margin-top: 10px;
+        text-align: center;
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+        background-color: #ddd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .cancelShou{
+        text-align: center;
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+        background-color: #ddd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.tagproFile{
+    position: fixed;
+    right: 40px;
+    bottom: 25px;
+    text-align: center;
+    height: 50px;
+    .content{
+        height: 50px;
+        width: 50px;
+        border-radius: 25px;
+        background-color: #c3bdbd;
+        color: #000;
+        text-align: center;
+        line-height: 50px;
+        cursor: pointer;
+    }
+}
+.rightBottomOpen{
+    position: fixed;
+    right: 50px;
+    bottom: 25px;
+    text-align: center;
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    background-color: #c3bdbd;
+    color: #000;
+    text-align: center;
+    line-height: 50px;
+    cursor: pointer;
+}
+
+.redAnimation{
+    animation: opacityTag 1s infinite;
+    animation-timing-function:linear;
+    animation-iteration-count: 5;
+    @keyframes opacityTag{
+        0%{
+            background-color: black;
+        }
+        50%{
+            background-color: red;
+        }
+        100%{
+            background-color: black;
+        }
+    }
+}
+.addEntryModal{
+    .addEntryModalText{
+        
+    }
+}

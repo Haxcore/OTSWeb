@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.supcon</groupId>
+    <artifactId>pomProject</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+ 
+  <artifactId>commonResource</artifactId>
+ 
+  <packaging>war</packaging>
+  <name>commonResource Maven Webapp</name>
+  <url>http://maven.apache.org</url>
+  <dependencies>
+    <dependency>
+      <groupId>com.supcon</groupId> 
+     	<artifactId>util</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    </dependency>
+       <!-- 海南统一身份依赖包 -->
+		
+		<dependency> 
+			<groupId>com.sinopec.siam.am</groupId>  
+			<artifactId>siam-am-agent-simple</artifactId>  
+			<version>3.3.RELEASE</version>  
+			<scope>system</scope>  
+			<systemPath>${project.basedir}/lib/siam-am-agent-simple-3.3.RELEASE.jar
+			</systemPath>
+		</dependency>
+		
+		<dependency> 
+			<groupId>com.sinopec.siam.provisioning.clients</groupId>  
+			<artifactId>siam-provisioning-subscriber-clients</artifactId>  
+			<version>3.3.RELEASE</version>  
+			<scope>system</scope>  
+			<systemPath>${project.basedir}/lib/siam-provisioning-subscriber-clients-3.3.RELEASE.jar
+			</systemPath>
+		</dependency>
+        
+	     
+  </dependencies>
+  <build>
+    <finalName>commonResource</finalName>
+     <plugins>
+     <!-- 支持被其它War项目引用 -->
+    <plugin>
+      <artifactId>maven-war-plugin</artifactId>
+      <configuration>
+        <attachClasses>true</attachClasses>
+        <webResources>
+                        <resource>
+                            <directory>${project.basedir}/lib</directory>
+                            <targetPath>WEB-INF/lib</targetPath>
+                            <filtering>false</filtering>
+                            <includes>
+                                <include>**/*.jar</include>
+                            </includes>
+                        </resource>
+          </webResources>
+      </configuration>
+    </plugin>
+    <!-- 支持被其它War项目引用  End-->
+  </plugins>
+  </build>
+</project>

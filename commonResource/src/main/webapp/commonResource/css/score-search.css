@@ -1,0 +1,139 @@
+/* 通用头部筛选样式start */
+.search-btn-group-right {
+	width: 100%;
+	display: flex;
+	justify-content: flex-end;
+}
+
+.search-btn-group-right>button {
+	margin-right: 10px;
+}
+.get-height {
+	height: auto;
+}
+.header-search-close {
+	height: auto;
+}
+.courseMgr-header-search {
+	display: flex;
+	flex-direction: column;
+	height: auto;
+	overflow: hidden;
+	margin-right: 38px;
+}
+.headerSearch_hidden_top{
+	display: flex;
+	flex-wrap: wrap;
+	margin-bottom: 10px;
+}
+.courseMgr-header-main{
+	position: relative;
+	width: calc(100% - 10px);
+}
+.courseMgr-header-top{
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	align-items: center;
+	padding: 10px 10px 10px 0px;
+} 
+.courseMgr-header-top .search-formItem-top{
+	display: flex;
+	padding: 10px 10px 0px 10px;
+	min-width: 330px;
+}
+.courseMgr-header-top-left{
+	display: flex;
+	flex-wrap: wrap;
+}
+.search-formItem {
+	display: flex;
+	padding: 10px 10px 0px 10px;
+	min-width: 330px;
+}
+.search-formItem-top {
+	display: flex;
+	/* margin-right: 20px; */
+}
+.courseMgr-header-top .search-formItem  label{
+	padding: 7px 8px 0 7px;
+	width: 75px;
+}
+.courseMgr-header-top .search-formItem-top  label{
+	padding: 7px 8px 0 7px;
+	width: 75px;
+}
+
+.courseMgr-header-search .search-formItem  label{
+	padding: 7px 8px 0 7px;
+	width: 75px;
+}
+
+
+.search-sonItem-top {
+	display: flex;
+	position: relative;
+	margin-left: 10px;
+}
+
+.search-sonItem-top>.lbl {
+	margin: 0 5px 0 5px;
+}
+.search-sonItem{
+	display: flex;
+}
+.search-sonItem-top .input-group-addon{
+	width: fit-content;
+	max-height: 34px;
+}
+.search-sonItem .input-group-addon{
+	width: fit-content;
+	max-height: 34px;
+}
+.courseMgr-header-btn {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: nowrap;
+	align-items: end;
+	margin: 10px 0px 10px 0px;
+}
+
+.no-showAllSearch-btn {
+	display: none !important;
+}
+
+.glyphicon-menu-down ,.glyphicon-menu-up, .glyphicon-search {
+	color: white;
+	font-size: 18px;
+}
+
+.search-menu-btn-box {
+	align-self:center;
+	width: 28px;
+	height: 28px;
+	text-align: center;
+	line-height: 32px;
+	background-color: #00aa55;
+	border-radius: 5px;
+	position: absolute;
+    right: 10px;
+	top: 20px;
+}
+
+.search-menu-btn-box:hover {
+	cursor: pointer;
+}
+
+.search-menu-btn-box-test>button {
+	background-color: #3cb377;
+	width: 50px;
+	height: 50px
+}
+
+.divider-box {
+	margin-right: 20px;
+}
+
+
+/* 通用头部筛选样式end */

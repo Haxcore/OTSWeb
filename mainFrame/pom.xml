@@ -1,0 +1,205 @@
+<?xml version="1.0"?>
+<project
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd"
+	xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>com.supcon</groupId>
+		<artifactId>pomProject</artifactId>
+		<version>0.0.1-SNAPSHOT</version>
+	</parent>
+
+	<artifactId>mainFrame</artifactId>
+
+	<packaging>war</packaging>
+	<name>mainFrame Maven Webapp</name>
+	<url>http://maven.apache.org</url>
+	<dependencies>
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>mediator</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+		</dependency>
+
+
+		<!-- 引用otsWeb工程 -->
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>otsWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>otsWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+
+		</dependency>
+
+		<!-- 引用otsWeb工程 End -->
+
+
+		<!-- 引用organizeWeb工程 -->
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>organizeWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>organizeWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+
+		</dependency>
+
+		<!-- 引用otsWeb工程 End -->
+		<!-- 引用remoteLoginWeb工程 -->
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>remoteLoginWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>remoteLoginWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+
+		</dependency>
+
+		<!-- 引用remoteLoginWeb工程 End -->
+
+
+
+		<!-- 引用authorityWeb工程 -->
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>authorityWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>authorityWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+
+		</dependency>
+
+		<!-- 引用remoteLoginWeb工程 End -->
+
+
+
+		<!-- 引用commonResource工程 -->
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>commonResource</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>commonResource</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+		 
+
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>authorityObj</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+		</dependency>
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>trainWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>trainWeb</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+		</dependency>
+		<!-- 引用trainPano工程 -->
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>trainPano</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>trainPano</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+		</dependency>
+		<!-- 引用trainPano工程 End -->
+			
+		
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>workflow</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>war</type>
+		</dependency>
+
+		<dependency>
+			<groupId>com.supcon</groupId>
+			<artifactId>workflow</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<classifier>classes</classifier>
+			<scope>provided</scope>
+		</dependency>
+		
+        <dependency>
+            <groupId>com.supcon.supos</groupId>
+            <artifactId>eco-java-sdk</artifactId>
+			<systemPath>${project.basedir}/libs/eco-java-sdk-3.2.2.jar</systemPath>
+			<scope>system</scope>
+			<version>3.2.2</version>
+        </dependency>
+		<dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-websocket</artifactId>
+        </dependency>
+		<dependency>
+		    <groupId>org.apache.ftpserver</groupId>
+		    <artifactId>ftpserver-core</artifactId>
+		    <version>1.2.0</version>
+		</dependency>
+
+
+
+    </dependencies>
+	<build>
+		<finalName>mainFrame</finalName>
+	</build>
+</project>

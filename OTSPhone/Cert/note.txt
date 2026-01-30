@@ -1,0 +1,17 @@
+openssl
+安装openssl:
+https://slproweb.com/products/Win32OpenSSL.html
+
+1.使用以下命令生成私钥文件（otsappkey.pem）和证书签名请求文件（otsappcsr.pem）：
+
+openssl req -newkey rsa:2048 -nodes -keyout otsappkey.pem -out otsappcsr.pem
+
+这个命令会生成一个 2048 位的 RSA 私钥并且根据私钥生成一个证书签名请求文件 csr.pem。
+
+2.使用以下命令生成自签名的证书文件（otsappcert.pem）：
+openssl x509 -req -days 3650 -in otsappcsr.pem -signkey otsappkey.pem -out otsappcert.pem 
+
+秘钥是Supcondcs1@
+
+React项目配置https启动（Windows）
+

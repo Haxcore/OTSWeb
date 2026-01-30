@@ -1,0 +1,175 @@
+.mePage{
+   height: 100%;
+   width: 100%;
+   font-size: 14pt;
+   .top{
+      width: 100%;
+      min-height: 35%;
+      background: beige;
+      display: flex;
+      flex-direction: column;
+      background: #121973c4;
+      color: #fff;
+      .title{
+         font-size: 17pt;
+         text-align: center;
+         padding: 24pt;
+      }
+      .em-imfor{
+         height: 33pt;
+         margin: 0 0 10pt 10pt;
+         .em-ico{
+            float: left;
+            width: 33pt;
+            height: 33pt;
+            border-radius:18pt;
+            background: url("./../../images/Workbench-Application-Teacher.png");
+            background-position: center;
+            background-size: contain;
+            margin-right: 10pt;
+         }
+         .emp-name{
+            float: left;
+            height: 33pt;
+            line-height: 33pt;
+         }
+      }
+      .emp-desc{
+         flex: 1;
+         display: flex;
+         flex-direction: row;
+         padding-bottom: 7pt;
+         .emp-dep{
+            flex:1;
+            border-right: 1pt solid;
+            .emp-dep-content{
+               height: 100%;
+               text-align: center;
+               .emp-dep-title{
+                  padding: 5pt 0;
+                  // height: 50%;
+               }
+               .emp-dep-desc{
+                  padding: 10pt 0;
+               }
+            }
+         }
+         .emp-qua{
+            flex:1;
+            .emp-qua-content{
+               height: 100%;
+               text-align: center;
+               .emp-qua-title{
+                  padding: 5pt 0;
+                  // height: 50%;
+               }
+               .emp-qua-desc{
+                  padding: 10pt 0;
+               }
+            }
+         }
+      }
+   }
+
+   .down{
+         .am-navbar{
+            .am-navbar-left{
+               .bar-img{
+                  display: flex;
+                  width: 60vw;
+                  .version-bgImage-dog{
+                     float: left;
+                     background: url("./../../images/dog.svg");
+                     background-position: center;
+                     background-size: contain;
+                     width: 17pt;
+                     height: 17pt;
+                  }
+                  .version-bgImage{
+                     float: left;
+                     background: url("./../../images/DutyFile.png");
+                     background-position: center;
+                     background-size: contain;
+                     width: 18pt;
+                     height: 18pt;
+                  }
+                  .credit-bgImage{
+                     float: left;
+                     background: url("./../../images/credit/myCredit.svg");
+                     background-position: center;
+                     background-size: contain;
+                     width: 18pt;
+                     height: 18pt;
+                  }
+                  .version-bgImage-setting{
+                     float: left;
+                     background: url("./../../images/Simulation.png");
+                     background-position: center;
+                     background-size: contain;
+                     width: 18pt;
+                     height: 18pt;
+                  }
+                  .version-bgImage-note{
+                     float: left;
+                     background: url("./../../images/DutyPractice.png");
+                     background-position: center;
+                     background-size: contain;
+                     width: 18pt;
+                     height: 18pt;
+                  }
+                  .scan-bgImage{
+                     float: left;
+                     background: url("./../../images/scan.png");
+                     background-position: center;
+                     background-size: contain;
+                     width: 22pt;
+                     height: 22pt;
+                     margin-left: -5px;
+                  }
+                  .cont{
+                     float: left;
+                     height: 20pt;
+                     line-height: 20pt;
+                     font-size: 13pt;
+                     color: #000;
+                     padding-left: 5pt;
+                  }
+               }
+            }
+            .am-navbar-right{
+               .dogInfo{
+                  width: 35vw;
+                  display: flex;
+                  align-items: center;
+                  justify-content: flex-end;
+                  color: #000;
+               }
+               .version{
+                  font-size: 14pt;
+                  color: #000;
+                  padding-right: 6pt;
+               }  
+            }
+         }
+      
+   }
+
+   .foot{
+      margin-top: 20pt;
+      .am-button{
+         width: 85%;
+         margin: 0 auto;
+         background: #121973c4;
+         color: #fff;
+      }
+   }   
+}
+
+.modal-taskdesc-dlg{
+   height: 80%;
+}
+.myPageView{
+   .am-pull-to-refresh-content-wrapper{
+      height: 100%;
+   }
+}

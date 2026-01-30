@@ -1,0 +1,309 @@
+.practiceEvaminationContainer{
+  height: 100%;
+  .adm-grid{
+    height: 100%;
+  }
+  .ant-row{
+    height: 100%;
+  }
+    
+    .operationSide{
+      height: calc(100% - 190pt);
+      overflow-y: auto;
+      border-bottom: 1px solid #eee;
+      background:white;
+    }
+    .prativeAllDetail{
+      height: 100px;
+      width: 100%;
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #4c9cd1;
+      .prativeItemDetail{
+        width: 50%;
+        display: flex;
+        padding: 0 5px;
+        .prativewTitle{
+          width: 70px;
+          margin-right: auto;
+          white-space: nowrap;
+        }
+        .prativewContent{
+          width: calc(100% - 50px);
+          text-align: right;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+      }
+    }
+    .extendLayout{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .mainContent{
+      height: 100%;
+      background: white;
+      overflow: auto;
+      .title{
+        display: flex;
+        line-height: 1.25;
+        font-size: 16px;
+        .type{
+            color: #b3adad;
+            background-color: #ebe7e7;
+            border-radius: 5px;
+            width: max-content;
+            margin-bottom: 5px;
+            margin-top: 2px;
+        }
+    }
+  }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+      background-color: #f5f5f5;
+    } 
+    ::-webkit-scrollbar-thumb {
+      border-radius: 4px;
+      background-color: rgba(144,147,153,.3);
+    }
+    ::-webkit-scrollbar-track {
+      border-radius: 4px;
+      background-color: #f5f5f5;
+    }
+    .cardStatus{
+        width: 30px;
+        height: 30px;
+        padding: 0;
+        margin: 6px;
+        line-height: 30px;
+        text-align: center;
+        background: white;
+        border: 1px solid #eee;
+        position: relative;
+        cursor: pointer;
+        &.error{
+          background: red;
+        }
+        &.right{
+          background: rgb(44, 156, 44);
+        }
+        &.unConfirm{
+          background: rgb(156, 149, 44);
+        }
+        &.conflex{
+          background: rgb(27, 56, 153);
+        }
+        &.partRight{
+          background: rgb(119, 153, 27);
+        }
+    }
+    .situationContent{
+      height: 152px;
+      background: white;
+      border-bottom: 1px solid #eee;
+  
+      .ant-card-body{
+        padding: 20px;
+      }
+  
+      &.error{
+        color: red;
+      }
+      &.success{
+        color: rgb(44, 156, 44);
+      }
+      &.self{
+        color: rgb(156, 149, 44);
+      }
+      &.part{
+        color: rgb(27, 56, 153);
+      }
+  
+      &.rate{
+        color: red;
+      }
+    }
+    // .settingContent{
+    //   height: 100px;
+    //   background: white;
+    //   border-bottom: 1px solid #eee;
+    //   .item{
+    //     display: flex;
+    //     justify-content:space-between;
+    //    margin-top: 20px;
+    //   }
+    // }
+    .centerContent{
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      background: white;
+      position: absolute;
+      left: 0;
+      height: 40px;
+      bottom: 0;
+      width: 100%;
+      .allAnswer{
+        width:40px;
+        height:24px;
+        line-height: 100%;
+        position: absolute;
+        right: 0;
+        background: url('../../images/icon_menu.png') no-repeat no-repeat;
+        background-size: 40px 20px;
+      }
+      button{
+        padding: 5px;
+        width: max-content; 
+        white-space: nowrap;
+        margin-right: 10px;
+      }
+    }
+    .answerContent{
+      margin: 40px;
+      min-height: 200px;
+      background: #f6f6f6;
+      &.hide{
+        display: none;
+      }
+    }
+    .qContent{
+      min-height: calc(100% - 105px);
+      overflow: auto;
+    }
+    .hidden{
+      display: none;
+    }
+    .answerStatus{
+      &.right{
+        color: #3cbb74
+  
+      }
+      &.error{
+        color: #ff664b
+  
+      }
+      &.conflex{
+        color: #1b3899
+  
+      }
+    }
+  }
+  
+.SingleQuestion{
+    .type{
+        color: #b3adad;
+        background-color: #ebe7e7;
+        border-radius: 5px;
+        width: max-content;
+        margin-bottom: 5px;
+        margin-top: 2px;
+        
+    }
+    .questionList{
+        width: calc(100% - 50px);
+        margin-left: 50px;
+        .answerplugin{
+            max-width: calc(100% - 50px);
+        }
+    }
+    .titleScore{
+        min-width: 70px;
+    }
+    .titleContent{
+      width: 100%;
+      video{
+        width: 100%;
+        height: 250px;
+      }
+    }
+}
+.allAnswerStepModal{
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border: 1px solid #4c9cd1;
+  .allAnswerHead{
+    font-weight: 800;
+    text-align: center;
+  }
+  .allAnswerScroll{
+    height: calc(100% - 155px);
+    overflow: auto;
+    margin-top: 5px;
+  }
+  .answerStepItem{
+    width: 50px;
+    height: 70px;
+    margin: 5px 0 5px 5px;
+    .answerItem{
+      width: 50px;
+      height: 50px;
+      line-height: 48px;
+      border-radius: 25px;
+      text-align: center;
+      border: 1px solid #000;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+    .clicked{
+      width: 10px;
+      height: 10px;
+      border-radius: 5px;
+      margin: auto;
+      margin-top: 5px;
+      background-color: #000;
+    }
+  }
+}
+.allAnswerStepModal_H{
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border: 1px solid #4c9cd1;
+  .allAnswerHead{
+    font-weight: 800;
+    text-align: center;
+  }
+  .allAnswerScroll{
+    height: calc(100% - 155px);
+    overflow: auto;
+    margin-top: 5px;
+  }
+  .answerStepItem{
+    width: 50px;
+    height: 70px;
+    margin: 5px 0 5px 5px;
+    .answerItem{
+      width: 50px;
+      height: 50px;
+      line-height: 48px;
+      border-radius: 25px;
+      text-align: center;
+      border: 1px solid #000;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+    .clicked{
+      width: 10px;
+      height: 10px;
+      border-radius: 5px;
+      margin: auto;
+      margin-top: 5px;
+      background-color: #000;
+    }
+  }
+}

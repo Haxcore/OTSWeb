@@ -1,0 +1,162 @@
+.courseTask-detail{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    .courseTaskDetailHeader{
+        .am-navbar-light{
+            .task-left-title{
+                    font-size: 16pt;
+                    width: max-content;
+            }
+            @media screen  and (orientation : portrait){
+                background-color: rgba(0,0,0,0);
+                .task-left-title{
+                    color: black;
+                }
+            }
+            @media screen  and (orientation : landscape){
+                position: absolute;
+                z-index: 10;
+                background-color: rgba(0,0,0,0);
+                .am-icon-left{
+                    color:#066ab3;
+                }
+            }
+        }
+        .task-right-content{
+            display: flex;
+            flex-direction: row;
+            @media screen  and (orientation : portrait){//portrait 竖屏 landscape 横屏
+                
+            .task-right-question-content{
+                width: 20pt;
+                height: 20pt;
+                background: url("./../../../images/QA2.png");
+                background-repeat: no-repeat;
+                margin-right: 3pt;
+            }
+            .task-right-mark-content{
+                width: 20pt;
+                height: 20pt;
+                background: url("./../../../images/Notes2.png");
+                background-repeat: no-repeat;
+                margin-right: 3pt;
+            }
+            .task-right-property-content{
+                width: 20pt;
+                height: 20pt;
+                background: url("./../../../images/icon_menu.png");
+                background-repeat: no-repeat;
+            }
+        }
+        }
+    }
+    .courseTaskLearnTime{
+        position: absolute;
+        @media screen and (orientation:portrait ) {//竖屏
+            left: 17pt;
+            top: 50pt;
+        }
+        @media screen and (orientation:landscape) {//横屏
+            right: 17pt;
+            top: 6pt;
+        }
+        z-index: 100;
+        padding: 3pt 8pt;
+    }
+    .courseTaskDetailCont{
+        flex: 1;
+        overflow: scroll;
+    } 
+    
+    .landscape-task-right-content{
+        @media screen  and (orientation : landscape){//portrait 竖屏 landscape 横屏
+        display: flex;
+        flex-direction: row;
+        width: fit-content;
+        position: absolute;
+        bottom: 8pt;
+        right: 10pt;
+        z-index: 100;
+        background: rgba(0, 0, 0, 0.6);
+        height: 22pt;
+        width: 70pt;
+        padding: 0 5pt;
+        border-radius: 4pt;
+        padding: 1pt 0;
+        .task-right-question-content{
+            width: 33%;
+            height: 20pt;
+            background: url("./../../../images/icon_QA_white.png");
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .task-right-mark-content{
+            width: 33%;
+            height: 20pt;
+            background: url("./../../../images/icon_notes_white.png");
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .task-right-property-content{
+            width: 33%;
+            height: 20pt;
+            background: url("./../../../images/icon_menu_white.png");
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    }
+    }
+
+    .startModal{
+        .examinationReportPage{
+            text-align: left;
+        }
+    }
+}
+.am-modal-wrap-popup{
+    overflow: hidden;
+
+    // .am-modal-popup {
+    //     @media screen and(orientation:landscape) {
+    //         right: 0;
+    //         top: 0;
+    //         height: 100%;
+    //         width: 40% ;
+    //         margin-left: 60%;
+    //     }
+    //     @media screen and(orientation:portrait) {
+    //         max-height: 65%;
+    //     }
+    // }
+    .modal-catlog-dlg ,.modal-questions-dlg,.modal-notes-dlg,.modal-sign-dlg{
+        overflow: scroll;  
+
+        @media screen and(orientation:landscape) {
+            right: 0;
+            top: 0;
+            height: 100%;
+            width: 40% ;
+            margin-left: 60%;
+        }
+        @media screen and(orientation:portrait) {
+            max-height: 65%;
+        }
+    }
+}
+
+.am-textarea-control{    
+    display: flex;
+    flex-direction: row;
+    :first-child{
+        flex:1;
+        border:1px solid #ccc;
+    }
+    
+}
+
+.am-drawer-draghandle{
+    display: none;
+}
