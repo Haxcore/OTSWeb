@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66.476" height="62.302" viewBox="0 0 66.476 62.302">
+  <defs>
+    <filter id="路径_29" x="0" y="0" width="40.453" height="62.302" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="路径_30" x="26.023" y="0" width="40.453" height="62.302" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="课程" transform="translate(9.001 6)">
+    <g transform="matrix(1, 0, 0, 1, -9, -6)" filter="url(#路径_29)">
+      <path id="路径_29-2" data-name="路径 29" d="M-144.429,938.627a37.287,37.287,0,0,1,12.7,2.907,30.76,30.76,0,0,1,9.749,6.314v35.081a39.942,39.942,0,0,0-9.749-5.112c-5.318-1.8-12.7-1.4-12.7-1.4Z" transform="translate(153.43 -932.63)" fill="#fff"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -9, -6)" filter="url(#路径_30)">
+      <path id="路径_30-2" data-name="路径 30" d="M-121.976,938.627a37.287,37.287,0,0,0-12.7,2.907,30.76,30.76,0,0,0-9.749,6.314v35.081a39.942,39.942,0,0,1,9.749-5.112c5.318-1.8,12.7-1.4,12.7-1.4Z" transform="translate(179.45 -932.63)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

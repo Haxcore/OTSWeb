@@ -1,0 +1,30 @@
+.file-viewer{
+    height: 100%;
+    width: 100%;
+    .file-content{
+        height: 100%;
+        width: initial;
+        overflow: scroll;
+
+        .pg-viewer{
+            width: 100%;
+            .video-container{
+                :first-child{
+                    width: inherit;
+                    height:initial;
+                }
+            }
+        }
+        .pdf-viewer{
+             .pdf-canvas{
+
+                :first-child{
+                    width: inherit;
+                    height: fit-content;
+                    margin:auto;
+                }
+            } 
+        }
+    }
+    
+}

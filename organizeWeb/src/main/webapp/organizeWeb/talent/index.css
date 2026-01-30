@@ -1,0 +1,95 @@
+.avatar-uploader .el-upload {
+    border: 1px dashed #d9d9d9;
+    border-radius: 6px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+.avatar-uploader .el-upload:hover {
+    border-color: #409EFF;
+}
+.avatar-uploader-icon {
+    font-size: 28px;
+    color: #8c939d;
+    width: 300px;
+    height: 185px;
+    line-height: 185px;
+    position: relative;
+}
+.label_item{
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+}
+.label_item2{
+    display: inline-block;
+    width: 170px;
+    text-align: right;
+}
+.avatar {
+    width: 300px;
+    height: 185px;
+    display: block;
+}
+.el-icon-plus:before{
+    position: absolute;
+    top: 0%;
+    left: 42%;
+}
+.delete_nav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.el-upload__input{
+    display: none !important;
+}
+/* 明细 */
+#projectDetailDom{
+    width: 73%;
+    margin: 10px auto;
+}
+.even-row {
+    background-color: #efefef !important;
+}
+.odd-row {
+    background-color: #e0e0e0 !important;
+}
+.indexLabel{
+    display: flex;
+    align-items: center;
+}
+.el-table_1_column_1{
+    padding-left: 20px !important;
+}
+#projectDetailDom .el-table__header {
+    border-bottom: none; /* 移除表头底部边框线 */
+}
+
+#projectDetailDom .el-table__body-wrapper {
+    border-top: none; /* 移除表体顶部边框线 */
+}
+
+#projectDetailDom .el-table__row {
+    border-bottom: none; /* 移除每一行的底部边框线 */
+}
+#projectDetailDom .el-table--border th,.el-table--border td{
+    border-right: 2px solid rgb(241, 241, 241) !important;
+}
+body::-webkit-scrollbar {
+    width: 6px; /* 滚动条宽度 */
+    background-color: #f5f5f5; /* 滚动条背景颜色 */
+}
+  
+body::-webkit-scrollbar-thumb {
+    background-color:#cdced0; /* 滚动条手柄颜色 */
+    border-radius: 4px; /* 滚动条手柄圆角 */
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(104, 103, 103); /* 鼠标悬停时滚动条手柄颜色 */
+}
+.info_item{
+    margin-bottom: 10px;
+    font-size: 15px;
+}

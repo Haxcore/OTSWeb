@@ -1,0 +1,83 @@
+#pageContentWrap .nomralArea {
+  .am-tab-bar{
+    height: auto;
+    position: fixed;
+    width: 100%;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.08);
+  }
+    .am-tab-bar-bar .am-tab-bar-tab {
+      flex: 1 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      @media screen  and (orientation : portrait){
+        flex-direction: column;
+        }
+      @media screen  and (orientation : landscape){
+        flex-direction: unset;
+      }
+      text-align: center;
+      width: 100%;
+    }
+    .tabIcon{
+        width: 40px;
+        height: 40px;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        background-position: center;
+        &.learn{
+          background-image: url("./../../images/learn.png");
+          &.active{
+            background-image: url("./../../images/learn_active.png");
+          }
+        }
+        &.center{
+          background-image: url("./../../images/center.png");
+          &.active{
+            background-image: url("./../../images/center_active.png");
+          }
+        }
+        &.application{
+          background-image: url("./../../images/appli.png");
+          &.active{
+            background-image: url("./../../images/appli_active.png");
+          }
+        }
+        &.me{
+          background-image: url("./../../images/me.png");
+          &.active{
+            background-image: url("./../../images/me_active.png");
+          }
+        }
+
+
+        &.shop{
+          background-image: url("./../../images/credit/shop.png");
+          &.active{
+            background-image: url("./../../images/credit/shop_active.png");
+          }
+        }
+        &.myOrders{
+          background-image: url("./../../images/credit/orders.png");
+          &.active{
+            background-image: url("./../../images/credit/orders_active.png");
+          }
+        }
+        &.myCredit{
+          background-image: url("./../../images/credit/myCredit.png");
+          &.active{
+            background-image: url("./../../images/credit/myCredit_active.png");
+          }
+        }
+      }
+}
+#pageContentWrap .AndroidBottom{
+  .am-tab-bar{
+    bottom: 0;
+  }
+}
+#pageContentWrap .safeAreaBottom{
+  .am-tab-bar{
+    bottom: 30px;
+  }
+}

@@ -1,0 +1,175 @@
+.teacherStation-Drawer{
+
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .am-drawer-content{
+        .am-drawer-draghandle{
+            display: none;
+
+        }
+    }
+
+    .knowledgePage{
+    
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .mycourseHeader{
+        .am-navbar-right{
+            font-size: 12pt;
+        }
+    }
+
+    .am-pull-to-refresh-content-wrapper{
+        height: 100%;
+    }
+    .contStatus{
+        padding-top: 50%;
+    }
+    .am-navbar{
+        .am-navbar-right{
+            color:#000
+        }
+    }
+    .am-tabs{
+        .am-tabs-tab-bar-wrap{
+            margin: 9pt 0;
+            .am-tabs-default-bar-content{
+                display: flex;
+                flex-direction: row;
+                .am-tabs-default-bar-tab{
+                     border: 1pt solid #DDDDDD;
+                     border-radius: 30pt;
+                     height: 22pt;
+                     flex:1;
+                     margin: 0 2.5%;
+                     color: #969696;
+                }
+                .am-tabs-default-bar-tab:after {
+                      content: none;
+               }
+                .am-tabs-default-bar-tab-active{
+                    border: 1pt solid #2F5496;
+                    color: #2F5496;
+                }
+                .am-tabs-default-bar-underline{
+                    border: 0;
+                }
+                
+            }
+        }
+       
+    }
+
+    .kw-div{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        height: fit-content;
+        padding: 8pt 2pt 8pt 11pt;
+        .kw-icon{
+            height: auto;
+            width: 23pt;
+            background-size: 90%;
+            background-repeat: no-repeat;
+            background-position: center;
+            margin-right: 10pt;
+            background-image: url("./../../../../images/default.jpg");
+            &.kw-icon-1{//�μ�
+              background-image: url("./../../../../images/icon_scorm.png");
+            }
+            &.kw-icon-2{//word
+              background-image: url("./../../../../images/icon_word.png");
+            }
+            &.kw-icon-3{//excel
+              background-image: url("./../../../../images/icon_excel.png");
+            }
+            &.kw-icon-4{//pdf
+              background-image: url("./../../../../images/icon_pdf.png");
+            }
+            &.kw-icon-5{//��Ƶ
+            background-image: url("./../../../../images/icon_video.png");
+            }
+            &.kw-icon-6{//ͼƬ
+            background-image: url("./../../../../images/icon_pic.png");
+            }
+            &.kw-icon-7{//ppt
+            background-image: url("./../../../../images/icon_ppt.png");
+            }
+            &.kw-icon-8{//�ⲿ�μ�
+            background-image: url("./../../../../images/icon_scorm.png");
+            }
+             
+        }
+
+        .kw-content{
+            flex:1;
+            display: flex;
+            flex-direction: column;
+            max-width: 80%;
+            .kw-content-title{
+                text-align: left;
+                color: #323232;
+                font-size: 15pt;
+             }
+             .kw-content-note{
+                display: flex;
+                flex-direction: row;
+                font-size: 12pt;
+                padding-top: 5pt;
+                color: #969696;
+                .kw-content-time{
+                    width: fit-content;
+                    padding-right: 7pt;
+                    border-right: 1pt solid #DDDDDD;
+                }
+                 .kw-content-emp{
+                    flex:1;
+                    padding-left: 7pt;
+                 }
+             }
+              
+        }
+
+        .kw-oper{
+            width: fit-content;
+            background: url("./../../../../images/More.png");
+            width: 17pt;
+            height: initial;
+            background-size: auto;
+            background-repeat: no-repeat;
+            background-position: center;                
+        }
+    }
+}
+    .choosePage{
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        padding: 5pt;
+        .choose-header{
+            height: 24pt;
+            font-size: 12pt;
+            line-height: 24pt;
+        }
+        .choose-condition{
+            flex:1;
+        }
+        .choose-footer{
+            height: 24pt;
+            font-size: 14pt;
+            line-height: 24pt;
+            display: flex;
+            flex-direction: row;
+            .am-button{
+                flex:1;
+            }
+            
+        }
+    }
+}

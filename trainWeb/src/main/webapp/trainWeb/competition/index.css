@@ -1,0 +1,219 @@
+html::-webkit-scrollbar {
+    width: 6px;
+}
+html::-webkit-scrollbar-track {
+    background-color: #f1f1f1;
+}
+html::-webkit-scrollbar-thumb {
+    background-color: rgb(204, 202, 202);
+    border-radius: 6px;
+}
+.workflow{
+    margin: 20px auto;
+    max-width: 80%;
+}
+.flowStart{
+    text-align: center;
+    line-height: 50px;
+    font-size: 16px;
+    padding: 15px 15px 0 15px;
+    color: #fff;
+    background: url('/mainFrame/trainWeb/img/workflow.svg') no-repeat;
+    background-size: 28%;
+    background-position:center ;
+}
+.flowPort{
+    min-width: 380px;
+    background: #fff;
+    /* width: fit-content; */
+    margin: 0 auto;
+    padding: 12px;
+    border-radius: 4px;
+}
+.port_header{
+    font-size: 16px;
+    line-height: 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card_examName{
+    width: 80%;
+    overflow: hidden;
+    word-break: break-all;
+    text-overflow: ellipsis;
+    font-family: Microsoft YaHei, Microsoft YaHei;
+    font-weight: 500;
+    color: #000;
+}
+.el-popover{
+    padding: 10px 12px 0 12px !important
+}
+.port_main{
+    margin: 10px;
+    padding: 17px;
+    /* min-width: 290px; */
+    border-radius: 3px;
+    position: relative;
+    box-shadow: 0 2px 6px 2px rgba(0,0,0,0.08);
+}
+.el-icon-close{
+    position: absolute;
+    right: -6px;
+    top: -6px;
+    font-size: 16px;
+}
+.type_tag{
+    display: inline-block;
+    padding: 1px 12px;
+    color: #fff;
+    font-size: 12px;
+    margin-right: 8px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+.type_course{
+    background: #1dc88c;
+}
+.type_exam{
+    background: #3a63f3;
+}
+.type_questionaire{
+    background: #d7ba7d;
+}
+.port_item{
+    line-height: 26px;
+}
+.flow_add{ 
+    margin: 0 auto;
+    display: block;
+    height: 95px;
+    cursor: pointer;
+}
+[class^=el-icon-]{
+    cursor: pointer;
+}
+.type_tags{
+    display: inline-block;
+    padding: 3px 15px;
+    border-radius: 11px;
+    background: #eff0f6;
+    font-size: 13px;
+    cursor: pointer;
+}
+.port_main_header{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.el-radio{
+    margin-right: 10px !important;
+}
+.el-radio__label{
+    padding-left: 6px !important;
+}
+
+/* process */
+.left_title{
+    font-size: 18px;
+    line-height: 60px;
+    height: 60px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f3f8;
+}
+.activeTAB{
+    background: #f1f3f8;
+}
+.projectname_left{
+    color: #000;
+    font-size: 16px;
+    line-height: 70px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.mainline{
+    background: #3a63f3;
+    color: #fff; 
+    margin-right: 8px;
+    padding: 4px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 500;
+}
+li{
+    font-size: 16px;
+    line-height: 36px;
+    color: #88888f;
+    list-style: inside;
+    cursor: pointer;
+}
+.right_top{
+    background: #fff;
+    padding: 20px;
+}
+.between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.outline{
+    font-size: 20px;
+    line-height: 85px;
+}
+.colitem{
+    line-height: 30px;
+    font-size: 15px;
+    color: #2c2c2e;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.right_main{
+    margin-top: 20px;
+    padding: 20px;
+    background: #fff;
+}
+.main_title{
+    text-align: center;
+    line-height: 50px;
+    font-size: 16px;
+    padding: 15px;
+    color: #fff;
+    background: url('/mainFrame/trainWeb/img/process_title.svg') no-repeat;
+    background-position:center ;
+}
+.stage_nav{
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 3px;
+    border: 1px solid #d7d8dc;
+}
+.stage_top{
+    background: #f7f8fa;
+    padding: 20px;
+}
+.children_name{
+    color: #42465d;
+    font-weight: 500;
+    padding: 0 10px;
+    max-width: 70%;
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.stufy_profile_span{
+    line-height: 28px;
+}
+.required{
+    padding: 1px 6px;
+}
+.carditem{
+    font-size: 14px;
+    color: #717181;
+    line-height: 28px;
+}
+.el-select{
+    min-width: 0 !important;
+}

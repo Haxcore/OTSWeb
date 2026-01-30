@@ -1,0 +1,187 @@
+
+.ProductsDetail{
+   height: 100%;
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   .ProductsDetailPage {
+     
+   }
+   .back-icon{
+      background: url("../../../images/credit/backIcon.png") no-repeat;
+      background-size: 100% 100%;
+      width: 0.5rem;
+      height: 0.5rem;
+      position: fixed;
+      top:0.4rem;
+      left:0.4rem;
+      z-index: 99;
+   }
+   .top{
+      font-size: 0.3rem;
+      color: #FAB427;
+      height: 60%;
+      // padding: 0.4rem;
+      
+   }
+
+   .swiper-content {
+      height: 100%;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 48px;
+      user-select: none;
+    }
+
+    .indicator {
+       transform: translateY(-1.5rem);
+    }
+
+   .products-cont {
+      background-color: #fff;
+      // height: 40%;
+      flex: 1;
+      margin-top: -1rem;
+      border-top-left-radius: 1rem;
+      border-top-right-radius: 1rem;
+      z-index: 99;
+      padding: 0.8rem;
+
+      .products-top {
+         display: flex;
+         justify-content: space-between;
+         .price {
+            font-size: 0.4rem;
+            color: #E5008D;
+            display: flex;
+            align-items: center;
+            span {
+               font-size: 0.5rem;
+               font-weight: 800;
+               margin-right: 0.1rem;
+            }
+         }
+         .No{
+            font-size: 0.25rem;
+            color: #B5B5B5;
+         }
+         
+      }
+      .name{
+         font-size: 0.4rem;
+         font-weight: 700;
+         margin: 0.5rem 0;
+         width: 100%;
+      }
+
+      .styles,.specification ,.count{
+         margin-bottom: 0.4rem;
+         display: flex;
+         align-items: center;
+      }
+
+      .remark {
+         margin-bottom: 0.4rem;
+         display: flex;
+         white-space: nowrap;
+         
+      }
+      .adm-text-area-element{
+         border: 1px solid #707070;
+      }
+      .btn {
+         margin: 0 auto;
+         width: 60%;
+         border: 1px solid #E5008D;
+         color: #E5008D;
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         height: 0.8rem;
+      }
+      .btn:active{
+         background-color:  #E5008D;
+         color: #fff;
+      }
+
+   }
+ 
+}
+.ExchangePop {
+   .adm-popup-body{
+      border-top-left-radius: 1rem;
+      border-top-right-radius: 1rem;
+      // height: 50vh;
+      padding: 0.4rem;
+      font-size: 0.35rem;
+   }
+
+   &-top {
+      font-weight: 600;
+      text-align: center;
+   }
+   &-cont{
+      padding: 0.4rem;
+   }
+   .name {
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+   }
+   .specification {
+      margin-bottom: 0.4rem;
+   }
+   .specification,.count,.remark {
+      font-size: 0.3rem;
+      color: #4A4A4A;
+      align-items: center;
+   }
+
+   
+
+   .info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.4rem;
+   }
+   .price {
+      font-size: 0.4rem;
+      color: #E5008D;
+      display: flex;
+      align-items: center;
+      span {
+         font-size: 0.5rem;
+         font-weight: 800;
+         margin-right: 0.1rem;
+      }
+   }
+   .remark {
+      width: 100%;
+      margin-bottom: 0.4rem;
+   }
+   .adm-input-element {
+      background-color: #F2F2F2;
+      height: 1rem;
+   }
+   .btn {
+      margin: 0 auto;
+      width: 60%;
+      border: 1px solid #E5008D;
+      color: #E5008D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 0.8rem;
+   }
+   .btn:active{
+      background-color:  #E5008D;
+      color: #fff;
+   }
+}
+.ellipsis {
+   white-space: nowrap;
+   overflow: hidden;
+   text-overflow: ellipsis;
+}

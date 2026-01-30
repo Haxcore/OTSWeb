@@ -1,0 +1,212 @@
+.courseCatalog{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 15pt;
+    color: #323232;
+    .am-list-body {
+        position: unset;
+    }
+    .mycourseCatalogCont{
+        flex:1;
+        padding: 20px 30px;
+        overflow-y: scroll;
+
+        .chapterCatalog{
+            height: 100%;
+            width: 100%;
+            .chapterCataloagitem{
+                padding: 0;
+                .chapterCataloagname{
+                font-weight: bold;
+                margin: 7pt 0;
+                }
+            }
+            .Cataloaglist-item{
+                @media screen and (orientation : landscape) {
+                    margin: 2pt 0;
+                }
+                @media screen and (orientation : portrait) {
+                    margin: 20px 0;
+                }
+                
+                .Cataloagtask-notes-date{
+                    padding: 15px 0;
+                    font-size: 14PX;
+                    color: #888888;
+                }
+                .current_Cataloagtask-notes-date{
+                    padding: 15px 0;
+                    font-size: 14PX;
+                    color: #000;
+                    font-weight: 500;
+                }
+                .Cataloagcont{
+                    font-size: 15PX;
+                    line-height: 18PX;
+                    color: #969696;
+                }
+                .current_cataloagcont{
+                    font-size: 15PX !important;
+                    line-height: 18PX !important;
+                    font-family: MicrosoftYaHei;
+                    color: #000 !important;
+                    font-weight: 500;
+                }
+            }
+            
+            .Cataloagtask-title{
+                display: flex;
+                align-items: center;
+                .CataloagbgImage_examinationtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #F96363;
+                    color: #F96363;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_examinationtask{
+                    background: #F96363 ;
+                    color: #fff;
+                }
+                .CataloagbgImage_scormtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #5EDC99;
+                    color: #5EDC99;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_scormtask{
+                    background: #5EDC99 ;
+                    color: #fff;
+                }
+                .CataloagbgImage_wordtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #A7C1D4;
+                    color: #A7C1D4;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_wordtask{
+                    background: #A7C1D4 ;
+                    color: #fff;
+                }
+                .CataloagbgImage_videotask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #7C8EEE;
+                    color: #7C8EEE;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_videotask{
+                    background: #7C8EEE ;
+                    color: #fff;
+                }
+                .CataloagbgImage_Questionnairetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #76DEFC;
+                    color: #76DEFC;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_Questionnairetask{
+                    background: #76DEFC ;
+                    color: #fff;
+                }
+                .CataloagbgImage_offlinetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #5AADFF;
+                    color: #5AADFF;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_offlinetask{
+                    background: #5AADFF ;
+                    color: #fff;
+                }
+                .CataloagbgImage_virtualtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #2F5496;
+                    color: #2F5496;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_virtualtask{
+                    background: #2F5496 ;
+                    color: #fff;
+                }
+                .CataloagbgImage_simtraintask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #DCC05E;
+                    color: #DCC05E;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_simtraintask{
+                    background: #DCC05E ;
+                    color: #fff;
+                }
+                .CataloagbgImage_execisetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 5px;
+                    border-radius: 0.133333rem;
+                    border: 1pt solid #FEB563;
+                    color: #FEB563;
+                    font-size: 12PX;
+                    white-space: nowrap;
+                    height: fit-content;
+                }
+                .current_execisetask{
+                    background: #FEB563 ;
+                    color: #fff;
+                }
+            }
+        }
+
+
+    }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.15" y1="0.132" x2="0.859" y2="0.847" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffc53d"/>
+      <stop offset="1" stop-color="#ec3f3f"/>
+    </linearGradient>
+  </defs>
+  <g id="每日一题" transform="translate(-886 -575)">
+    <circle id="椭圆_93" data-name="椭圆 93" cx="32" cy="32" r="32" transform="translate(886 575)" fill="url(#linear-gradient)"/>
+    <g id="路径_86" data-name="路径 86" transform="translate(924.885 584.609) rotate(45)" fill="none">
+      <path d="M2,0h8a2,2,0,0,1,2,2V32c0,1.1-.429,1.327-5.977,6.528C.345,33.11,0,33.1,0,32V2A2,2,0,0,1,2,0Z" stroke="none"/>
+      <path d="M 3 2.999996185302734 L 3 31.52318954467773 C 3.392836570739746 31.92726135253906 4.133556842803955 32.62203598022461 5.01485013961792 33.44866561889648 C 5.324789524078369 33.73938369750977 5.66403865814209 34.05759048461914 6.037134647369385 34.40872573852539 C 7.3957200050354 33.14208602905273 8.515694618225098 32.09738540649414 9 31.57559394836426 L 9 2.999996185302734 L 3 2.999996185302734 M 2 -3.814697265625e-06 L 10 -3.814697265625e-06 C 11.10457038879395 -3.814697265625e-06 12 0.8954277038574219 12 1.999996185302734 L 12 31.99999618530273 C 12 33.10456848144531 11.57059001922607 33.32654571533203 6.022840023040771 38.52765655517578 C 0.3445796966552734 33.11041641235352 0 33.10456848144531 0 31.99999618530273 L 0 1.999996185302734 C 0 0.8954277038574219 0.8954296112060547 -3.814697265625e-06 2 -3.814697265625e-06 Z" stroke="none" fill="#fff"/>
+    </g>
+    <line id="直线_78" data-name="直线 78" x2="4" y2="4" transform="translate(920.5 593.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3"/>
+    <line id="直线_79" data-name="直线 79" x2="32.994" transform="translate(901.503 622.338)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3"/>
+  </g>
+</svg>

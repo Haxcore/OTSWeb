@@ -1,0 +1,521 @@
+.BaseExamPage{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    text-align: left;
+    .my-accordion{
+        padding-left: 10px;
+         
+       
+     }
+     .my-list{
+        padding-left: 10px;
+     }
+     .my-radio{
+        padding-left: 10px;
+     }
+  
+       
+     .header{
+           height: fit-content;
+     }
+     .content{
+            flex:1;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            margin: 20px 40px;
+            word-wrap:"break-word";
+            .title{
+                display: flex;
+                font-size: medium;
+                .type{
+                    color: #1a8cff;
+                }
+            }
+
+     }
+     .footer{
+           height: fit-content;
+           flex-direction: row;
+           display: flex;
+           .btn-box{
+              flex: auto;
+           }
+     } 
+     .tabIcon{
+        float: left;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        background-size: 90%;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-image: url("./../../../../images/Workbench-Application-Teacher.png");
+        
+     }
+    .submit{    
+        width:126px;
+        height:40px;
+        font-size:16px;
+        font-family:MicrosoftYaHei;
+        color:rgba(47,84,150,1);
+        line-height:40px;
+    }
+    .bottomMenu{
+        display: flex;
+        width: 100%;
+        position: fixed;
+        bottom: 1rem;
+    }
+    .questionMenu{
+        width: 48%;
+        position:absolute;
+        bottom: 0;
+    }
+    .postAnswer{
+        background: #108ee9;
+        color: white;
+        margin: 0 auto;
+        border: 0pt;
+    }
+    .questionMenu_hide{
+        width: 50%;
+        visibility: hidden;
+    }
+    .anwerCard{
+        width:126px;
+        height:40px;
+        font-size:16px;
+        font-family:MicrosoftYaHei;
+        color:rgba(47,84,150,1);
+        line-height:14pt;
+    }
+    .timeShow{
+        text-align: center;
+        background-color:rgb(216, 207, 207);
+    }
+
+    .oper-btn-box {
+        display: flex;
+        margin-top: 0.5rem;
+    }
+
+    .collect-btn{
+        // height: 18pt;
+        // line-height: 18pt;
+        display: inline-block;
+        background: #108ee9;
+            color: white;
+            margin: 0 auto;
+            border: 0pt;
+        .collect-start{
+            padding: 0 10pt;
+            color: #fff;
+            font-size: 24pt;
+        }
+        .dis-collect-start{
+            padding: 0 10pt;
+            color: #fff;
+            font-size: 24pt;
+        }
+    }
+
+    .foot{
+        display: flex;
+        bottom: 0;
+        flex-direction: row;
+        width: 100%;
+        .am-button{
+            flex: 1;
+        }
+
+    }
+    .foot-glg{
+        padding: 8pt;
+        background: #ece2e2;
+        .glg-left{
+            flex:2;
+            display: flex;
+            
+            .glg-flg{
+                flex: 1;
+                margin: 3pt;
+                display: flex;
+                 .glg-ico{
+                    height: 14pt;
+                    width: 14pt;
+                    border-radius: 9pt;
+                    
+                }
+                .flg-correct{
+                    background: #0da20d;
+                }
+                .flg-wrong{
+                    background: #ea1f1f;
+                }
+                .flg-half{
+                    background: #fbbd0f;
+                }
+                .flg-self{
+                    background:#987cee;
+                }
+                .num{
+                    margin: 0 10pt 0 2pt;
+                    height: 14pt;
+                    line-height: 14pt;
+                }
+            }
+        }
+        .glg-center{
+            height: 18pt;
+            line-height: 18pt;
+            .collect-start{
+                padding: 0 10pt;
+                color: #FFAC2D;
+                font-size: 24pt;
+            }
+            .dis-collect-start{
+                padding: 0 10pt;
+                color: #443713;
+                font-size: 24pt;
+            }
+        }
+        .glg-sheet{
+            flex:1;
+            .sheet-ico{
+                float: right; 
+                height: 18pt;
+                width: 18pt;
+                margin-right: 5px;
+                background: url('./../../../../images/exam.png');
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: contain;
+            }
+            .sheet-seq{
+                float: right;
+                height: 18pt;
+                line-height: 18pt;
+            }
+        }
+    }
+
+    .show-info {
+        margin-top: 18px;
+        display: flex;
+        align-items: center;
+    }
+    .show-info .progress {
+        margin-right: 5px;
+        width: 100%;
+    }
+    .viewContent{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        overflow-y: hidden;
+
+        .am-wingblank-lg{
+            margin-left: 0;
+        }
+
+        .anwerCard{
+            min-height: 20pt;
+            line-height: 20pt;
+            width: 60px;
+        }
+        .btn-sumbit{
+            font-size: 28px;
+            margin-top: -5px;
+            color: #1a8cff;
+        }
+
+        .challenge-title {
+            font-size:0.5rem;
+            font-weight: 600;
+            color:#fbc432;
+            display: flex;
+            padding: 0.1rem 0.6rem;
+            justify-content: space-between;
+        }
+
+        .match-title{
+            font-size:0.5rem;
+            font-weight: 600;
+            color:#fbc432;
+            display: flex;
+            padding: 0.1rem 0.6rem;
+            justify-content: right;
+        }
+
+        .challenge-info {
+            border-radius: 0.5rem;
+            border: 1px solid #532764;
+            margin: 0.2rem 0.4rem;
+            padding: 0.2rem 0;
+            text-align: center;
+            
+        }
+        .challenge-info:first-child{
+            margin-bottom: 0.1rem;
+        }
+        .challengeExamCom_countdown {
+            margin: 0.2rem 0.4rem;
+            padding: 0.2rem 0;
+            border-radius: 0.5rem;
+            text-align: center;
+            background: #fbe3e4;
+            font-family: Microsoft YaHei;
+            font-weight: 400;
+            font-size: 0.3rem;
+            color: #ef5757;
+        }
+    }
+
+    .forMatchExam_userbox {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .forMatchExam_userList_row{
+        display: flex;
+        // background: #f2f2f2;
+        border-radius: 0.4rem;
+        align-items: center;
+        margin: 0.15rem 0.5rem;
+        .forMatchExam_userList_userName{
+            display: flex;
+            -ms-flex-align: center;
+            align-items: center;
+            z-index: 1;
+          .forMatchExam_userList_avatar{
+            border-radius: 50%;
+            width: 0.5rem;
+            height: 0.5rem;
+          }
+        }
+        .forMatchExam_userList_userNametxt{
+          padding-left: 10px;
+        //   font-family: Microsoft YaHei, Microsoft YaHei;
+          font-weight: 400;
+          font-size: 0.3rem;
+          color: #4A4A4A;
+          white-space: nowrap;
+            position: absolute;
+          left: 1.8rem;
+        }
+        .forMatchExam_userList_number{
+        //   padding-right: 10px;
+        //   font-family: Microsoft YaHei, Microsoft YaHei;
+          font-weight: 400;
+          font-size: 0.3rem;
+          color: #4A4A4A;
+          z-index: 1;
+        //   position: absolute;
+        //   right: 1.5rem;
+        }
+      }
+
+      .forMatchExam_userList_bar {
+          width: 100%;
+      }
+}
+.ModalLess{
+    max-height: 70%;
+    overflow:scroll;
+    .question_index{
+
+        margin:20px 5px 0 5px;
+        display: inline-block;
+        min-width: 72px;
+        height: 72px;
+        border-radius: 72px;
+        text-align: center;
+        color: #303133;
+        border: 4px solid #2F5496;
+        cursor: pointer;
+        font-size: 40px;
+        color:#2F5496;
+        padding: 0 2px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: inherit;
+    }
+    .downAnswer{
+        color:#ffffff;
+        background: #2F5496;
+    }
+
+     //正确
+     .answ-1{
+        background:#0da20d;
+        border-color: #0da20d;
+    }
+
+    //错误
+    .answ-2{
+        background:#ea1f1f;
+        border-color:#ea1f1f;
+    }
+
+   
+
+    //部分正确
+    .answ-3{
+        background:#fbbd0f;
+        border-color: #fbbd0f;
+    }
+
+    //自行判断
+    .answ-4{
+        background:#987cee;
+        border-color:#987cee;
+
+       
+    }
+
+    .currentQuestion{
+        margin:10px auto;
+        min-width: 10px;
+        width: 10px;
+        text-align: center;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #2F5496;
+    }
+
+    .card-sheet{
+        text-align: left;
+        padding: 4pt;
+    }
+    .am-list-body::before{
+        height: 0;
+    }
+
+    .header-tos{
+        width: 100%;
+        background: #c5b9b929;
+    }
+    .header-content{
+        background: white;
+        margin: 10pt auto;
+        width: 100%;
+        .title{
+            text-align: center;
+        }
+        .title-fse{
+            display: flex;
+            flex-direction: row;
+            padding: 10pt 0;
+        }
+        .fse-left{
+            flex: 0.65 1;
+            padding: 11pt 0;
+            text-align: center;
+            border-right: 1pt solid #ddd;
+            position: relative;
+            .correct-rate{
+                font-size: 15pt;
+                font-weight: bolder;
+                color: #f4333c;
+            }
+
+            .center-content{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+
+        }
+        .fse-right{
+            flex: 1;
+            margin: 3pt;
+            font-size: 10pt;
+            display: flex;
+            flex-direction: column;
+            .fse-glg{   
+                display: flex;  
+                padding: 3pt;              
+                .glg-ico{
+                height: 14pt;
+                width: 14pt;
+                border-radius: 9pt;
+                float: left;
+                margin-right: 0pt;
+                
+                }
+                .flg-correct{
+                    background: #0da20d;
+                }
+                .flg-wrong{
+                    background: #ea1f1f;
+                }
+                .flg-half{
+                    background: #fbbd0f;
+                }
+                .flg-self{
+                    background: #987cee;
+                }
+                .flg-no{
+                    background: #ddd;
+                }
+                .num{
+                    float: left;
+                    margin: 0 10pt 0 2pt;
+                    height: 14pt;
+                    line-height: 14pt;
+                    white-space: pre;
+                    flex: 1;
+                    display: flex;
+                    flex-direction: row;
+                    .glg-content{
+                        flex: 1;
+                        text-align: right;
+                    }
+                }
+            }
+
+            .glg-header {
+                width: 30vw;
+                overflow: hidden;
+                white-space: nowrap;
+                text-overflow: ellipsis;
+                text-align: left;
+                overflow: hidden;
+                white-space: nowrap;
+                text-overflow: ellipsis;
+            }
+        }
+    }
+
+
+
+    .challengeExamCom_countdown {
+        margin-top: 16px;
+        padding: 4px 0;
+        border-radius: 15px;
+        text-align: center;
+        background: #fbe3e4;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        font-size: 14px;
+        color: #ef5757;
+    }
+    }
+
+.ModalLess_Setting{
+    max-height: 80%;
+    overflow:scroll;
+    .baseManagePageFocus{
+       height: 500pt;
+    }
+    .baseManagePage{
+        height: fit-content;
+    }
+ 
+
+}

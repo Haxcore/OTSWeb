@@ -1,0 +1,24 @@
+/* eslint-disable jsx-a11y/anchor-is-valid */
+import {useEffect,useState} from "react";
+import "./index.less";
+import {Table,Input,Button} from "antd";
+import {post} from '../../../../util/request'
+import { message } from "antd";
+
+//温度计
+const WDMonitor=(props)=>{
+    const {tags, data, opValue, setOpValue, cvValue, setCvValue,isInit,setIsInit} = props
+    const init=()=>{
+        if(isInit){
+           
+        }
+    }
+    init()
+
+    return (
+        <div  className="WDMonitor">
+           
+        </div>
+    );
+}
+export default WDMonitor;

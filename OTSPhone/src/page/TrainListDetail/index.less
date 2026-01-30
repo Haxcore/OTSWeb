@@ -1,0 +1,166 @@
+.trainDetailPage{
+    height: 100%;
+    width: 100%;
+    overflow: auto;
+    .bgImage{
+        height:29vh;
+        width: 100%;
+        background: url('./../../images/trainSkillBG.png') no-repeat;
+        background-size: 100% 100%;
+        .backIcon{
+        position: fixed;
+        left: 30px;
+        top: 30px;
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-right: 10px;
+        }
+    }
+  
+    .trainListCont{
+        height: calc(100% - 29vh);
+        width: 100%;
+        background-color: #f6f6f6;
+        
+        .trainList-task-title{
+            height: fit-content;
+            font-size: 16PX;
+            line-height: 22PX;
+            font-family: MicrosoftYaHei, MicrosoftYaHei-Bold;
+            font-weight: 700;
+            text-align: left;
+            color: #323232;
+            padding: 7pt 0.8em;
+        }
+        .trainList-task-info {
+            padding: 4pt 0.8em;
+            color: #707070;
+            display: flex;
+            // justify-content: space-between;
+            div{
+                margin-right: 10px;
+            }
+        }
+
+    }
+
+    .card {
+        width: 100%;
+        background-color: #fff;
+        border-radius: 8px;
+        margin-bottom: 1em;
+        // padding: 15px 20px;
+        padding: 7pt 0.8em;
+        box-shadow: 1px 6px 6px #d9d9d9;
+    }
+    
+    .am-pull-to-refresh-content-wrapper{
+        height: 100%;
+    }
+    .contStatus{
+        padding-top: 50%;
+    }
+
+    .trainList-project {
+        margin-top: 10px;
+        padding: 10pt 0.8em;
+    }
+
+    .TrainProjectItem {
+        div{
+            margin-right: 10px;
+        }
+        
+        &-titleline{
+            display: flex;
+            flex-direction: column;
+        }
+    
+    
+        .name {
+            margin-bottom: 10px;
+            font-size: 0.35rem; 
+            // font-size: 18px;
+            font-weight: 600;
+        }
+    
+        .detail {
+            color: #b3b5bb;
+            // font-size: 0.4 rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    
+        .titleline-process {
+            width: 180px;
+            display: flex;
+        }
+        .titleline-percent {
+            color: #3fa9f5;
+            font-weight: 600;
+        }
+    
+    
+        .TrainProjectItem-content{
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            grid-gap: 10px;
+            align-content: flex-start;
+            height: 100%;
+            margin-top: 20px;
+        }
+    
+    
+        .round-row {
+            display: flex;
+            justify-content: space-around;
+        }
+        .task-box{
+            width: 200px;
+            height: 114px;
+            padding: 10px 20px;;
+            color: #fff;
+            border-radius: 6px;
+            margin-bottom: 30px;
+            background-size:100% ;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .task-box:hover{
+            transform: translateY(-4px);
+        }
+        .task_name{
+            width: 80%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .task_time {
+            width: 85%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .round_rate{
+            display: flex;
+            align-items: center;
+            // margin-top: 28px;
+            div{
+                margin-right: 4px;
+            }
+        }
+       
+    }
+    
+}
+
+

@@ -1,0 +1,380 @@
+ 
+
+ .ui-sghref .ui-icon-minus,.ui-icon-plus{
+		font-size:larger;
+		font-weight: bold;
+		font-family: FontAwesome;
+		display: inline;
+	}
+	  .ui-sghref .ui-icon-plus::before{
+		content: '\f0da';
+	}
+  .ui-sghref .ui-icon-minus::before{
+		content: '\f0d7';
+	}
+
+	 .row-detail-num{
+		display: flex;
+		font-weight: bold;
+		color: #0077be;
+	}
+	
+	.filter-type-search{
+	    width: 34px !important;
+	    height: 100%;
+        background-color: #00a2ca;
+	    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADTklEQVRoQ+1Z7VEVQRDsiUCJQI1AjECMQIlAyQAjECNQIxAygAiECNQI1AjECNpqa6/qbt3Z3dl3FEfpVL0fD+5mp+ezZ5/hjovdcfvx7wIg+RDAcwAHAO4D0Hd9rgF8SZG9BHBhZtP31QMejgDJlwCOAewHrPkO4BTABzMTwNWkGwBJefpN8vioAQJyYmZnowry97oAkJThJ2sdCuAcwNEa0agCIKncfgfg1YrGT6pUF4dmpqgMSwvAxw7jL1LRyqApv5VuKugXAO5VrNM7z3aJhAuApFJGqVOSXwDe69M6nKSiJ10PHF3nZnY4GoIigFSwnxylX+XZSOhTKgqwOlhJ3prZUI15AGS80iAXdY/jltc9b5JU+1VN5aLUezSi9y8AKeTK/Vzk+YORQ+aKSGoelCJxZmbhZlEC8LkwpJTz+5G0qeU0SRXv48Ize1EHLQAkevCtoHg4R0tAKjWm2aAIdUsOwMvRsGdaFjhREG9S6+2WHIAmpAjaXMJKe0532vS1me31vD89kwMQe3yaKVg1fSbdXhqZWRe98QD8TNR4jkHjXpFZVSr1pnbaTS/yCLBgpUa9IrO6kNz5vByABkrOXW4EQJrOinguofM2VwMAQh2vB8DQhGzlm0crdi3iEgMNt7aW8fo/yVLLvjKzEgdzVeYR0J4rKpFLeELWQFQ60GszE2vtlhIXUgvLubv+9iTKUzwrSHpsN9RCpb8EwFtkTs3sqNs1zoMVthtOHw+A9mCxxdIGFQ7xHAdJL0X1WKh9Tnq9hUa8vLQT6L2hSFQ8L53DfKu2E3uLhw5UhBSN5oROBStntLrLUKOoAVAqycDS4jFFUEDUDvXcD3GYNGH1jtJFRkfocRhE61pFVyMysAZi17reqWU3qWvyqNIp3xPWNnyurzsSTQCT1rSAaGOrXVT1gNJFWI8zukB0A0jjX3VRu9+pAbhKF7uXjY4UikQIwCwaAqLinIrUi4qMVg3p9m2xpKwFYghAyc2pXaro/7TZHtqxBojVAPQkvwO8NjSb6XTrAFJtDYPYBIAgiAVn2gyAAIgFa90UgF4Q87VzcwA6QGw7ArNZ4xX2dmsgb7Pp+lGTX2RSv0/ox5UFhd9kCkVmyn8AEW/dxLO/AbMQakCbOwe6AAAAAElFTkSuQmCC);
+		background-repeat: no-repeat;
+	    background-size: 22px;
+	    background-position: center;
+	    margin-left: -1px;
+		height: 34px;
+	}
+	.type-input{
+		display: flex;
+	}
+	.type-input .input-group {
+		flex: 1;
+	}
+
+	.oneline{
+		white-space: nowrap;
+		word-break: break-all;
+		text-overflow: ellipsis;
+		overflow: hidden;
+	}
+	/*
+	超过长度隐藏文字
+	*/
+	.pbc .row-text-ellipsis{
+		white-space: nowrap;
+		word-break: break-all;
+		text-overflow: ellipsis;
+		overflow: hidden;
+	}
+
+	/*
+	封面
+	*/
+	.pbc .cover-bg{
+	 border-radius: 10px;
+	 width: 100%;
+	 }
+	 
+	.pbc  .course-item-row{
+		
+		border: 1px solid #ddd;
+		margin: 2px 5px;
+		position: relative;
+	 }
+
+	.pbc .course-title-row{
+		text-align: center;
+		font-weight: bolder;
+	 }
+
+	.pbc .content-course-div{
+		margin: 7px;
+	}
+
+	 .pbc .mask-course-div{
+		 position: absolute;
+		 top: 0;
+		 width: 100%;
+		 height: 100%;
+	 }
+
+	 .pbc .cover-content-div{
+		position: relative;
+	 }
+
+	 .pbc .formask{
+		background-color:  rgba(200,200,200,0.35);
+	 }
+
+	 .pbc .content-enter{
+		width: 80px;
+		height: 22px;
+		margin: 0 auto;
+		text-align: center;
+		margin-top: 31.5px;
+		color: white;
+		font-weight: bold;
+		border: 1px solid white;
+	 }
+
+	 .course-no-right-show {
+		 pointer-events: none;
+	 }
+
+	 #examinationDetail .el-loading-spinner{
+		 display: none;
+	 }
+	 #examinationDetail .el-loading-mask{
+		background-color: rgba(0,0,0,0.15);
+		z-index: 100;
+	}
+
+/* 通用头部筛选样式start */
+
+.overall-search-header-btn {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: nowrap;
+	align-items: end;
+	margin: 10px 0px 10px 0px;
+}
+
+.overall-search-header-btn>.btn-group {
+	display: flex;
+	flex-wrap: wrap;
+	margin-right: 15px;
+}
+/* 通用头部筛选样式end */
+
+
+/* 表格中的tag样式 start */
+.tableTag{
+	display: inline-block;
+	height: 20px;
+	width: 48px;
+	font-size: 12px;
+	line-height: 20px;
+	text-align: center;
+	border-radius: 10px;
+}
+.diffcult{
+	color: #f82727;
+	background: rgba(248,102,102,0.08);
+	border: 1px solid #f82727;
+}
+.general{
+	color: #fa8e22;
+	background: rgba(245,153,63,0.08);
+	border: 1px solid #fa8e22;
+}
+.easy{
+	color: #7dd12a;
+	background: rgba(125,209,42,0.08);
+	border: 1px solid #7dd12a;
+}
+.qualified{
+	color: #52be1a;
+	background: rgba(82, 190, 26,0.08);
+	border: 1px solid #52be1a;
+}
+.noExaming{
+	color: #999999;
+	background: rgba(153, 153, 153,0.08);
+	border: 1px solid #999999;
+}
+.waitMark{
+	color: #2a54d1;
+	background: rgba(42, 84, 209,0.08);
+	border: 1px solid #2a54d1;
+}
+/* 表格中的tag样式 end */
+
+
+/* 按钮样式 start */
+.newBtn{
+	border-radius: 3px;
+	margin: 0 5px;
+}
+.newBtn:hover{
+	box-shadow:0 2px 6px 0 rgba(0, 0, 0, 0.25);
+	cursor: pointer;
+}
+.btn-add{
+	background: #2856cf;
+	color: #fff;
+	border: none;
+	padding: 6px 15px 5px 33px;
+	background-image: url('../images/add.png');
+	background-repeat: no-repeat;
+	background-position: 10px;
+}
+.btn-search{
+	background: #fff;
+	color: #2a54d1;
+	padding: 4px 20px;
+	border: 1px solid #2a54d1;
+}
+.btn-reset{
+	background: #fff;
+	color:#1a1919;
+	border: 1px solid #908c8c;
+	padding: 4px 20px;
+}
+.btn-import{
+	background: #fff;
+	color: #1a1919;
+	border: 1px solid #908c8c;
+	padding: 4px 15px 4px 33px;
+	background: url('../images/import-icon.png') no-repeat;
+	background-position: 10px;
+}
+.btn-export{
+	background: #fff;
+	color: #1a1919;
+	border: 1px solid #908c8c;
+	padding: 4px 15px 4px 33px;
+	background: url('../images/export-icon.png') no-repeat;
+	background-position: 10px;
+}
+.btn-multiDelete{
+	background: #fff;
+	color: #ff414f;
+	border: 1px solid #ff414f;
+	padding: 4px 15px 4px 33px;
+	background: url('../images/multiDelete.png') no-repeat;
+	background-position: 10px;
+}
+.btn-delete{
+	background: #fff;
+	color: #ff414f;
+	border: 1px solid #ff414f;
+	padding: 4px 20px;
+	/* background: url('../images/delete.png') no-repeat;
+	background-position: 10px; */
+}
+.btn-print{
+	background: #fff;
+	color: #1a1919;
+	border: 1px solid #908c8c;
+	padding: 4px 15px 4px 33px;
+	background: url('../images/printer.png') no-repeat;
+	background-position: 10px;
+}
+.btn-changeList{
+	width: 28px;
+	height: 28px;
+	border: 1px solid #908c8c;
+	background: url('../images/changeList.png') no-repeat;
+	background-position: center;
+	background-size: 76% 76%;
+}
+.btn-open{
+	width: 35px;
+	height: 35px;
+	border: 1px solid #9b9898;
+	background: url('../images/open.png') no-repeat;
+	background-position: center;
+}
+.btn-set{
+	background: #fff;
+	color: #2a54d1;
+	padding: 4px 20px;
+	border: 1px solid #2a54d1;
+}
+.btn{
+	background: #fff !important;
+	color: #2a54d1 !important;
+	padding: 4px 20px !important;
+	border: 1px solid #2a54d1 !important;
+	text-shadow: none;
+}
+.btn:hover{
+	color: #fff !important;
+	box-shadow:0 2px 6px 0 rgba(0, 0, 0, 0.25) !important;
+	cursor: pointer;
+}
+.iconBtn{
+	border: none;
+	cursor: pointer;
+	height: 27px;
+	width: 27px;
+	margin-right: 5px;
+	position: relative;
+	display: inline-block;
+}
+.toolTipCell{
+	overflow: visible !important;
+}
+.iconBtn .toolTip-top{
+	visibility: hidden;
+	width: max-content;
+	text-align: center;
+	border-radius: 6px;
+	font-size: 12px;
+	color: #fff;
+	padding: 3px 10px;
+	position: absolute;
+	left: -9px;
+    top: 30px;
+	z-index: 9999;
+	background-color: #46484b;
+	border: 1px solid #46484b;
+}
+.iconBtn:hover .toolTip-top{
+	visibility: visible;
+	z-index: 9999 !important;
+}
+.iconBtn:hover .toolTip-top:before{
+	content: '';
+	display: block;
+	position: absolute;
+    left: 12px;
+    bottom: 23px;
+    border-bottom: 8px solid #46484b;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+}
+.btn-manage{
+	background: url('../images/manage.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-publish{
+	background: url('../images/publish.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-copy{
+	background: url('../images/copy.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-settings{
+	background: url('../images/setting.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-pause{
+	background: url('../images/pause.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-administrain{
+	background: url('../images/administrain.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-examMgr{
+	background: url('../images/exam-mgr.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-examPreview{
+	background: url('../images/exam-preview.png') no-repeat;
+	background-size: 90% 90%;
+}
+.btn-errorMgr{
+	background: url('../images/error-mgr.png') no-repeat;
+	background-size: 90% 90%;
+}
+/* 按钮样式 end */
+
+/* jqGrid表格内的滚动条优化 --解决表格中的内容超出边界的问题*/
+.ui-jqgrid-bdiv::-webkit-scrollbar,.tree-container::-webkit-scrollbar,.tabList::-webkit-scrollbar{ 
+	width:5px;
+	height:10px;
+}
+.ui-jqgrid-bdiv::-webkit-scrollbar-track,.tree-container::-webkit-scrollbar-track,.tabList::-webkit-scrollbar-track{
+	background: rgb(239, 239, 239);
+	border-radius:2px;
+}
+.ui-jqgrid-bdiv::-webkit-scrollbar-thumb,.tree-container::-webkit-scrollbar-thumb,.tabList::-webkit-scrollbar-thumb{
+	background: #dad8d8;
+	border-radius:10px;
+}
+.ui-jqgrid-bdiv::-webkit-scrollbar-thumb:hover,.tree-container::-webkit-scrollbar-thumb:hover,.tabList::-webkit-scrollbar-thumb:hover{
+	background:rgba(180, 179, 179, 0.835);
+}
+.ui-jqgrid tr.jqgrow td{
+	padding: 6px 6px 6px 10px !important;
+}
+/* jqGrid表格内的滚动条优化 end*/

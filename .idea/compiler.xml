@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="trainWeb" />
+        <module name="otsWeb" />
+        <module name="workflow" />
+        <module name="remoteLoginWeb" />
+        <module name="commonResource" />
+        <module name="organizeWeb" />
+        <module name="organizeEntity" />
+        <module name="authorityWeb" />
+        <module name="authorityObj" />
+        <module name="TableObj" />
+        <module name="util" />
+        <module name="mediator" />
+        <module name="mainFrame" />
+        <module name="trainPano" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="TableObj" options="-parameters" />
+      <module name="authorityObj" options="-parameters" />
+      <module name="authorityWeb" options="-parameters" />
+      <module name="commonResource" options="-parameters" />
+      <module name="mainFrame" options="-parameters" />
+      <module name="mediator" options="-parameters" />
+      <module name="organizeEntity" options="-parameters" />
+      <module name="organizeWeb" options="-parameters" />
+      <module name="otsWeb" options="-parameters" />
+      <module name="pomProject" options="-parameters" />
+      <module name="remoteLoginWeb" options="-parameters" />
+      <module name="trainPano" options="-parameters" />
+      <module name="trainWeb" options="-parameters" />
+      <module name="util" options="-parameters" />
+      <module name="workflow" options="-parameters" />
+    </option>
+  </component>
+</project>

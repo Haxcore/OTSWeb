@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#bfbfbf"/>
+      <stop offset="1" stop-color="#d6d6d6"/>
+    </linearGradient>
+  </defs>
+  <g id="徽章灰" transform="translate(-454 -562)">
+    <rect id="矩形_42" data-name="矩形 42" width="24" height="24" transform="translate(454 562)" fill="none"/>
+    <circle id="椭圆_12" data-name="椭圆 12" cx="7" cy="7" r="7" transform="translate(459 564)" fill="#c7c7c7"/>
+    <path id="多边形_5" data-name="多边形 5" d="M3.822.348a.2.2,0,0,1,.356,0L5.255,2.454a.2.2,0,0,0,.141.105l2.253.43a.2.2,0,0,1,.11.331L6.166,5.072a.2.2,0,0,0-.05.16l.309,2.393a.2.2,0,0,1-.289.2L4.09,6.794a.2.2,0,0,0-.181,0L1.865,7.829a.2.2,0,0,1-.289-.2l.309-2.393a.2.2,0,0,0-.05-.16L.24,3.32a.2.2,0,0,1,.11-.331L2.6,2.559a.2.2,0,0,0,.141-.105Z" transform="translate(462 567)" fill="#dcdcdc"/>
+    <path id="减去_9" data-name="减去 9" d="M12.348-1159.6v0l-2.573-4.457a7.954,7.954,0,0,0,5.237-2.929l2.534,4.388-3.827-.533-1.369,3.531Zm-7.151,0v0l-1.451-3.578L0-1162.6l2.534-4.388a7.954,7.954,0,0,0,5.237,2.929L5.2-1159.605Z" transform="translate(457.228 1743)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

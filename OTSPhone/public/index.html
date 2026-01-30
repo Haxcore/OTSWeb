@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="description" content="Web site created using create-react-app" />
+ 
+    <% for (var css in htmlWebpackPlugin.files.css) { %> 
+      <link href="<%=htmlWebpackPlugin.files.css[css] %>" rel="stylesheet">
+    <% } %>
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+    <title>React App</title>
+</head>
+
+<body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <style>
+        /* body{  
+          margin: 0 auto;
+          overflow:hidden;
+          background: #fff;
+          box-shadow: 0px 0px 10px #bbb;
+          -webkit-app-region: drag;
+          position: fixed;
+          z-index: 999;
+          top: 0%;
+          left: 0%;
+          bottom: 0%;
+          width: 100%;
+        } */
+        #loadingMain {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: #fff;
+            position: fixed;
+            z-index: 999;
+        }
+
+        .tips {
+            color: #1890ff;
+            font-weight: 600;
+        }
+    </style>
+    <div id="loadingMain">
+      <div><canvas id="canvasDom"></canvas></div>
+      <div class="tips">正在启动中...</div>
+    </div>
+
+
+    <div id="root"></div>
+    <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
+
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    -->
+
+    <script>
+        window.version = '<%= htmlWebpackPlugin.options.version %>';
+        canvas = document.getElementById("canvasDom");
+        ctx = canvas.getContext("2d");
+        oRange = 60;
+
+        M = Math;
+        Sin = M.sin;
+        Cos = M.cos;
+        Sqrt = M.sqrt;
+        Pow = M.pow;
+        PI = M.PI;
+        Round = M.round;
+
+        oW = canvas.width = 200;
+        oH = canvas.height = 200;
+
+        // 线宽
+        lineWidth = 2
+
+        // 大半径
+        r = (oW / 2);
+        cR = r - 8 * lineWidth;
+
+        ctx.beginPath();
+
+        ctx.lineWidth = lineWidth;
+
+        // 水波动画初始参数
+        axisLength = 2 * r - 16 * lineWidth; // Sin 图形长度
+        unit = axisLength / 8; // 波浪宽
+        range = .3 // 浪幅
+        nowrange = range;
+        xoffset = 8 * lineWidth; // x 轴偏移量
+        data = ~~(oRange) / 100; // 数据量
+        sp = 0; // 周期偏移量
+        nowdata = 0;
+        waveupsp = 0.002; // 水波上涨速度
+
+        // 圆动画初始参数
+        arcStack = []; // 圆栈
+        bR = r - 8 * lineWidth;
+        soffset = -(PI / 2); // 圆动画起始位置
+        circleLock = true; // 起始动画锁
+
+        // 获取圆动画轨迹点集
+        for (var i = soffset; i < soffset + 2 * PI; i += 1 / (8 * PI)) {
+            arcStack.push([
+                r + bR * Cos(i),
+                r + bR * Sin(i)
+            ])
+        }
+
+        cStartPoint = arcStack.shift(); // 圆起始点
+
+        ctx.strokeStyle = "#1890ff";
+        ctx.moveTo(cStartPoint[0], cStartPoint[1])
+
+        render(); // 开始渲染
+
+        function drawSine() {
+            ctx.beginPath();
+            ctx.save();
+            var Stack = []; // 记录起始点和终点坐标
+            for (var i = xoffset; i <= xoffset + axisLength; i += 20 / axisLength) {
+                var x = sp + (xoffset + i) / unit;
+                var y = Sin(x) * nowrange;
+
+                var dx = i;
+
+                var dy = 2 * cR * (1 - nowdata) + (r - cR) - (unit * y);
+
+                ctx.lineTo(dx, dy);
+                Stack.push([dx, dy])
+            }
+
+            // 获取初始点和结束点
+            var startP = Stack[0]
+            var endP = Stack[Stack.length - 1]
+
+            ctx.lineTo(xoffset + axisLength, oW);
+            ctx.lineTo(xoffset, oW);
+            ctx.lineTo(startP[0], startP[1])
+            ctx.fillStyle = "#1c86d1";
+            ctx.fill()
+            ctx.restore();
+        }
+        function render() {
+            ctx.clearRect(0, 0, oW, oH);
+
+            if (circleLock) {
+                if (arcStack.length) {
+                    var temp = arcStack.shift();
+                    ctx.lineTo(temp[0], temp[1])
+                    ctx.stroke();
+                } else {
+                    circleLock = false;
+                    ctx.lineTo(cStartPoint[0], cStartPoint[1])
+                    ctx.stroke();
+                    arcStack = null;
+                    ctx.globalCompositeOperation = 'destination-over';
+                    ctx.beginPath();
+                    ctx.lineWidth = lineWidth;
+                    ctx.arc(r, r, bR, 0, 2 * PI, 1);
+
+                    ctx.beginPath();
+                    ctx.save();
+                    ctx.arc(r, r, r - 16 * lineWidth, 0, 2 * PI, 1);
+                    ctx.restore()
+                    ctx.clip();
+                    ctx.fillStyle = "#1c86d1";
+                }
+            } else {
+                // 开始水波动画
+                // 控制波幅
+                if (data >= 0.85) {
+                    if (nowrange > range / 4) {
+                        var t = range * 0.01;
+                        nowrange -= t;
+                    }
+                } else if (data <= 0.1) {
+                    if (nowrange < range * 1.5) {
+                        var t = range * 0.01;
+                        nowrange += t;
+                    }
+                } else {
+                    if (nowrange <= range) {
+                        var t = range * 0.01;
+                        nowrange += t;
+                    }
+
+                    if (nowrange >= range) {
+                        var t = range * 0.01;
+                        nowrange -= t;
+                    }
+                }
+
+                if ((data - nowdata) > 0) {
+                    nowdata += waveupsp;
+                }
+
+                if ((data - nowdata) < 0) {
+                    nowdata -= waveupsp
+                }
+
+                sp += 0.07;
+                drawSine();
+            }
+            requestAnimationFrame(render)
+        }
+    </script>
+
+</body>
+
+<script>
+
+    const myWindowsStorage = window.myWindowsStorage || {};
+    myWindowsStorage.res = {
+        pageVersion: "", //页面版本，由页面输出，用于刷新localStorage缓存
+        //动态加载js文件并缓存
+        loadJs: function (name, url, callback) {
+            if (window.localStorage) {              
+
+                var xhr;
+                var js = localStorage.getItem(name);
+                if (js === null || js.length === 0 || this.pageVersion !== localStorage.getItem("pageVersion")) {
+
+                    if (this.pageVersion !== localStorage.getItem("pageVersion")) {//版本不一致，则删除之前的缓存
+                        localStorage.removeItem(name);
+                    }
+
+                    if (window.ActiveXObject) {
+                        xhr = null;//new ActiveXObject("Microsoft.XMLHTTP");
+                    } else if (window.XMLHttpRequest) {
+                        xhr = new XMLHttpRequest();
+                    }
+                    if (xhr !== null) {
+                        xhr.open("GET", url);
+                        xhr.onreadystatechange = function () {
+                            if (xhr.readyState === 4 && xhr.status === 200) {
+                                js = xhr.responseText;
+                                
+                                try{
+                                    localStorage.setItem(name, js);
+                                    localStorage.setItem("pageVersion", myWindowsStorage.res.pageVersion);
+                                } catch(e){//捕获写入localstorage时可能发生的异常
+                                    // alert("name:"+name+",异常："+e);
+                                }                               
+                                
+                                js = js === null ? "" : js;
+
+                                myWindowsStorage.res.writeJs(name, js);
+                                
+
+                                if (callback) {
+                                    callback(); //回调，执行下一个引用
+                                }
+                            }
+                        };
+
+                        // xhr.onload = function () {
+                        //     if ( xhr.status === 200) {
+                        //         js = xhr.responseText;
+                        //         alert("name:"+name);
+
+                        //         try{
+                        //             localStorage.setItem(name, js);
+                        //         }catch(e){
+                        //             alert(",name:"+name+",异常："+e);
+
+                        //         }
+
+                        //         localStorage.setItem("pageVersion", myWindowsStorage.res.pageVersion);
+                        //         js = js === null ? "" : js;
+
+
+                        //         myWindowsStorage.res.writeJs(name, js);
+                                
+
+                        //         if (callback) {
+                        //             callback(); //回调，执行下一个引用
+                        //         }
+                        //     }
+                        // };
+
+                        xhr.send(null);
+                    }
+                } else {
+                    myWindowsStorage.res.writeJs(name, js);
+                    if (callback) {
+                        callback(); //回调，执行下一个引用
+                    }
+                }
+            
+            } else {
+                myWindowsStorage.res.linkJs(url);
+            }
+       
+        },
+        loadCss: function (name, url) {
+            if (window.localStorage) {
+                var xhr;
+                var css = localStorage.getItem(name);
+                if (css === null || css.length === 0 || this.pageVersion !== localStorage.getItem("pageVersion")) {
+
+                    if (css && this.pageVersion !== localStorage.getItem("pageVersion")) {//版本不一致，则删除之前的缓存
+                        localStorage.removeItem(name);
+                    }
+
+                    if (window.ActiveXObject) {
+                        xhr = null;// new ActiveXObject("Microsoft.XMLHTTP");
+                    } else if (window.XMLHttpRequest) {
+                        xhr = new XMLHttpRequest();
+                    }
+                    if (xhr !== null) {
+                        xhr.open("GET", url);
+                        xhr.send(null);
+                        xhr.onreadystatechange = function () {
+                            if (xhr.readyState === 4 && xhr.status === 200) {
+                                css = xhr.responseText;
+                                localStorage.setItem(name, css);
+                                localStorage.setItem("pageVersion", myWindowsStorage.res.pageVersion);
+                                css = css === null ? "" : css;
+                                css = css.replace(/images\//g, "style/images/"); //css里的图片路径需单独处理
+                                myWindowsStorage.res.writeCss(css);
+                            }
+                        };
+                    }
+                } else {
+                    css = css.replace(/images\//g, "style/images/"); //css里的图片路径需单独处理
+                    myWindowsStorage.res.writeCss(css);
+                }
+            } else {
+                myWindowsStorage.res.linkCss(url);
+            }
+        },
+        //往页面写入js脚本
+        writeJs: function (name, text) {
+            if (this.checkExistScript(name)) {
+                return
+            }
+            var body = document.getElementsByTagName('body').item(0);
+            var link = document.createElement("script");
+            link.type = "text/javascript";
+            link.className = "writeJs" + name;
+            link.innerHTML = text;
+            body.appendChild(link);
+        },
+        //往页面写入css样式
+        writeCss: function (text) {
+            var body = document.getElementsByTagName('body').item(0);
+            var link = document.createElement("style");
+            link.type = "text/css";
+            link.innerHTML = text;
+            body.appendChild(link);
+        },
+        //往页面引入js脚本
+        linkJs: function (url) {
+            var body = document.getElementsByTagName('body').item(0);
+            var link = document.createElement("script");
+            link.type = "text/javascript";
+            link.src = url;
+            body.appendChild(link);
+        },
+        //往页面引入css样式
+        linkCss: function (url) {
+            var body = document.getElementsByTagName('body').item(0);
+            var link = document.createElement("link");
+            link.type = "text/css";
+            link.rel = "stylesheet";
+            link.rev = "stylesheet";
+            link.media = "screen";
+            link.href = url;
+            body.appendChild(link);
+        },
+        //检查script对应的class是否存在
+        checkExistScript: function (name) {
+            var body = document.getElementsByTagName('body').item(0);
+            const scriptArray = body.getElementsByTagName("script");
+            for (var i = scriptArray.length - 1; i >= 0; i--) {
+                if (scriptArray[i].className === 'writeJs' + name) {//src不为空，则删除
+                    return true;
+                }
+            }
+            return false;
+        },
+        checkExistScriptSrc: function (src) {
+            var body = document.getElementsByTagName('body').item(0);
+            const scriptArray = body.getElementsByTagName("script");
+            for (var i = scriptArray.length - 1; i >= 0; i--) {
+                if (scriptArray[i] && scriptArray[i].src.indexOf(src) > -1) {//src不为空，则删除
+                    return true;
+                }
+            }
+            return false;
+        }
+    }  
+
+
+    window.inject = '<%= htmlWebpackPlugin.options.inject %>';
+
+    if (window.localStorage && (window.inject === "false" || window.inject === false)) {//调试环境不引入缓存
+
+        myWindowsStorage.res.pageVersion = window.version ;//myWindowsStorage.res.pageVersion = "Version_20210902";
+
+        var body = document.getElementsByTagName('body').item(0);
+        const scriptArray = body.getElementsByTagName("script");
+
+        for (var i = scriptArray.length - 1; i >= 0 && i < scriptArray.length; i--) {
+            if (scriptArray[i].src || scriptArray[i].className && scriptArray[i].className.indexOf('writeJs') > -1) {//src不为空，则删除
+                body.removeChild(scriptArray[i])
+            }
+        }
+
+        
+
+        myWindowsStorage.res.loadJs("3.chunk.js", "static/js/3.chunk.js");
+        myWindowsStorage.res.loadJs("runtime-main.js", "static/js/runtime-main.js");
+
+        myWindowsStorage.res.loadJs("2.chunk.js", "static/js/2.chunk.js");
+        myWindowsStorage.res.loadJs("main.chunk.js", "static/js/main.chunk.js");
+    }
+
+    
+    //设置Cookie
+    function setCookie(name, value) {
+        var Days = 30;
+        var exp = new Date();
+        exp.setTime(exp.getTime() + Days * 24 * 60 * 60 * 1000);
+        document.cookie = name + "=" + escape(value) + ";expires=" + exp.toGMTString() + ";path:/";
+    }
+    
+    
+    //获取Cookie中的值
+    function getCookie(objName) {//获取指定名称的cookie的值
+        var arrStr = document.cookie.split("; ");
+        for (var i = 0; i < arrStr.length; i++) {
+            var temp = arrStr[i].split("=");
+            if (temp[0] == objName) {
+                return decodeURI(temp[1]);
+            }
+        }
+    }
+
+
+    function IsNull(str) {
+        if (typeof (str) == 'boolean') {
+            return false;
+        }
+        if (typeof (str) == 'undefined' || str == null || str == ""
+            || str == "&nbsp;" || str == "undefined") {
+            return true;
+        }
+        return false;
+    }
+
+
+    function sGet(key) {
+        if (window.localStorage) {
+            return window.localStorage.getItem(key);
+        }
+        else {
+            return cookie.load(key);
+        }
+    }
+
+    function sAdd(key, value) {
+        if (window.localStorage) {
+            window.localStorage.setItem(key, value);
+        }
+        else {
+            cookie.save(key, value);
+        }
+    }
+function heart()
+{
+    var xhr;
+
+        if (window.ActiveXObject) {
+            xhr = null;//new ActiveXObject("Microsoft.XMLHTTP");
+        } else if (window.XMLHttpRequest) {
+            xhr = new XMLHttpRequest();
+        }
+        if (xhr !== null) {
+
+
+            var url = ""
+            
+ 
+            if (window.localStorage && (window.inject === "false" || window.inject === false)) {//调试环境
+                url = "../heart";
+            } else {
+                url = "mainFrame/heart";
+
+            }
+            
+
+            xhr.open("post",url);
+            xhr.setRequestHeader("content-type","application/x-www-form-urlencoded; charset=UTF-8");
+            xhr.onreadystatechange = function () {
+                 if (xhr.readyState === 4 && xhr.status === 200) { 
+
+
+                }
+            }
+
+            var token =localStorage.getItem("_userInfo_Token") || localStorage.getItem("token_mare_basic");
+            
+
+           xhr.send("token="+token);
+            
+        }
+}
+//请求页面 检查版本信息
+    function checkAppVersion() {
+        var xhr;
+
+        if (window.ActiveXObject) {
+            xhr = null;//new ActiveXObject("Microsoft.XMLHTTP");
+        } else if (window.XMLHttpRequest) {
+            xhr = new XMLHttpRequest();
+        }
+        if (xhr !== null) {
+
+
+            var url = ""
+            if (window.localStorage && (window.inject === "false" || window.inject === false)) {//调试环境
+                url = "../CommonResource/checkWebVersion";
+            } else {
+                url = "mainFrame/CommonResource/checkWebVersion";
+
+            }
+
+            xhr.open("post",url);
+            xhr.setRequestHeader("content-type","application/x-www-form-urlencoded; charset=UTF-8");
+            xhr.onreadystatechange = function () {
+                 if (xhr.readyState === 4 && xhr.status === 200) {
+                    var data = JSON.parse(xhr.response);
+
+                    if (!IsNull(data) && !IsNull(data.languageType)) {
+
+                        sAdd("currentVersion", data.currentVersion);
+                        sAdd("languageType", data.languageType);
+                        sAdd("maxUploadSize", data.maxUploadSize);
+                        sAdd('showRegister',data.showRegister)
+                        sAdd("needCheckPWD",data.needCheckPWD);
+
+                        for (var v in data.Languages) {
+                            sAdd(data.Languages[v].key, data.Languages[v].value);
+                        }
+
+                    }
+
+
+                }
+            }
+
+            var currentVersion = sGet("currentVersion");
+            var languageType = sGet("languageType");
+
+           xhr.send("currentVersion="+currentVersion+"&languageType="+languageType);
+            
+        }
+    }
+   
+
+    // setInterval(function () {
+
+    //     heart();
+
+
+    // }, 3 * 1000)
+
+
+
+
+    if (window.localStorage) {
+        //! 413669 【APP】首次进入登录页面时，停留一会会出现一个报错弹窗，建议优化--不需要检测版本更新了，因为之后都在浏览器运行，不支持app壳访问了
+            // checkAppVersion();
+
+            var storage_token = localStorage.getItem("_userInfo_Token") || localStorage.getItem("token_mare_basic");//获取缓存中的token
+            var current_token = getCookie("token");//获当前的token
+
+            if (IsNull(current_token)) {
+
+                if (!IsNull(storage_token)) {//token为空，存储的值不为空，则设置cookie中的值
+                    setCookie(storage_token);
+                }
+
+            } else {
+
+                if (IsNull(storage_token) || current_token !== storage_token) {//存储的值不为空,token不为空，则设置存储值
+                    localStorage.setItem("_userInfo_Token", current_token);
+                }
+
+            }
+
+
+    }
+
+
+</script>
+
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1950.91" height="378.021" viewBox="0 0 1950.91 378.021">
+  <defs>
+    <linearGradient id="linear-gradient" y1="0.673" x2="1" y2="0.273" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#616161"/>
+      <stop offset="1" stop-color="#c4c4c4" stop-opacity="0.078"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" y1="0.327" x2="1" y2="0.727" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#616161"/>
+      <stop offset="1" stop-color="#bcbcbc" stop-opacity="0.078"/>
+    </linearGradient>
+  </defs>
+  <g id="组_165" data-name="组 165" transform="translate(6.058 -347.979)">
+    <path id="路径_92" data-name="路径 92" d="M0,0,1941.435-154.021v224L0,224Z" transform="translate(0 502)" fill="url(#linear-gradient)"/>
+    <path id="路径_109" data-name="路径 109" d="M-6.058-56.708l1950.91-10.985v-224L-6.058-280.708Z" transform="translate(0 716.5)" fill="url(#linear-gradient-2)"/>
+  </g>
+</svg>

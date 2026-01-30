@@ -1,0 +1,247 @@
+.ExamPage{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    text-align: left;
+    .my-accordion{
+        padding-left: 10px;
+         
+       
+     }
+     .my-list{
+        padding-left: 10px;
+     }
+     .my-radio{
+        padding-left: 10px;
+     }
+  
+       
+     .header{
+           height: fit-content;
+           border-bottom: 3px solid #d7d7d7;
+           box-shadow: 0 3px 6px rgba(0,0,0,0.17);
+           .am-navbar{
+               height: 75px;
+           }
+     }
+     .content{
+            flex:1;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            margin: 0 30px;
+            word-wrap:"break-word";
+            .title{
+                text-align: left;
+                display: flex;
+                flex-direction: row;
+                font-size: medium;
+                .titleCount{
+                    font-weight: bold;
+                    line-height: 50px;
+                    color: #323232;
+                    font-family: MicrosoftYaHei;
+                    display: flex;
+                    font-size: 18PX ;
+                    line-height: 22PX;
+                    align-items: center;
+                    .titleType{
+                        display: inline-block;
+                        width: 100px;
+                        height: 45px;
+                        text-align: center;
+                        font-size: 18px;
+                        padding: 15px 15px;
+                        color: #fff;
+                        transform: scale(0.85);
+                        line-height: 15px;
+                        border-radius: 25px;
+                        background: #2f5496;
+                    }
+                }
+                .type{
+                    color: #1a8cff;
+                }
+            }
+            // 问卷组件
+            .Question{
+                .title{
+                    font-weight: 500;
+                    color: #646464;
+                    font-size: 16PX;
+                    line-height: 20PX;
+                }
+                .am-list{
+                    margin-top: 70px;
+                }
+                .checked-item{
+                    background-color: #dee3ee;
+                    border: 2px solid #4465a1;
+                }
+                .am-checkbox.am-checkbox-checked .am-checkbox-inner{
+                    background: #2f5496;
+                }
+                .am-checkbox-inner:after{
+                    width: 13px;
+                    height: 13px;
+                    top: 10px;
+                    right: 10px;
+                    background: #ffffff;
+                    border-radius: 50%;
+                    // transform: rotate(45deg);
+                }
+            }
+            
+
+     }
+     .footer{
+           height: fit-content;
+           margin: 20px;
+           flex-direction: row;
+           display: flex;
+           .btn-box{
+              flex: auto;
+           }
+     } 
+     .tabIcon{
+        float: left;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        background-size: 90%;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-image: url("./../../images/Workbench-Application-Teacher.png");
+        
+     }
+    .submit{    
+        font-size:32px;
+        font-family:MicrosoftYaHei;
+        color:rgba(47,84,150,1);
+    }
+    .bottomMenu{
+        display: flex;
+        width: 100%;
+        position: fixed;
+        bottom: 1rem;
+    }
+    .questionMenu{
+        width: 48%;
+        box-shadow: 0 0 5px 2px rgba(0,0,0,0.1);
+        position:absolute;
+        bottom: 0;
+    }
+    .questionMenu_hide{
+        width: 50%;
+        visibility: hidden;
+    }
+    .anwerCard{
+        width:35px;
+        height:40px;
+        margin-left: 10px;
+        margin-top: -5px;
+        background: url('../../images/icon_menu.png') no-repeat;
+    }
+    .timeShow{
+        text-align: center;
+        .show-retime{
+            height: 50px;
+            background: #666666;
+            line-height: 50px;
+            font-size: 15px;
+            color: #fff;
+            font-family: SourceHanSansCN;
+        }
+    }
+    .show-info {
+        margin-top: 18px;
+        display: flex;
+        align-items: center;
+    }
+    .show-info .progress {
+        margin-right: 5px;
+        width: 100%;
+    }
+    .viewContent{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        overflow-y: hidden;
+        margin: 15px 0 0 0;
+        .progressBar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-right: 20px;
+            .perCount{
+                font-size: 28px;
+                color: #646464;
+            }
+            .am-navbar-sumbit{
+                color: #1a8cff;
+                padding:0 15px 0 10px;
+            }
+            
+        }
+    }
+}
+.ModalLess{
+    .popup-list{
+        .am-list-body::before{
+            height: 0;
+        }
+        .titleBar{
+            text-align: left;
+            font-size: 16PX;
+            line-height: 18PX;
+            font-family: MicrosoftYaHei;
+            font-weight: 700;
+            color: #646464;
+            margin: 15px 25px;
+        }
+    }
+    .question_index{
+        margin-top:20px;
+        display: inline-block;
+        min-width: 72px;
+        height: 72px;
+        border-radius: 72px;
+        text-align: center;
+        color: #303133;
+        border: 4px solid #2F5496;
+        cursor: pointer;
+        font-size: 40px;
+        color:#2F5496;
+        padding: 0 2px;
+    }
+    .downAnswer{
+        color:#ffffff;
+        background: #2F5496;
+    }
+    .currentQuestion{
+        margin:10px auto ;
+        min-width: 30px;
+        width: 30px;
+        text-align: center;
+        height: 30px;
+        border-radius: 50%;
+        background-color: #2F5496;
+    }
+}
+
+.showEmpModal{
+    height: 60%;
+    overflow: hidden;
+    .am-accordion-header{
+        text-align: left;
+    }
+
+}
+.showCamera{
+    height: 50%;
+    width: 100%;
+}
+.am-modal-title{
+    font-size: 30px !important;
+}

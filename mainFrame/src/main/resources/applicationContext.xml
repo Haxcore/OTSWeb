@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:rabbit="http://www.springframework.org/schema/rabbit"
+       xmlns:mvc="http://www.springframework.org/schema/mvc"       
+       xmlns:tx="http://www.springframework.org/schema/tx"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xmlns:jaxws="http://cxf.apache.org/jaxws" 
+       xmlns:context="http://www.springframework.org/schema/context" 
+       xmlns:jaxrs="http://cxf.apache.org/jaxrs"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+					       http://www.springframework.org/schema/beans/spring-beans.xsd
+					       http://www.springframework.org/schema/context
+					       http://www.springframework.org/schema/context/spring-context.xsd
+					       http://www.springframework.org/schema/tx
+					       http://www.springframework.org/schema/tx/spring-tx.xsd				          
+						   http://www.springframework.org/schema/mvc
+						   http://www.springframework.org/schema/mvc/spring-mvc.xsd
+						   http://www.springframework.org/schema/aop
+				           http://www.springframework.org/schema/aop/spring-aop.xsd
+				           http://cxf.apache.org/jaxws http://cxf.apache.org/schemas/jaxws.xsd
+				           http://www.springframework.org/schema/rabbit 
+				           http://www.springframework.org/schema/rabbit/spring-rabbit.xsd
+				           http://cxf.apache.org/jaxrs http://cxf.apache.org/schemas/jaxrs.xsd">
+	<!-- 读取配置文件 -->
+	<bean id="propertyConfigurer" class="com.supcon.mainFrame.config.sinopec.CustomPropertyPlaceholderCfg">
+              <property name="locations">
+                     <list>
+                            <value>file:${catalina.home}/conf/config.properties</value>
+                     </list>
+              </property>
+    </bean>
+    
+     <rabbit:connection-factory id="connectionFactory" host="${spring.rabbitmq.host}" 
+     publisher-confirms="true" publisher-returns="true"
+     
+      username="${spring.rabbitmq.username}" password="${spring.rabbitmq.password}"
+      port="${spring.rabbitmq.port}" />
+      <!--定义rabbit template用于数据的接收和发送 --> 
+      <rabbit:template id="amqpTemplate" connection-factory="connectionFactory"   />	
+     
+   <!-- <context:component-scan base-package="com.supcon.*.control, com.supcon.*.Control, com.supcon.*.Controller,springfox.documentation.swagger.web"></context:component-scan>
+	引入CXF-->	
+	<mvc:resources mapping="/Resource/**" location="file:${localPath}/" ></mvc:resources>		   
+    <import resource="classpath:META-INF/cxf/cxf.xml"/>
+    <import resource="classpath:META-INF/cxf/cxf-servlet.xml"/>
+    <jaxws:endpoint id="train" implementor="com.supcon.mainFrame.webserver.CommonServiceImpl" address="/CommonService"/>
+    <jaxws:endpoint id="login" implementor="com.supcon.mainFrame.webserver.LoginCheckImpl" address="/LoginCheck"/>
+    <jaxws:client id="LoinCheckClient"
+	                  serviceClass="com.supcon.mainFrame.webserver.LoginCheck"
+	                  address="/mainFrame/webserver/LoginCheck" />
+    <jaxws:client id="CommonServiceClient"
+					   serviceClass="com.supcon.mainFrame.webserver.CommonService"
+					   address="/mainFrame/webserver/CommonService" />
+	<!-- restFul风格http调用 -->
+	<jaxrs:server address="/rest">
+        <jaxrs:serviceBeans>
+            <ref bean="commonRestServiceImpl"/>
+        </jaxrs:serviceBeans>
+        <jaxrs:providers>
+            <bean class="com.fasterxml.jackson.jaxrs.json.JacksonJsonProvider"/>
+        </jaxrs:providers>
+    </jaxrs:server>
+	<!-- db数据源设置 -->			    
+    <bean id="dataSource" name="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">       
+		<property name="driverClassName" value="${db.driver}"/> 
+		<property name="url" value="${db.url}"/>
+		<property name="username" value="${db.username}"/>
+		<property name="password" value="${db.password}"/>
+    </bean>
+    <!--配置hibernate sessionFacotry-->
+    <bean id="sessionFactory" name="sessionFactory" class="org.springframework.orm.hibernate5.LocalSessionFactoryBean">
+        <property name="dataSource" ref="dataSource"/>
+        <property name="hibernateProperties">
+            <props>
+              
+                <prop key="hibernate.dialect">org.hibernate.dialect.FirebirdDialect</prop>
+                <!-- 
+                 <prop key="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</prop>
+                -->
+				<prop key="hibernate.cache.use_second_level_cache">false</prop>
+				 <prop key="hibernate.cache.use_query_cache">false</prop>
+				 <prop key="hibernate.show_sql">false</prop>
+				<prop key="hibernate.hbm2ddl.auto">update</prop>
+            </props>
+        </property>
+		<!-- 自动注入扫描 -->
+        <property name="packagesToScan">
+			<list>
+			  	<value>com.supcon.</value> 
+				 
+			</list>
+		</property>	
+    </bean>
+    
+ <!--配置事务管理器-->
+ <bean id="txManager" class="org.springframework.orm.hibernate5.HibernateTransactionManager">
+     <property name="sessionFactory" ref="sessionFactory"/> 
+ </bean>
+ 
+ <tx:annotation-driven transaction-manager="txManager" /> 
+ 
+ <!-- 强制开启CGLIB代理 -->
+ <aop:aspectj-autoproxy proxy-target-class="true" />  
+ 
+ <mvc:default-servlet-handler/> 
+ 
+ <!-- 国际化 beign --> 
+    <!-- 国际化资源文件 -->
+  <bean id="messageSource" class="com.supcon.mainFrame.interceptor.CustomReloadableResourceBundleMessageSource">
+      <property name="basename" value="classpath:messages" />  
+      <property name="useCodeAsDefaultMessage" value="true" /> 
+       <property name="localeResolver" ref="localeResolver" />
+  </bean>
+  
+   <bean id="localeResolver"	class="com.supcon.mainFrame.interceptor.CustomSessionLocaleResolver">
+	<property name="defaultLocale" value="zh" />
+  </bean>
+    
+  <mvc:interceptors>
+       <bean class="com.supcon.mainFrame.interceptor.CustomLocaleChangeInterceptor"  >
+        <property name="paramName" value="lang" />  </bean>
+  </mvc:interceptors> 
+
+<!-- 国际化 end -->
+
+ <!-- 上传文件拦截，设置最大上传文件大小 100M = 100*1024*1024(B) = 104857600 bytes -->
+ <bean id="multipartResolver" class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+  <property name="maxUploadSize" value="1048576000" />
+  <property name="defaultEncoding" value="UTF-8" />  
+
+	<!-- The default threshold above which uploads will be stored on disk. 小于10k存在内存中，大于10k创建临时文件对象 -->
+
+  <property name="fileItemFactory.sizeThreshold">
+        <value>0</value>
+  </property>
+ </bean>
+</beans>

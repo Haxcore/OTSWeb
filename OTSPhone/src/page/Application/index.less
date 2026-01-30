@@ -1,0 +1,104 @@
+.application{
+
+    height: 100%;
+    text-align: left;
+    background:rgba(250,250,250,1);
+    .cont{
+      background: #fff;
+    }
+    .pageTitle{
+      font-size:36px;
+      font-family:MicrosoftYaHei-Bold,MicrosoftYaHei;
+      font-weight:bold;
+      color:rgba(50,50,50,1);
+      line-height:44px;
+      padding: 20px 30px 0px;
+    }
+    
+    .todoList{
+      padding: 0px 20px;
+      margin: 30px 0px;
+      .todoItem{
+        max-width: 25%;
+        margin: 10px;
+        flex: 1;
+        background-color: white;
+        box-shadow:0px 1px 5px 0px rgba(0,0,0,0.2),0px 3px 1px -2px rgba(0,0,0,0.12),0px 2px 2px 0px rgba(0,0,0,0.14);
+        border-radius:10px;
+        padding: 20px;
+        .nums{
+          margin-top: 46px;
+          font-size:34px;
+          font-family:MicrosoftYaHei-Bold,MicrosoftYaHei;
+          font-weight:bold;
+          color:rgba(50,50,50,1);
+          line-height:42px;
+        }
+        .name{
+          font-size:24px;
+          font-family:MicrosoftYaHei;
+          color:rgba(100,100,100,1);
+          line-height:30px;
+          padding: 10px 0;
+  
+        }
+      }
+    }
+    .todoIcon{
+        height: 62px;
+        width: 62px;
+        border-radius: 50%;
+        background-size: 90%;
+        background-repeat: no-repeat;
+        background-position: center;
+        &.day{
+          background-image: url("./../../images/Workbench-Day.png");
+        }
+        &.week{
+          background-image: url("./../../images/Workbench-Week.png");
+        }
+        &.month{
+          background-image: url("./../../images/Workbench-Month.png");
+        }
+        &.all{
+          background-image: url("./../../images/Workbench-All.png");
+        }
+        &.wait{
+          background-image: url("./../../images/Workbench-Wait.png");
+        }
+        &.check{
+        background-image: url("./../../images/Workbench-Check.png");
+        }
+        &.active{
+        background-image: url("./../../images/Workbench-Active.png");
+        }
+        &.disagress{
+          background-image: url("./../../images/Workbench-Reject.png");
+        }
+        &.dispress{
+        background-image: url("./../../images/Workbench-Void.png");
+        }
+        &.newForm{
+          background-image: url("./../../images/Workbench-Application-New.png");
+        }
+        &.teacherStation{
+          background-image: url("./../../images/Workbench-Application-Teacher.png");
+        }
+        &.t_search{
+          background-image: url("./../../images/Workbench-Teachertool-Search.png");
+        }
+        &.t_distribute{
+          background-image: url("./../../images/Workbench-Teachertool-Distribution.png");
+        }
+        &.t_contribute{
+          background-image: url("./../../images/Workbench-Teachertool-Comparison.png");
+        }
+        &.t_mistake{
+          background-image: url("./../../images/Workbench-Teachertool-Statistics.png");
+        }
+      }
+      .am-accordion .am-accordion-item .am-accordion-header[aria-expanded~="true"] i{
+        display: none;
+
+      }
+}

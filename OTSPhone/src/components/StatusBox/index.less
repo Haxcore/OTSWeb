@@ -1,0 +1,43 @@
+.statusBoxCom{
+    .am-icon-loading{
+        width: 42px;
+        height: 42px;
+    }
+    p{
+        margin-top: 14px;
+        font-size:26px;
+        font-family:SourceHanSansCN-Regular,SourceHanSansCN;
+        font-weight:400;
+        color:rgba(150,150,150,1);
+        line-height:32px;
+    }
+    .contStatus{
+        padding-top: 24px;
+        justify-content: center;
+        align-items: center;
+    }
+    .statusIcon{
+        height: 160px;
+        width: 160px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        &.null {
+            background-image: url("./../../images/null.png")
+        }
+        &.error{
+            background-image: url("./../../images/error.png")
+        }
+    }
+    &.sizeSM{
+        .statusIcon{
+            height: 124px;
+            width: 124px;
+        }
+    }
+    &.sizeLg {
+        .statusIcon{
+            height: 200px;
+            width: 200px;
+        }
+    }
+}

@@ -1,0 +1,21 @@
+/*! JRoll v2.6.6 ~ (c) 2015-2020 Author:BarZu Git:https://github.com/chjtx/JRoll Website:http://www.chjtx.com/JRoll/ */
+
+//!this替换为父题目的code answer为父值
+
+//!todo 考试要判断考试是否允许补考，时间是否开始或结束，是否已考合格等情况
+
+//!关联题目状态变化
+
+//!初始化请求题目集合
+
+//!打开答题卡 答题模式变为1
+
+//!提示跳转到上一次题目
+
+//!教师站成绩查询
+
+//!未作答题目不进行提交
+
+//!构造answer为关联题目使用
+
+//!题目切换

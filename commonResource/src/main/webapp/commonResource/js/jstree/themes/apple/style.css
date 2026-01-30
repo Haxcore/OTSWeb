@@ -1,0 +1,84 @@
+/*
+ * jsTree apple theme 1.0
+ * Supported features: dots/no-dots, icons/no-icons, focused, loading
+ * Supported plugins: ui (hovered, clicked), checkbox, contextmenu, search
+ 
+
+.jstree-apple > ul { background:url("bg.jpg") left top repeat; }
+*/
+.jstree-apple li, 
+.jstree-apple ins { background-image:url("d.png"); background-repeat:no-repeat; background-color:transparent; }
+.jstree-apple .jstree-closed{background-image: none;}
+.jstree-apple .jstree-open>ins, 
+.jstree-apple .jstree-closed>ins { 
+	background-image:url(data:image/png;base64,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);
+	background-color:transparent; 
+	background-position: center;
+    background-size: 60%;
+    background-repeat: no-repeat;
+}
+
+.jstree-apple li { background-position:-90px 0; background-repeat:repeat-y;  }
+.jstree-apple li.jstree-last { background:transparent; }
+.jstree-apple a .jstree-icon { background-position:-56px -20px; }
+.jstree-apple .jstree-open > ins { }
+.jstree-apple .jstree-closed > ins {     
+	transform: rotate(270deg);
+	-ms-transform:rotate(270deg); 	/* IE 9 */
+	-moz-transform:rotate(270deg); 	/* Firefox */
+	-webkit-transform:rotate(270deg); /* Safari ºÍ Chrome */
+	-o-transform:rotate(270deg); 	/* Opera */
+}
+.jstree-apple .jstree-open,
+.jstree-apple .jstree-leaf,
+.jstree-apple .jstree-leaf > ins { background:transparent; }
+
+.jstree-apple a { border-radius:4px; -moz-border-radius:4px; -webkit-border-radius:4px; text-shadow:1px 1px 1px white; }
+.jstree-apple .jstree-hovered { background:#e7f4f9; border:1px solid #d8f0fa; padding:0 3px 0 1px; text-shadow:1px 1px 1px silver; }
+.jstree-apple .jstree-clicked { background:#beebff; border:1px solid #99defd; padding:0 3px 0 1px; }
+.jstree-apple a .jstree-icon {background: none;width: 0px;}
+.jstree-apple a.jstree-loading .jstree-icon { background:url("throbber.gif") center center no-repeat !important; }
+
+.jstree-apple.jstree-focused { background:white; }
+
+.jstree-apple .jstree-no-dots li, 
+.jstree-apple .jstree-no-dots .jstree-leaf > ins { background:transparent; }
+.jstree-apple .jstree-no-dots .jstree-open > ins { background-position:-18px 0; }
+.jstree-apple .jstree-no-dots .jstree-closed > ins { background-position:0 0; }
+
+.jstree-apple .jstree-no-icons a .jstree-icon { display:none; }
+
+.jstree-apple .jstree-search { font-style:italic; }
+.jstree-apple .jstree-checkbox{  position: relative; top: 4px;  }
+.jstree-apple .jstree-no-icons .jstree-checkbox { display:inline-block;}
+.jstree-apple .jstree-no-checkboxes .jstree-checkbox { display:none !important; }
+.jstree-apple .jstree-checked > a > .jstree-checkbox { background-position:-38px -19px; }
+.jstree-apple .jstree-unchecked > a > .jstree-checkbox { background-position:-2px -19px; }
+.jstree-apple .jstree-undetermined > a > .jstree-checkbox { background-position:-20px -19px; }
+.jstree-apple .jstree-checked > a > .checkbox:hover { background-position:-38px -37px; }
+.jstree-apple .jstree-unchecked > a > .jstree-checkbox:hover { background-position:-2px -37px; }
+.jstree-apple .jstree-undetermined > a > .jstree-checkbox:hover { background-position:-20px -37px; }
+
+#vakata-dragged.jstree-apple ins { background:transparent !important; }
+#vakata-dragged.jstree-apple .jstree-ok { background:url("d.png") -2px -53px no-repeat !important; }
+#vakata-dragged.jstree-apple .jstree-invalid { background:url("d.png") -18px -53px no-repeat !important; }
+#jstree-marker.jstree-apple { background:url("d.png") -41px -57px no-repeat !important; text-indent:-100px; }
+
+.jstree-apple a.jstree-search { color:aqua; }
+.jstree-apple .jstree-locked a { color:silver; cursor:default; }
+.jstree a{
+	
+}
+
+#vakata-contextmenu.jstree-apple-context, 
+#vakata-contextmenu.jstree-apple-context li ul { background:#f0f0f0; border:1px solid #979797; -moz-box-shadow: 1px 1px 2px #999; -webkit-box-shadow: 1px 1px 2px #999; box-shadow: 1px 1px 2px #999; }
+#vakata-contextmenu.jstree-apple-context li { }
+#vakata-contextmenu.jstree-apple-context a { color:black; }
+#vakata-contextmenu.jstree-apple-context a:hover, 
+#vakata-contextmenu.jstree-apple-context .vakata-hover > a { padding:0 5px; background:#e8eff7; border:1px solid #aecff7; color:black; -moz-border-radius:2px; -webkit-border-radius:2px; border-radius:2px; }
+#vakata-contextmenu.jstree-apple-context li.jstree-contextmenu-disabled a, 
+#vakata-contextmenu.jstree-apple-context li.jstree-contextmenu-disabled a:hover { color:silver; background:transparent; border:0; padding:1px 4px; }
+#vakata-contextmenu.jstree-apple-context li.vakata-separator { background:white; border-top:1px solid #e0e0e0; margin:0; }
+#vakata-contextmenu.jstree-apple-context li ul { margin-left:-4px; }
+
+/* TODO: IE6 support - the `>` selectors */

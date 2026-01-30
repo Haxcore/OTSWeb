@@ -1,0 +1,78 @@
+.historyPage{
+   height: 100%;
+   width: 100%;
+   .am-steps-item-title{
+      width: 100%;
+   }
+   .am-steps-item {
+      margin: 8pt 0;
+   }
+   .adm-steps-vertical{
+      padding: 8PX 0;
+      .adm-step-indicator::after{
+         width: 4px;
+      }
+      .adm-step-icon-dot{
+         width: 20px;
+         height: 20px;
+         border-radius: 50%;
+      }
+   }
+   .item-down{
+      .am-list-body{
+         width: 100%;
+         display: flex;
+         flex-direction: row;
+         font-size: 13pt;
+         font-weight: 500;
+         .item-content{
+            flex:1;
+         }
+         .status_wait{
+            color: #646363;
+         }
+         .status_error{
+            color:#B00020;
+         }
+         .status_process{
+            color: #2F5496;
+         }
+         .item-right{
+            font-weight: normal;
+            flex:4;
+            color: #000;
+            .item-emp{
+               display: flex;
+               flex-direction: row;
+               .item-icon{
+                  float: left;
+                  width: 30pt;
+                  height: 30pt;
+                  border-radius:15pt;
+                  background: url("./../../../images/Workbench-Application-Teacher.png") no-repeat;
+                  background-position: center;
+                  background-size: contain;
+               }
+               .item-name{
+                  width: 190px;
+                  height: auto;
+                  word-wrap: break-word;
+                  font-weight: 400;
+                  font-size: 13pt;
+                  padding: 0 5pt 0 5pt;
+               }
+               .item-dep{
+                  width: auto;
+                  word-wrap: break-word;
+                  font-size: 13pt;
+                  color: gray;
+               }
+               
+            }
+            .item-dec{
+               color: gray;
+            }
+         }
+      }
+   }
+}

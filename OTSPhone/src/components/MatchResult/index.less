@@ -1,0 +1,189 @@
+.MatchResult {
+    height: 100%;
+    width: 100%;
+    // padding: 0.4rem;
+
+    .top{
+        width: 100%;
+        height: 1.5rem;
+        display: flex;
+        background: #4073F2;
+        color: #fff;
+        align-items: center;
+        box-shadow: 0px 0.03rem 0.09rem #999999;
+        padding-left: 0.2rem;
+        .back-icon {
+           background: url("../../images/credit/backIcon.png") no-repeat;
+           background-size: 100% 100%;
+           height: 0.5rem;
+           width: 0.5rem;
+           margin-right: 0.2rem;
+        }
+     }
+
+
+     .pkresult-cont {
+         margin: 2rem 0;
+         width: 100%;
+        height: 100%;
+     }
+     .pk_win_bg {
+        background: url("../../images/train/pk_win_bg.png") no-repeat;
+        background-size: contain;
+        width: 100%;
+        height: 100%;
+        padding: 2rem 1rem;
+     }
+
+     .pk_lose_bg {
+        background: url("../../images/train/pk_lose_bg.png") no-repeat;
+        background-size: contain;
+        width: 100%;
+        height: 100%;
+        padding: 2rem 1rem;
+     }
+
+     .pkresult_win_card {
+         padding: 0.5rem;
+         border-radius: 0.2rem;
+         background: linear-gradient(to right,#ffdd2c,#fae690);
+         height: 5rem;
+     }
+
+     .pkresult_lose_card {
+        padding: 0.5rem;
+        border-radius: 0.2rem;
+        background: linear-gradient(to right,#969696,#d9d9d9);
+        height: 5rem;
+    }
+
+     
+
+     .pk_win_noun {
+        color: #fff;
+        font-weight: 600;
+        font-size: 0.4rem;
+        width: max-content;
+        padding: 0.1rem 0.4rem;
+     }
+
+
+     .pk_win_label {
+         font-size: 1.8rem;
+         font-weight: 800;
+         color: #fff;
+     }
+
+     .pk_win {
+        background: url("../../images/train/pk_win.png") no-repeat;
+        background-size: contain;
+        width: 3rem;
+        height: 4rem;
+     }
+
+     .pk_lose {
+        background: url("../../images/train/pk_lose.png") no-repeat;
+        background-size: contain;
+        width: 3rem;
+        height: 4rem;
+     }
+
+
+
+     .forMatchExam_userbox {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .forMatchExam_userList_row{
+        display: flex;
+        // background: #f2f2f2;
+        border-radius: 0.4rem;
+        align-items: center;
+        margin: 0.15rem 0.5rem;
+        .forMatchExam_userList_userName{
+            display: flex;
+            -ms-flex-align: center;
+            align-items: center;
+            z-index: 1;
+          .forMatchExam_userList_avatar{
+            border-radius: 50%;
+            width: 0.5rem;
+            height: 0.5rem;
+          }
+        }
+        .forMatchExam_userList_userNametxt{
+          padding-left: 10px;
+        //   font-family: Microsoft YaHei, Microsoft YaHei;
+          font-weight: 400;
+          font-size: 0.3rem;
+          color: #4A4A4A;
+          white-space: nowrap;
+            position: absolute;
+          left: 2.8rem;
+        }
+        .forMatchExam_userList_number{
+        //   padding-right: 10px;
+        //   font-family: Microsoft YaHei, Microsoft YaHei;
+          font-weight: 400;
+          font-size: 0.3rem;
+          color: #4A4A4A;
+          z-index: 1;
+        //   position: absolute;
+        //   right: 1.5rem;
+        }
+      }
+
+      .forMatchExam_userList_bar {
+          width: 100%;
+      }
+
+
+
+
+
+
+
+     .card-cont {
+        padding: 3rem 0.8rem;
+        height: 100%;
+        width: 100%;
+     }
+    .match-card {
+        border-radius: 0.2rem;
+        height: 6rem;
+        width: 100%;
+        // background-color: #ffc550;
+        background: linear-gradient(to bottom,#E2EDFF, #FFE5E6 ); /* 从左至右的渐变色效果，可根据需求调整to right参数 */
+        box-shadow: 0px 0.03rem 0.09rem #999999;
+        padding: 0.5rem 0.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+    }
+
+    .match-label {
+        font-size: 0.4rem;
+        font-weight: 600;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 0.2rem;
+    }
+
+    .match-box {
+        display: flex;
+        justify-content: space-between;
+
+    }
+
+    
+
+}
+
+.adm-mask-content {
+    height: 100%;
+    backdrop-filter: blur(6px);
+}

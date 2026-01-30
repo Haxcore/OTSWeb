@@ -1,0 +1,169 @@
+插入图片方法见：blog.csdn.net/Marion158/article/details/108057401
+制作ftl模板步骤：
+1:先制作docx模板的文件，在模板文件上设置各个变量的引用，格式${object.key}
+2:解压工具打开docx模板，取出word/document.xml文件，并重命名
+3:用xml编辑工具（如vs code,ctrl+K+F对齐代码）编辑xml文件,设置循环等语句，如<#if projectTable?? >  </#if>用于判断projectTable是否存在。<#list plan.trainClassTable as trainClass></#list> 遍历list集合plan.trainClassTable
+
+注意 表格宽度不能大于15cm（转化pdf表格显示分行）,测试14.5cm正常
+
+--培训计划报表
+1)培训计划表
+<#if projectTable?? >  
+<#list projectTable as project>
+
+1.1)培训项目表
+<#if project.planTable?? > 
+<#list project.planTable as plan>
+
+1.1.1)班级表-培训项目
+
+<#if plan.trainClassTable?? > 
+<#list plan.trainClassTable as trainClass>
+
+</#list>
+</#if>
+ 
+1.1.2)课程表-培训项目
+
+<#if plan.courseTable?? > 
+<#list plan.courseTable as course>
+ 
+</#list>
+</#if>
+
+1.1.3)拆解计划项目表-培训项目
+
+<#if plan.itemTable?? > 
+<#list plan.itemTable as item>
+
+1.1.3.1)班级表-拆解计划项目
+<#if item.itemTrainClassTable?? > 
+<#list item.itemTrainClassTable as trainClass>
+
+</#list>
+</#if>
+ 
+
+1.1.3.2)课程表-拆解计划项目
+
+<#if item.itemCourseTable?? > 
+<#list item.itemCourseTable as course>
+ 
+</#list>
+</#if>
+
+1.1.3.3)培训计划实施申请单-拆解计划项目
+
+<#if item.itemActiveTable?? > 
+<#list item.itemActiveTable as itemActive>
+
+ 
+1.1.3.1.1)实施班级/课程-培训计划实施申请单
+
+<#if itemActive.itemTargetTable?? > 
+
+<#list itemActive.itemTargetTable as itemTarget>
+
+
+</#list>
+</#if>
+ 
+</#list>
+</#if> 
+ 
+ 
+</#list>
+</#if>
+
+1.1.4)培训计划实施申请-培训项目
+
+<#if plan.planActiveTable?? > 
+<#list plan.planActiveTable as planActive>
+
+
+1.1.4.1)实施班级/课程-培训计划实施申请单
+
+<#if planActive.planTargetTable?? > 
+
+<#list planActive.planTargetTable as planTarget>
+
+</#list>
+</#if>
+
+
+
+</#list>
+</#if>
+
+
+
+</#list>
+</#if>
+
+
+</#list>
+</#if>
+
+
+--拆解计划报表
+
+1.1.3)拆解计划项目表-培训项目
+
+<#if itemTable?? > 
+<#list itemTable as item>
+
+1.1.1)班级表-培训项目
+
+<#if item.trainClassTable?? > 
+<#list item.trainClassTable as trainClass>
+
+</#list>
+</#if>
+ 
+1.1.2)课程表-培训项目
+
+<#if item.courseTable?? > 
+<#list item.courseTable as course>
+ 
+</#list>
+</#if>
+
+
+1.1.3.1)培训计划实施申请单-培训项目
+
+<#if item.itemActiveTable?? > 
+<#list item.itemActiveTable as itemActive>
+
+ 
+1.1.3.1.1)实施班级/课程-培训计划实施申请单
+
+<#if itemActive.itemTargetTable?? > 
+<#list itemActive.itemTargetTable as itemTarget>
+
+
+</#list>
+</#if>
+ 
+</#list>
+</#if> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

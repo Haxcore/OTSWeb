@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" native2AsciiForPropertiesFiles="true">
+    <file url="file://$PROJECT_DIR$/Mediator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/TableObj/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/authorityObj/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/authorityWeb/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/commonResource/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mainFrame/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/organizeEntity/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/organizeWeb/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/otsWeb/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/remoteLoginWeb/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trainPano/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/trainWeb/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/util/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/workflow/src/main/java" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>

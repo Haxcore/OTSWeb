@@ -1,0 +1,44 @@
+.pageWrap-class{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+
+
+.wrap-div{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex:1;
+    .wrap-content{
+        position: absolute;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        .am-pull-to-refresh-content-wrapper{
+            overflow: auto;
+        }
+    }
+    .wrap-state{
+        position: absolute;
+        top: 0;
+        width: 100%;
+        height: 100%;
+
+        .contStatus{
+            padding-top: 50%;
+        }
+    }
+
+    .state-suceess{
+        z-index: -10;
+    }
+    .state-loading{
+        background: #dddddd96;
+        z-index: 10;
+    }
+
+}
+}

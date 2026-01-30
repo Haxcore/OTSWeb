@@ -1,0 +1,43 @@
+.div_tableroot{
+    display:flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    .result_header{
+        height: 8vmax;
+    }
+    .result_content{
+        flex:1;
+        overflow-y: scroll;
+        margin: 0 30px;
+        .labelDesc{
+            align-self: flex-start;
+            color: #000;
+            min-height: 44px;
+            text-align: left;
+            font-size:large;
+            line-height: 44px;
+            margin-left: 0;
+            margin-right: 5px;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+    }
+    .result_foot{
+        height: 8vmax;
+        border-top:1px solid #ccc;
+        padding-top:3px;
+        width: 100%;
+        .div_table_final{
+            display: -webkit-box;
+            display: -moz-box;
+            .btn-box{
+                -webkit-box-flex: 1;
+            }
+        }
+    }
+      
+
+    
+  }
+  

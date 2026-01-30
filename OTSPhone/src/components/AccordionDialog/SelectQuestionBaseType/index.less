@@ -1,0 +1,114 @@
+
+ .myTaskCont{
+   height: 100%;
+   overflow: hidden;
+}
+.am-pull-to-refresh-content-wrapper{
+   height: 100%;
+}
+
+.am-pull-to-refresh-transition{
+   height: 100%;
+   overflow: hidden;
+}
+
+.contStatus{
+   padding-top: 50%;
+}
+.meTreePage{
+   margin-top: 15px;
+   height: 100%;
+   width: 100%;
+   text-align: left;
+   overflow: hidden;
+   // .my-accordion{
+   //    padding-left: 10px;     
+   // }
+   .my-list{
+      padding-left: 10px;
+   }
+   .my-radio{
+      padding-left: 10px;
+   } 
+   .content{
+         height: 100%;
+         // margin: 0 10px;
+         display: flex;
+         flex-direction: row;
+         overflow: hidden;
+         .cont-left{
+            flex:1;
+            overflow: scroll;
+            background: #fafafa;
+            .am-accordion .am-accordion-item .am-accordion-header{
+               background-color: #fff;
+               // color: #2f5496;
+               font-weight: 500;
+            }
+            .am-list-content{
+               font-size: 29px;
+            }
+            .my-list{
+               .am-list-body{
+                  .am-list-item,.nochecked-item{
+                    background: #f6f6f6;
+                  }
+                  .checked-item{
+                    background: #2f5496;
+                    .am-list-content{
+                       color: #fff !important;
+                    }
+                  }
+               }
+            }
+         }
+         .cont-right{
+            flex:2;
+            overflow: scroll;
+            background: #fff;
+            .my-accordion{
+                .am-accordion-item{
+                     .am-accordion-header{
+                        font-weight: 500;
+                        border-bottom: 1PX solid #f1eeee;
+                     }
+                     .am-list-content{
+                        font-size: 28px;
+                        color: #333;
+                     }
+                     
+                  }
+            
+            }
+         }
+   }
+   .footer{
+         height: fit-content;
+         border-top:1px solid #ccc;
+         flex-direction: row;
+         display: flex;
+         .btn-box{
+            flex: auto;
+         }
+   } 
+   .tabIcon{
+      float: left;
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      background-size: 90%;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-image: url("./../../../images/DutyPractice.png");
+      
+   }
+
+   .leftAccordion-header{
+      .am-accordion-header,.am-list{
+         // background: #ddd;
+         background: #fafafa;
+      }
+   }
+ 
+  
+}

@@ -1,0 +1,685 @@
+.classDetailPage{
+    height: 100%;
+    width: 100%;
+    overflow: auto;
+    .myclassCont{
+        height: 100%;
+        width: 100%;
+        .class-msg{
+         height: fit-content;
+         padding: 0 35px;
+         font-size: medium;
+         .msgPlug{
+             margin: 10px 0;
+         }
+         .class-title{
+            margin: 30px 0;
+            font-size: 17PX;
+            line-height: 22PX;
+            font-family: MicrosoftYaHei,MicrosoftYaHei-Bold;
+            color: #323232;
+            font-weight: 600;
+         }
+        .class-remark{
+            font-size: 14PX;
+            line-height: 19PX;
+            font-family: MicrosoftYaHei;
+            word-break: break-all;
+            color: #646464FF;
+        }
+         .class-credit{
+           
+            padding-right: 30px;
+            font-size: 12pt;
+            display: flex;
+            flex-direction: row;
+            .class-credit-item{
+                // flex:1;
+                font-family:MicrosoftYaHei ;
+                font-size: 12PX;
+                line-height: 15PX;
+            }
+         }
+         .class-time{
+            font-family:MicrosoftYaHei ;
+            font-size: 12PX;
+            line-height: 15PX;
+         }
+         .class-note{
+             color: darkgrey;
+             height: fit-content;
+             display: flex;
+             justify-content: space-between;
+             font-family:MicrosoftYaHei ;
+             font-size: 12PX;
+             line-height: 15PX;
+         }
+         .class-enterbtn{
+             font-size: 13PX;
+             margin: 10px auto;
+         }
+         .class-been-enter-btn{
+            font-size: 13PX;
+            margin: 10px auto;
+        }
+
+         
+        }
+        
+        .class-task-title{
+            height: fit-content;
+            font-size: 18PX;
+            line-height: 22PX;
+            font-family: MicrosoftYaHei, MicrosoftYaHei-Bold;
+            font-weight: 700;
+            text-align: left;
+            color: #323232;
+            padding: 7pt 50px;
+        }
+
+        .class-content{
+            flex: 1;
+            padding: 0 30px;
+            overflow-y: scroll;
+            min-height: 60%; 
+            .am-tabs-default-bar-tab{
+                font-size: 14pt;
+            }
+
+            .tabsWrap{
+                height: 100%;
+            }
+
+
+            .chapterList{
+                padding-bottom: 7vmax;
+                .am-card{
+                    margin: 20px 0;
+                }
+            }
+
+            .chapteritem{
+              white-space:pre-line;
+              .chapter-name {
+                font-size: 18pt;
+                font-weight: bold;
+                color: #323232;
+                padding: 20px 0;
+             }
+            }
+            .am-card{
+                box-shadow: -1px 2px 2px rgba(0, 0, 0, 0.1);
+                .am-card-header {
+                    padding: 12PX 15PX;
+                }
+                .am-card-header-extra{
+                    flex: none;
+                }
+            }
+            .task-title {
+                font-size: 17PX;
+                line-height: 21PX;
+                color: #323232;  
+                display: flex;
+                font-weight: 500;
+                font-family: MicrosoftYaHei;
+                flex-direction: row;
+
+                .course-type{
+                    color: #fff;
+                    background: #2F5496;
+                    font-size: 26px;
+                    padding: 3PX 7PX;
+                    height: 34px;
+                    font-family: SourceHanSansCN;
+                    width: fit-content;
+                    line-height: 34px;
+                    text-align: center;
+                    border-radius: 2pt;
+                }
+                .exam-type{
+                    color: #fff;
+                    background: #962F2F;
+                    font-size: 26px;
+                    padding: 3PX 7PX;
+                    height: 34px;
+                    font-family: SourceHanSansCN;
+                    width: fit-content;
+                    line-height: 34px;
+                    text-align: center;
+                    border-radius: 2pt;
+                }
+
+                .bgImage_offlinetask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/Offline.png');
+                }
+                .bgImage_videotask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/Video.png');
+                }
+                .bgImage_simtraintask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/Simulation.png');
+                }
+                .bgImage_scormtask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/Scorm.png');
+                }
+                .bgImage_Questionnairetask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/DutyQuestionnaire.png');
+                }
+                .bgImage_execisetask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/DutyPractice.png');
+                }
+                .bgImage_wordtask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/DutyFile.png');
+                }
+                .bgImage_examinationtask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/DutyExamination.png');
+                }
+                .bgImage_virtualtask{
+                    height: 19pt;
+                    width: 19pt;
+                    margin-right: 15px;
+                    background: url('./../../images/Offline.png');
+                }
+                .li-tema{
+                    padding: 15px 0;
+                  }
+                .cont{
+                    flex: 1;
+                }
+            }
+            .list-item{
+                
+                border-radius: 0.133333rem;
+                .am-list-body {
+                    position: unset;
+                }
+                
+                .task-content{
+                  line-height: 19PX;
+                  font-size: 14PX;    
+                  color: #646464;
+                  margin-bottom: 15px ;
+                  font-family: MicrosoftYaHei;
+                }
+                .close{
+                    height: auto;
+                }
+
+                .exam-task-detail{
+                    font-size: 13PX;
+                    line-height: 18PX; 
+                    .task-exam-socre{
+                        color: red; 
+                        margin-top: 3pt; 
+                    }
+                    .pass-exam-socre{
+                        color: green;
+                    }
+
+                }
+                
+                
+                .task-state{
+                  padding: 10px 0 30px;
+                  font-size: 14PX;
+                  line-height: 21PX;
+                  font-family: PingFangSC; 
+                  color: #888888;  
+                  width: 100%;
+                  display: flex;
+                  justify-content: space-between;
+                  .task-state-left{
+                    //   float: left;
+                  }
+                   .task-state-right{
+                      float: right;
+                      padding: 8px 11px;
+                      border-radius: 0.133333rem;
+                      border: 1pt solid #2F5496;
+                      color: #2F5496;
+                      font-size: 12pt;
+                  } 
+                  .task-state-opr{
+                      float: right;
+                      .task-state-div{
+                          
+                          .task-title-questions{
+                              float: left;
+                              padding-right:30px ;
+                              display: flex;
+                              flex-direction: row;
+                              .bgImage{
+                                  height: 19pt;
+                                  width: 19pt;
+                                  margin-right: 5px;
+                                  background: url('./../../images/QA.png');
+                              }
+                              .cont{
+                                  padding: 8px 11px;
+                                  flex: 1;
+                              }
+                          }
+
+                          .task-title-notes{
+                              float: left;
+                              display: flex;
+                              flex-direction: row;
+                              .bgImage{
+                                height: 19pt;
+                                width: 19pt;
+                                margin-right: 5px;
+                                background: url('./../../images/Notes.png');
+                              }
+                              .cont{
+                                  padding: 8px 3px;
+                                  flex: 1;
+                              }
+                          }
+                      }
+                  } 
+                }
+                
+            }
+            .classEvaluteList{
+                height: 100%;
+                padding: 10px 10px;
+                display: flex;
+                flex-direction: column;
+                .overRate{
+                    height: fit-content;
+                    display: flex;
+                    flex-direction: row;
+                    padding: 10px 0;
+                    margin: 10px 0;
+                    font-size: 13pt;
+                    line-height: 26pt;
+                    height: 40pt;
+
+
+                    .rateScore{
+                        flex: 1;
+                        display: flex;
+                        .point{
+                            font-size: 18pt;
+                            color: #FFAA00;
+                            font-weight: bold;
+                        }
+
+                    }
+                    .rateBtn{
+                        height: 30pt;
+                        line-height: 30pt;
+                        width: 56pt;
+                        background-color: #FDAD1B;
+                        color: #FFF;
+                        border-radius: 15pt;
+                    }
+
+
+                }
+                .rateDetail{
+                    flex: 1;
+                    display: flex;
+                    flex-direction: column;
+                    .list-title{
+                        font-size: 15pt;
+                        font-weight: bold;
+                        padding: 10px 0;
+                        height: fit-content;
+                    }
+                    .rateDetailList{
+                        flex:1;
+                        padding-bottom: 7vmax;
+                        .rateListItem{
+                            display: flex;
+                            flex-direction: column;
+                            padding: 10px 0;
+                            .studoDetail{
+                                padding: 10px 0;
+                                display: flex;
+                                flex-direction: row;
+                                .empHeader{
+                                    width: 36pt;
+                                    height: 36pt;
+                                    border-radius:18pt;
+                                    background: url("./../../images/default.jpg");
+                                    margin-right: 10pt;
+                                }
+                                .empContentList{
+                                    font-size: 13pt;
+                                    .rateValue{
+                                      margin-top: 8pt;
+                                    }
+                                }
+                                .sendRataDate{
+                                    font-size: 13pt;
+                                    flex: 1;
+                                    text-align: right;
+                                    line-height: 15pt;
+                                }
+                               
+                            }
+                            .stuRataValue{
+                                font-size: 15pt;
+                                padding: 10px 0;
+                            }
+                            .useOpr{
+                                .coption{
+                                    float: right;
+                                    width:21pt;
+                                    color: initial;
+                                    height: 16pt;
+                                    background: url('./../../images/More.png');
+                                    background-repeat: no-repeat;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .class-enterclass{
+            width: 28vmax;
+            margin: 20px auto;
+          .am-button{
+            position: unset;
+          }
+            
+          .class-enterbtn{
+            background:#2F5496;
+            color: #fff;
+          }
+          .class-been-enter-btn{
+            background:#d8dce3;
+            color: #fff;
+          }
+        }
+    }
+    
+    .am-pull-to-refresh-content-wrapper{
+        height: 100%;
+    }
+    .contStatus{
+        padding-top: 50%;
+    }
+    
+}
+
+.myclassHeader{
+    // height: fit-content;
+    .bgImage{
+        height:29vh;
+        width: 100%;
+        background: url('./../../images/default.jpg') no-repeat;
+        background-size: 100% 100%;
+        .backIcon{
+        position: fixed;
+        left: 30px;
+        top: 30px;
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-right: 10px;
+        }
+    }
+    .am-navbar-right{
+    font-size: 16pt;
+    color:black;
+    }
+    .rightSet{
+        font-size: 12pt;
+    }
+}
+
+.myclassCommentHeader{
+    .am-navbar-right{
+    font-size: 16pt;
+    }
+}
+
+
+.myclassCommentHeader{
+    .am-navbar-title{
+    font-size: 18pt;
+    }
+   
+}
+
+.myclassNoteHeader{
+    .am-navbar-title{
+    font-size: 18pt;
+    }
+    .am-navbar-right{
+    font-size: 16pt;
+    }
+}
+
+.classComment{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 15pt;
+    color: #323232;
+    .am-list-body {
+        position: unset;
+    }
+    .myclassCatalogCont{
+        flex:1;
+        padding: 20px 30px;
+        overflow-y: scroll;
+
+        .chapterCatalog{
+            height: 100%;
+            width: 100%;
+            .chapterCataloagitem{
+                padding: 20px 0;
+                .chapterCataloagname{
+                font-weight: bold;
+                }
+                .Cataloaglist-item{
+                    padding: 30px 0;
+                    .Cataloagtask-notes-date{
+                    padding: 10px 0;
+                    font-size: 14pt;
+                    color: #888888;
+                    }
+                }
+            }
+            .Cataloagtask-title{
+                display: flex;
+                .CataloagbgImage_examinationtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #F96363;
+                    color: #F96363;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_scormtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #5EDC99;
+                    color: #5EDC99;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_wordtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #A7C1D4;
+                    color: #A7C1D4;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_videotask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #7C8EEE;
+                    color: #7C8EEE;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_Questionnairetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #76DEFC;
+                    color: #76DEFC;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_offlinetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #5AADFF;
+                    color: #5AADFF;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_virtualtask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #2F5496;
+                    color: #2F5496;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_simtraintask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #DCC05E;
+                    color: #DCC05E;
+                    font-size: 12pt;
+                }
+                .CataloagbgImage_execisetask{
+                    width: fit-content;
+                    margin-right: 15px;
+                    float: left;
+                    padding: 7px;
+                    border-radius: 0.133333rem;
+                    border: 1px solid #FEB563;
+                    color: #FEB563;
+                    font-size: 12pt;
+                }
+            }
+        }
+
+
+    }
+}
+
+
+.rataContentDetail{
+    // height: 100%;
+    padding: 10px 20px;
+    .rcontent,.reasy,.rlogic{
+        display: flex;
+        flex-direction: row;
+        padding: 20px 0;
+    }
+     
+        
+    .am-textarea-item{
+        padding-left:0 ;
+        .am-textarea-label{
+            font-size: 16pt;
+        } 
+    }
+
+    .am-textarea-control{
+        
+        display: flex;
+        flex-direction: row;
+        :first-child{
+            font-size: 16pt;
+            flex:1;
+            border:1px solid #ccc;
+        }
+        
+    }   
+}
+
+
+.coursNoteDetail{
+
+    height: 100%;
+    padding: 10px 20px;
+
+     .am-input-label{
+        font-size: 16pt; 
+        margin-right: 20px;
+     }
+     .am-input-control{
+        :first-child{
+        font-size: 16pt;
+        }
+       
+     }
+
+    .am-textarea-item{
+ 
+        .am-textarea-label{
+            font-size: 16pt;
+            margin-right: 20px;
+        } 
+    }
+
+    .am-textarea-control{
+        
+        display: flex;
+        flex-direction: row;
+        :first-child{
+            font-size: 16pt;
+            flex:1;
+            border:1px solid #ccc;
+        }
+        
+    }   
+
+}

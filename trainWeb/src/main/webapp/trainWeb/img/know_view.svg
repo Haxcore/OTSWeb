@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="21.213" height="21.213" viewBox="0 0 21.213 21.213">
+  <g id="查看" transform="translate(-1479.723 -380.393)">
+    <g id="矩形_166" data-name="矩形 166" transform="translate(1479.723 391) rotate(-45)" fill="none" stroke="#2a54d1" stroke-width="2">
+      <path d="M2,0H5A10,10,0,0,1,15,10v3a2,2,0,0,1-2,2H10A10,10,0,0,1,0,5V2A2,2,0,0,1,2,0Z" stroke="none"/>
+      <path d="M2,1H5a9,9,0,0,1,9,9v3a1,1,0,0,1-1,1H10A9,9,0,0,1,1,5V2A1,1,0,0,1,2,1Z" fill="none"/>
+    </g>
+    <g id="椭圆_49" data-name="椭圆 49" transform="translate(1487.49 387.5)" fill="none" stroke="#2a54d1" stroke-width="2">
+      <circle cx="3" cy="3" r="3" stroke="none"/>
+      <circle cx="3" cy="3" r="2" fill="none"/>
+    </g>
+  </g>
+</svg>

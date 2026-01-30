@@ -1,0 +1,138 @@
+@charset "UTF-8";
+.content-wrapper{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 500px;
+}
+.content{
+    width: 100%;
+    flex: 1;
+    overflow: hidden;
+}
+table{
+	border-collapse: separate;
+	border-spacing: 5px; 
+}    	
+.sidebar-mini{
+   min-width: 1280px;
+   overflow-x: auto;
+}
+.jstree-apple li,#CompentsationTree .jstree-apple ins{
+	background: null;
+}
+.homeBottomWrap{
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+	border-top: 1px solid #ecf0f5;
+}
+.homeBottomBar{
+	background: #fff;
+     display: flex;
+    justify-content: flex-end;
+    width: auto;
+    height: 36px;
+    padding-right: 40px;
+}
+.homeBottomBar>div{
+	height: 36px;
+    background-repeat: no-repeat;
+    background-size: auto 32%;
+    background-position: left;
+    line-height: 36px;
+    padding-left: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.homeBottomBar>div:hover{
+	
+}
+.homeBottomBar .clearLocal{
+	background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAFQUlEQVR4Xu2ai5EUNxCGeyKwiYAjAiACcASGCIAI3BeBIYJpIvARgXEEHBGwROAjAkMEQ31UDzVo9ZqHll3fqmrrqm5mJPWvv5/qTm756G65/HIG4MyAW47AWQVaEkBVL7quezQMwwMR4fer/x2XvRERfozrrut2wzB8NLPxfy23923uzRmgqgj6TESeiMjFQgluuq6zYRj+aQ3GZgCo6mMR+VNE+LvluBaRV2bG383HagD8xPsGgofCAsClme22RGEVAKqK4DpjQ58mOs9n2IT7M77n1Zdm9mrmN8nXFwGAcRORvwODFlvko4i8xcDlKKyqo3FEfbAdJVBgw1Mz+1wC4vLyEiP8KWVLZgPglH/npxdb/4uImIhcLTVgvgbMAoxfEkIi/G85lVDVl26XmIKDeB0exCwAVJUN/ZURHmpazcmUTo7nzgzAxKvERhYEVf038ESfzezOdKJqAAonD9WfLD3xEhjuYQAiphpREPywUNPpeG9mP3ipKgBc5z8kTv6NmT0vCbH2ubPhSkR+j8xF4PRwyjxVhfLhuy/MjDm+j1oAEJ4AJxx7E64VtPS9qiJATCV2ZvbQVQcjDf2nA9t0EapnEQBVhXp/HIPw4x4yIBAnWGD8xs+iTM0C4HrP6YfjILTPsSFBcewBLMBLhWE4KrIXRJUAYKIwtCVZialDib3Vzz2Jutv3/fvUR24T0P3QTfK/UPjknpMAuOUFgHDca2XtJxQfbQ4nis7jv/cyxMweq21VDoDY6ZOUEFw0Gwn3xXqky1d937+ZLp6xB+NrUeM3PowCkND97ERbIVIhEKwYo7qdu+jQ4k+3k7VXKQBilr/56bsLS7m5GMY7rxs8TcQHfEO4nEylUwCEISQTNdf9iQ0gsOL3aCWzSIKyRZk9ABKUojJDHnDQ4XshKQKMVFKU29O3uCD3QgwAFiPhmY7iRK2RcePI3mKhcGr5O6XELAZATP+zetRa+MDqQ+lRRe5m1q5ibQwADMYPumdmxZD5kCBMbAVqyS+WG1AwwVtkRwyA0AAWDUlpkdbPPSqEFdgLWFEdrcYAGIIN7+XQrQVaM7/HMDcl3R/X+N8BMBe8MwAhYqp60iqwBQPIuqbuBX26N3fiU3n/pN3gFiCfXCC0hdDTOU4mFN5a8JwbjFVUv1dcW23kZ82bSodDQ8j+DpYOzwUjkcFWRYNHVxCZKzzvJ6pIVRnsnJIYpShYULyRXSLE0m88D/gv8n0xFeabXFF0Lyv0To2mRdG5QCQubqpS4RIA3Af8lLJ4LQiZsnh1/aJ0MRJjwVF4BKc+9wdhzW/WrVUJAG6AYldjND+8qD2pFu+pKmW78Faa0v2DORc3xUrPkV6OxoQH59ml+yIA7ma4VNxrTui6Tvu+f93ihFNzZhqzFhVuagFAzwAhVpo+iDq4ztOVFmvGoEPl8RIXXQWAswB7gFGMgQA4FCGbtLi6tUf42K00eo/wi/oHqwFwEHCNVFpTlxTECNzkbhIs+anTfZrqRVwlfDYOyOhgjgl8hvDcLeCOFjHCY3sEp+RND2FsQPvnS08+mQ3WGDTfIEwoNTRCy7dd112Xmh0mXeUIXWrAoHGCrrTVTJulAiE4GReZwpENT3U1bJ8v4Q/laZXN3veVJpk+XwXAxDiyobU3uaV9c+pQfpFapSZfDcA4sVtqjODWQNARgqs9znb5iFqgv/hqdDl3eZk7cQwcAsP2TU88XHQzBsSkcWOJ6ySQGrvNpgxB0NGQYRsQms7y1catpE+rvEDt5KfwXlMGnAE4AQTODDiBQ2q6xVvPgK8Tsy9fMO5b0QAAAABJRU5ErkJggg==);
+}
+.homeBottomBar .workUpcoming{
+	background-image: url(data:image/png;base64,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);
+}
+.homeBottomBar .workUpcoming .normalNum{
+	color: #2E8B57;
+}
+.homeBottomBar .workUpcoming .moreNum{
+	color: red;
+}
+
+.logoSlot{
+    position: relative;
+    margin-left: 0;
+    background: #2A54D1;
+    height: 62px;
+    line-height: 62px;
+    width: 29px;
+}
+.logoNumDataMain{
+    position: relative;
+    height: 62px;
+}
+.logoSlot .activity_logoNum{
+    position: absolute;
+    top: 5px;
+    right: 0;
+    width: auto;
+    padding: 0 2px;
+    max-width: 100px;
+    height: 20px;
+    line-height: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.logoSlot .logoSlotContent{
+    border: 1px solid #ddd;
+    position: absolute;
+    bottom:-124px;
+    left: -40;
+    background-color: #fff;
+    width: 250px;
+    z-index: 999;
+}
+.logoSlotContent .logoSlotContent_title{
+    height: 30px;
+    line-height: 20px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
+.logoSlotContent .logoSlotCotent_data{
+    height: 30px;
+    line-height: 20px;
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    padding: 5px;
+}
+.logoSlotCotent_data .logoSlotContent_text{
+    width: 190px;
+    margin-left: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.logoSlotCotent_data .logoSlotContent_num{
+    color: red;
+    width: 25px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.logoSlotContent .logoSlotBottomBtn{
+    height: 30px;
+    line-height: 20px;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+}

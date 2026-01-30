@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66" height="66" viewBox="0 0 66 66">
+  <defs>
+    <filter id="矩形_109" x="0" y="0" width="40" height="40" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="矩形_112" x="0" y="26" width="40" height="40" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="矩形_110" x="26" y="0" width="40" height="40" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="矩形_111" x="26" y="26" width="40" height="40" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-4"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-4"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="学习项目1" transform="translate(8.615 6)">
+    <g transform="matrix(1, 0, 0, 1, -8.62, -6)" filter="url(#矩形_109)">
+      <path id="矩形_109-2" data-name="矩形 109" d="M10,0h2A10,10,0,0,1,22,10V22a0,0,0,0,1,0,0H10A10,10,0,0,1,0,12V10A10,10,0,0,1,10,0Z" transform="translate(9 6)" fill="#fff"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -8.62, -6)" filter="url(#矩形_112)">
+      <path id="矩形_112-2" data-name="矩形 112" d="M10,0H22a0,0,0,0,1,0,0V12A10,10,0,0,1,12,22H10A10,10,0,0,1,0,12V10A10,10,0,0,1,10,0Z" transform="translate(9 32)" fill="#fff"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -8.62, -6)" filter="url(#矩形_110)">
+      <path id="矩形_110-2" data-name="矩形 110" d="M10,0h2A10,10,0,0,1,22,10v2A10,10,0,0,1,12,22H0a0,0,0,0,1,0,0V10A10,10,0,0,1,10,0Z" transform="translate(35 6)" fill="#fff"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -8.62, -6)" filter="url(#矩形_111)">
+      <path id="矩形_111-2" data-name="矩形 111" d="M0,0H12A10,10,0,0,1,22,10v2A10,10,0,0,1,12,22H10A10,10,0,0,1,0,12V0A0,0,0,0,1,0,0Z" transform="translate(35 32)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

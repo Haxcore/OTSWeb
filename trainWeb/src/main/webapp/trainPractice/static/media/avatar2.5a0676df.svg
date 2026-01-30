@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="头像" transform="translate(-552 -367)">
+    <circle id="椭圆_96" data-name="椭圆 96" cx="15" cy="15" r="15" transform="translate(552 367)" fill="#fff"/>
+    <path id="头像-2" data-name="头像" d="M15,0A15,15,0,1,0,30,15,15,15,0,0,0,15,0ZM6.25,24.375A8.75,8.75,0,0,1,15,15.625a5,5,0,1,1,5-5,5,5,0,0,1-5,5,8.75,8.75,0,0,1,8.75,8.75Z" transform="translate(552 367)" fill="#b5b5b5"/>
+  </g>
+</svg>
